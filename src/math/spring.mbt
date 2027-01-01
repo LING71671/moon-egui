@@ -14,17 +14,18 @@
 
 ///|
 /// Physical spring configuration parameters governing harmonic oscillation and damping.
+#derive(Eq, Debug, Default)
 pub struct SpringConfig {
   stiffness : Double
   damping : Double
   mass : Double
-} derive(Eq, Debug, Default)
+}
 
 ///|
 pub fn SpringConfig::new(
   stiffness : Double,
   damping : Double,
-  mass? : Double = 1.0,
+  mass~ : Double = 1.0,
 ) -> SpringConfig {
   let m = if mass <= 0.0 { 1.0 } else { mass }
   let k = if stiffness <= 0.0 { 100.0 } else { stiffness }
@@ -58,17 +59,18 @@ pub fn SpringConfig::bouncy() -> SpringConfig {
 
 ///|
 /// Single-degree-of-freedom spring simulation state.
+#derive(Eq, Debug)
 pub struct Spring {
   config : SpringConfig
   mut current : Double
   mut target : Double
   mut velocity : Double
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn Spring::new(
   initial_val : Double,
-  config? : SpringConfig = SpringConfig::default_spring(),
+  config~ : SpringConfig = SpringConfig::default_spring(),
 ) -> Spring {
   { config, current: initial_val, target: initial_val, velocity: 0.0, }
 }
@@ -103,8 +105,8 @@ pub fn Spring::reset(self : Spring, value : Double) -> Unit {
 ///|
 pub fn Spring::is_settled(
   self : Spring,
-  tolerance? : Double = 0.001,
-  velocity_tolerance? : Double = 0.001,
+  tolerance~ : Double = 0.001,
+  velocity_tolerance~ : Double = 0.001,
 ) -> Bool {
   let diff = self.current - self.target
   let abs_diff = if diff < 0.0 { -diff } else { diff }
@@ -154,15 +156,16 @@ pub fn Spring::step(self : Spring, dt : Double) -> Unit {
 
 ///|
 /// Two-dimensional spring simulation for positions and coordinates.
+#derive(Eq, Debug)
 pub struct Spring2D {
   x : Spring
   y : Spring
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn Spring2D::new(
   initial_pos : Vec2,
-  config? : SpringConfig = SpringConfig::default_spring(),
+  config~ : SpringConfig = SpringConfig::default_spring(),
 ) -> Spring2D {
   {
     x: Spring::new(initial_pos.x, config~),
@@ -195,8 +198,8 @@ pub fn Spring2D::reset(self : Spring2D, pos : Vec2) -> Unit {
 ///|
 pub fn Spring2D::is_settled(
   self : Spring2D,
-  tolerance? : Double = 0.001,
-  velocity_tolerance? : Double = 0.001,
+  tolerance~ : Double = 0.001,
+  velocity_tolerance~ : Double = 0.001,
 ) -> Bool {
   self.x.is_settled(tolerance~, velocity_tolerance~) &&
   self.y.is_settled(tolerance~, velocity_tolerance~)

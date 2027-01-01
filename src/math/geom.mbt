@@ -1,8 +1,9 @@
 ///|
+#derive(Eq, Debug, Default)
 pub struct Vec2 {
   x : Double
   y : Double
-} derive(Eq, Debug, Default)
+}
 
 ///|
 pub fn Vec2::new(x : Double, y : Double) -> Vec2 {
@@ -77,12 +78,13 @@ pub fn Vec2::max(self : Vec2, other : Vec2) -> Vec2 {
 }
 
 ///|
+#derive(Eq, Debug, Default)
 pub struct Rect {
   x : Double
   y : Double
   w : Double
   h : Double
-} derive(Eq, Debug, Default)
+}
 
 ///|
 pub fn Rect::new(x : Double, y : Double, w : Double, h : Double) -> Rect {
