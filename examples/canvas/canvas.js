@@ -1,4 +1,4 @@
-﻿function _M0TP49LING7167111moon_2degui3src5color5Color(param0, param1, param2, param3) {
+function _M0TP49LING7167111moon_2degui3src5color5Color(param0, param1, param2, param3) {
   this.r = param0;
   this.g = param1;
   this.b = param2;
@@ -89,6 +89,10 @@ function _M0TP49LING7167111moon_2degui8examples6canvas14BenchmarkState(param0, p
   this.jump_after = param23;
   this.show_grid = param24;
 }
+function _M0TPB5ArrayGiE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui8examples6canvas11StudioState(param0, param1, param2, param3, param4, param5, param6, param7, param8, param9, param10, param11) {
   this.files = param0;
   this.open_tabs = param1;
@@ -103,15 +107,27 @@ function _M0TP49LING7167111moon_2degui8examples6canvas11StudioState(param0, para
   this.tree_expanded = param10;
   this.initialized = param11;
 }
+function _M0TPB5ArrayGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile(param0, param1, param2, param3) {
   this.id = param0;
   this.path = param1;
   this.name = param2;
   this.content = param3;
 }
+function _M0TPB5ArrayGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine(param0, param1) {
   this.text = param0;
   this.color = param1;
+}
+function _M0TPB5ArrayGsE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0TP49LING7167111moon_2degui8examples6canvas10MinesState(param0, param1, param2, param3, param4, param5, param6, param7, param8, param9, param10) {
   this.world = param0;
@@ -199,16 +215,37 @@ function _M0TP49LING7167111moon_2degui8examples6canvas12GalleryState(param0, par
   this.spring_dragging = param69;
   this.svg_export_done = param70;
 }
-function _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4None() {}
-_M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4None.prototype.$tag = 0;
-const _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4None__ = new _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4None();
-function _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4Some(param0) {
-  this._0 = param0;
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets5ToastE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
-_M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4Some.prototype.$tag = 1;
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite11TableColumnE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGdE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite7DockTabE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodeItemE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite14NodeConnectionE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0DTPC16option6OptionGdE4None() {}
 _M0DTPC16option6OptionGdE4None.prototype.$tag = 0;
-const _M0DTPC16option6OptionGdE4None__ = new _M0DTPC16option6OptionGdE4None();
+var _M0DTPC16option6OptionGdE4None__ = new _M0DTPC16option6OptionGdE4None();
 function _M0DTPC16option6OptionGdE4Some(param0) {
   this._0 = param0;
 }
@@ -219,44 +256,48 @@ function _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(param0)
 _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page.prototype.$tag = 0;
 function _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis() {}
 _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis.prototype.$tag = 1;
-const _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__ = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis();
-function _M0TPB13StringBuilder(param0) {
-  this.val = param0;
-}
+var _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__ = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis();
 function _M0TPC16string10StringView(param0, param1, param2) {
   this.str = param0;
   this.start = param1;
   this.end = param2;
 }
-class $PanicError extends Error {}
-function $panic() {
-  throw new $PanicError();
+function $oob() {
+  throw new Error("Index out of bounds");
 }
-const _M0FPB12random__seed = () => {
-  if (globalThis.crypto?.getRandomValues) {
-    const array = new Uint32Array(1);
-    globalThis.crypto.getRandomValues(array);
-    return array[0] | 0; // Convert to signed 32
-  } else {
-    return Math.floor(Math.random() * 0x100000000) | 0; // Fallback to Math.random
+class $PanicError extends Error {}
+function $panic(message) {
+  throw new $PanicError(message);
+}
+function _M0TPB13StringBuilder(param0) {
+  this.val = param0;
+}
+var _M0FPB12random__seed = () => {
+  const cryptoObj = globalThis.crypto;
+  if (cryptoObj != null && typeof cryptoObj.getRandomValues === "function") {
+    try {
+      const array = new Uint32Array(1);
+      cryptoObj.getRandomValues(array);
+      return array[0] | 0; // Convert to signed 32
+    } catch (_) {
+      // The host refuses Web Crypto here, e.g. Workers at module load
+    }
   }
+  return Math.floor(Math.random() * 0x100000000) | 0; // Fallback to Math.random
 };
 function _M0TPB6Hasher(param0) {
   this.acc = param0;
 }
-const _M0FPB19int__to__string__js = (x, radix) => {
+var _M0FPB19int__to__string__js = (x, radix) => {
   return x.toString(radix);
 };
-function _M0TPB4IterGRP49LING7167111moon_2degui3src7widgets8StepItemE(param0, param1) {
+function _M0TPB4IterGRPC16string10StringViewE(param0, param1) {
   this.f = param0;
   this.size_hint = param1;
 }
 function _M0TPB4IterGcE(param0, param1) {
   this.f = param0;
   this.size_hint = param1;
-}
-function $oob() {
-  throw new Error("Index out of bounds");
 }
 function _M0TPB8MutLocalGiE(param0) {
   this.val = param0;
@@ -266,11 +307,14 @@ function $make_array_len_and_init(a, b) {
   arr.fill(b);
   return arr;
 }
-const _M0MPB7JSArray4push = (arr, val) => { arr.push(val); };
-function _M0TPB4IterGRPC16string10StringViewE(param0, param1) {
-  this.f = param0;
-  this.size_hint = param1;
-}
+var _M0FPB13js__index__of = (s, start, end, p) => {
+  if (end - start < p.length) return -1;
+  if (end === s.length) return s.indexOf(p, start);
+  const i = s.substring(start, end).indexOf(p);
+  return i < 0 ? i : start + i;
+};
+var _M0FPB13js__substring = (s, start, end) => start === 0 && end === s.length ? s : s.substring(start, end);
+var _M0FPB22js__code__unit__string = (c) => String.fromCharCode(c);
 function _M0TPB8MutLocalGORPC16string10StringViewE(param0) {
   this.val = param0;
 }
@@ -296,27 +340,11 @@ function _M0TPB5EntryGmRP49LING7167111moon_2degui8examples6canvas9MineChunkE(par
   this.key = param4;
   this.value = param5;
 }
-const _M0MPB7JSArray4copy = (arr) => arr.slice(0);
-const _M0MPC16double6Double8mod__ffi = (a, b) => (a % b);
-const _M0MPB7JSArray11set__length = (arr, len) => { arr.length = len; };
-const _M0MPB7JSArray3pop = (arr) => arr.pop();
-const _M0MPB7JSArray6splice = (arr, idx, cnt) => arr.splice(idx, cnt);
+var _M0MPC16double6Double8mod__ffi = (a, b) => (a % b);
 function _M0TPC13ref3RefGiE(param0) {
   this.val = param0;
 }
-function _M0TPC17hashmap7HashMapGUsiEdE(param0, param1, param2, param3) {
-  this.entries = param0;
-  this.capacity = param1;
-  this.capacity_mask = param2;
-  this.size = param3;
-}
-function _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(param0, param1, param2, param3) {
-  this.entries = param0;
-  this.capacity = param1;
-  this.capacity_mask = param2;
-  this.size = param3;
-}
-function _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(param0, param1, param2, param3) {
+function _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(param0, param1, param2, param3) {
   this.entries = param0;
   this.capacity = param1;
   this.capacity_mask = param2;
@@ -334,31 +362,19 @@ function _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdbE(param0
   this.capacity_mask = param2;
   this.size = param3;
 }
-function _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(param0, param1, param2, param3) {
+function _M0TPC17hashmap7HashMapGUsiEdE(param0, param1, param2, param3) {
   this.entries = param0;
   this.capacity = param1;
   this.capacity_mask = param2;
   this.size = param3;
 }
-function _M0TPC17hashmap5EntryGUsiEdE(param0, param1, param2, param3) {
-  this.psl = param0;
-  this.hash = param1;
-  this.key = param2;
-  this.value = param3;
+function _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(param0, param1, param2, param3) {
+  this.entries = param0;
+  this.capacity = param1;
+  this.capacity_mask = param2;
+  this.size = param3;
 }
 function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(param0, param1, param2, param3) {
-  this.psl = param0;
-  this.hash = param1;
-  this.key = param2;
-  this.value = param3;
-}
-function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdiE(param0, param1, param2, param3) {
-  this.psl = param0;
-  this.hash = param1;
-  this.key = param2;
-  this.value = param3;
-}
-function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(param0, param1, param2, param3) {
   this.psl = param0;
   this.hash = param1;
   this.key = param2;
@@ -370,13 +386,19 @@ function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IddE(param0, 
   this.key = param2;
   this.value = param3;
 }
-function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(param0, param1, param2, param3) {
+function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdbE(param0, param1, param2, param3) {
   this.psl = param0;
   this.hash = param1;
   this.key = param2;
   this.value = param3;
 }
-function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdbE(param0, param1, param2, param3) {
+function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(param0, param1, param2, param3) {
+  this.psl = param0;
+  this.hash = param1;
+  this.key = param2;
+  this.value = param3;
+}
+function _M0TPC17hashmap5EntryGUsiEdE(param0, param1, param2, param3) {
   this.psl = param0;
   this.hash = param1;
   this.key = param2;
@@ -388,13 +410,18 @@ function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdsE(param0, 
   this.key = param2;
   this.value = param3;
 }
-function _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE4None() {}
-_M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE4None.prototype.$tag = 0;
-const _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE4None__ = new _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE4None();
-function _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE4Some(param0) {
-  this._0 = param0;
+function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(param0, param1, param2, param3) {
+  this.psl = param0;
+  this.hash = param1;
+  this.key = param2;
+  this.value = param3;
 }
-_M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE4Some.prototype.$tag = 1;
+function _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdiE(param0, param1, param2, param3) {
+  this.psl = param0;
+  this.hash = param1;
+  this.key = param2;
+  this.value = param3;
+}
 function _M0TP49LING7167111moon_2degui3src4math6Spring(param0, param1, param2, param3) {
   this.config = param0;
   this.current = param1;
@@ -418,6 +445,10 @@ function _M0TP49LING7167111moon_2degui3src4draw11SvgExporter(param0, param1, par
 }
 function _M0TP49LING7167111moon_2degui3src4draw8DrawList(param0) {
   this.commands = param0;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src4draw7DrawCmdE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Rect(param0, param1, param2) {
   this._0 = param0;
@@ -467,7 +498,7 @@ function _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Clip(param0) {
 _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Clip.prototype.$tag = 6;
 function _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd9ResetClip() {}
 _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd9ResetClip.prototype.$tag = 7;
-const _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd9ResetClip__ = new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd9ResetClip();
+var _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd9ResetClip__ = new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd9ResetClip();
 function _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd14LinearGradient(param0, param1, param2, param3, param4, param5) {
   this._0 = param0;
   this._1 = param1;
@@ -499,6 +530,18 @@ function _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdRP49LING7167111
   this.buf = param0;
   this.start = param1;
   this.end = param2;
+}
+function _M0TPB5ArrayGURP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4draw8DrawListEE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core2IdE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGURP49LING7167111moon_2degui3src4math4RectiEE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0TP49LING7167111moon_2degui3src4core11WidgetStyle(param0, param1, param2, param3, param4, param5, param6, param7, param8, param9, param10, param11, param12, param13, param14, param15, param16, param17, param18, param19, param20, param21, param22) {
   this.scale = param0;
@@ -575,7 +618,7 @@ function _M0TP49LING7167111moon_2degui3src4core7Painter(param0, param1, param2) 
 }
 function _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src4math4RectE4None() {}
 _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src4math4RectE4None.prototype.$tag = 0;
-const _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src4math4RectE4None__ = new _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src4math4RectE4None();
+var _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src4math4RectE4None__ = new _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src4math4RectE4None();
 function _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src4math4RectE4Some(param0) {
   this._0 = param0;
 }
@@ -626,6 +669,10 @@ function _M0TP49LING7167111moon_2degui3src4core12LayoutEngine(param0, param1, pa
   this.item_spacing = param3;
   this.auto_id_counter = param4;
 }
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core11LayoutScopeE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui3src4core11LayoutScope(param0, param1, param2, param3, param4, param5) {
   this.dir = param0;
   this.start_x = param1;
@@ -644,6 +691,10 @@ function _M0TP49LING7167111moon_2degui3src4core12LayerManager(param0, param1, pa
   this.blocking_rects = param6;
   this.prev_blocking_rects = param7;
 }
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4RectE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui3src4core8RawInput(param0, param1, param2, param3, param4, param5, param6, param7) {
   this.mouse_pos = param0;
   this.mouse_down = param1;
@@ -653,6 +704,10 @@ function _M0TP49LING7167111moon_2degui3src4core8RawInput(param0, param1, param2,
   this.text_input = param5;
   this.modifiers = param6;
   this.mouse_secondary_down = param7;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core5EventE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0TP49LING7167111moon_2degui3src4core10InputState(param0, param1, param2, param3, param4, param5, param6, param7, param8, param9, param10, param11, param12, param13, param14, param15, param16, param17, param18) {
   this.mouse_pos = param0;
@@ -675,8 +730,16 @@ function _M0TP49LING7167111moon_2degui3src4core10InputState(param0, param1, para
   this.modifiers = param17;
   this.events = param18;
 }
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core3KeyE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui3src4core7IdStack(param0) {
   this.stack = param0;
+}
+function _M0TPB5ArrayGmE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0TP49LING7167111moon_2degui3src4core12FocusManager(param0, param1, param2, param3, param4, param5, param6, param7, param8) {
   this.hot_id = param0;
@@ -811,6 +874,10 @@ function _M0TP49LING7167111moon_2degui3src7widgets6Rating(param0, param1, param2
   this.star_size = param5;
   this.spacing = param6;
 }
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets14PaginationItemE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui3src7widgets10Pagination(param0, param1, param2, param3, param4, param5) {
   this.id_salt = param0;
   this.current_page = param1;
@@ -829,11 +896,19 @@ function _M0TP49LING7167111moon_2degui3src7widgets6Button(param0, param1, param2
   this.primary = param2;
   this.size = param3;
 }
+function _M0TPB5ArrayGUsiEE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui3src9composite8TreeNode(param0, param1, param2, param3) {
   this.id = param0;
   this.label = param1;
   this.icon = param2;
   this.children = param3;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0TP49LING7167111moon_2degui3src9composite12FlatTreeNode(param0, param1, param2, param3, param4) {
   this.node = param0;
@@ -841,6 +916,10 @@ function _M0TP49LING7167111moon_2degui3src9composite12FlatTreeNode(param0, param
   this.is_expanded = param2;
   this.has_children = param3;
   this.parent_id = param4;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite12FlatTreeNodeE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0TP49LING7167111moon_2degui3src9composite16TreeViewResponse(param0, param1, param2, param3, param4) {
   this.selected_id = param0;
@@ -863,28 +942,40 @@ function _M0TP49LING7167111moon_2degui3src9composite13TableResponse(param0, para
   this.hovered_row = param3;
   this.clicked_row = param4;
 }
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4Vec2E(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui3src9composite8TextSpan(param0, param1) {
   this.text = param0;
   this.kind = param1;
 }
 function _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind6Normal() {}
 _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind6Normal.prototype.$tag = 0;
-const _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind6Normal__ = new _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind6Normal();
+var _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind6Normal__ = new _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind6Normal();
 function _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Bold() {}
 _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Bold.prototype.$tag = 1;
-const _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Bold__ = new _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Bold();
+var _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Bold__ = new _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Bold();
 function _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Code() {}
 _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Code.prototype.$tag = 2;
-const _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Code__ = new _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Code();
+var _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Code__ = new _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Code();
 function _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Link(param0) {
   this._0 = param0;
 }
 _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Link.prototype.$tag = 3;
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite9RichTokenE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0TP49LING7167111moon_2degui3src9composite9RichToken(param0, param1, param2, param3) {
   this.text = param0;
   this.kind = param1;
   this.is_cjk = param2;
   this.has_trailing_space = param3;
+}
+function _M0TPB5ArrayGUsRP49LING7167111moon_2degui3src9composite12TextSpanKindRP49LING7167111moon_2degui3src4math4RectEE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0TP49LING7167111moon_2degui3src9composite16RichTextResponse(param0, param1) {
   this.clicked_url = param0;
@@ -979,7 +1070,7 @@ function _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Split(param0, par
 _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Split.prototype.$tag = 1;
 function _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Empty() {}
 _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Empty.prototype.$tag = 2;
-const _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Empty__ = new _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Empty();
+var _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Empty__ = new _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Empty();
 function _M0TP49LING7167111moon_2degui3src9composite12DockResponse(param0, param1, param2, param3) {
   this.resp = param0;
   this.active_tab_changed = param1;
@@ -993,6 +1084,10 @@ function _M0TP49LING7167111moon_2degui3src9composite15ContextMenuItem(param0, pa
   this.disabled = param3;
   this.is_separator = param4;
   this.children = param5;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0TP49LING7167111moon_2degui3src9composite19ContextMenuResponse(param0, param1, param2, param3) {
   this.open = param0;
@@ -1011,6 +1106,10 @@ function _M0TP49LING7167111moon_2degui3src9composite22CommandPaletteResponse(par
   this.selected_id = param1;
   this.query = param2;
   this.selected_index = param3;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite11CommandItemE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0DTP49LING7167111moon_2degui3src4core5Event3Key(param0, param1, param2) {
   this._0 = param0;
@@ -1040,6 +1139,10 @@ function _M0TPB9ArrayViewGUmRP49LING7167111moon_2degui8examples6canvas9MineChunk
   this.buf = param0;
   this.start = param1;
   this.end = param2;
+}
+function _M0TPB5ArrayGUiiEE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
 }
 function _M0TPB8MutLocalGsE(param0) {
   this.val = param0;
@@ -1080,122 +1183,157 @@ function _M0TP49LING7167111moon_2degui8examples6canvas11FrameOutput(param0, para
   this.cursor = param9;
   this.navigate_url = param10;
 }
-function _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4None() {}
-_M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4None.prototype.$tag = 0;
-const _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4None__ = new _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4None();
-function _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4Some(param0) {
-  this._0 = param0;
+function _M0TPB9ArrayViewGRP49LING7167111moon_2degui3src4draw7DrawCmdE(param0, param1, param2) {
+  this.buf = param0;
+  this.start = param1;
+  this.end = param2;
 }
-_M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4Some.prototype.$tag = 1;
+var _M0FP49LING7167111moon_2degui8examples6canvas21install__canvas__host = (benchmark, gallery, studio, mines, commands, status, galleryCursor, studioCursor) => {
+   const drawList = list => ({ commands: commands(list) });
+   const frame = result => ({ ...result, draw_list: drawList(result.draw_list) });
+   globalThis.moon_step = (...args) => frame(benchmark(...args));
+   globalThis.moon_gallery_step = (...args) => drawList(gallery(...args));
+   globalThis.moon_studio_step = (...args) => drawList(studio(...args));
+   globalThis.moon_mines_step = (...args) => frame(mines(...args));
+   globalThis.moon_gallery_status = status;
+   globalThis.moon_gallery_cursor = galleryCursor;
+   globalThis.moon_studio_cursor = studioCursor;
+ };
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src5color5ColorE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
 function _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src9composite15NodeEditorStyleE4None() {}
 _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src9composite15NodeEditorStyleE4None.prototype.$tag = 0;
-const _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src9composite15NodeEditorStyleE4None__ = new _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src9composite15NodeEditorStyleE4None();
+var _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src9composite15NodeEditorStyleE4None__ = new _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src9composite15NodeEditorStyleE4None();
 function _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src9composite15NodeEditorStyleE4Some(param0) {
   this._0 = param0;
 }
 _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src9composite15NodeEditorStyleE4Some.prototype.$tag = 1;
 function _M0DTPC16option6OptionGOsE4None() {}
 _M0DTPC16option6OptionGOsE4None.prototype.$tag = 0;
-const _M0DTPC16option6OptionGOsE4None__ = new _M0DTPC16option6OptionGOsE4None();
+var _M0DTPC16option6OptionGOsE4None__ = new _M0DTPC16option6OptionGOsE4None();
 function _M0DTPC16option6OptionGOsE4Some(param0) {
   this._0 = param0;
 }
 _M0DTPC16option6OptionGOsE4Some.prototype.$tag = 1;
-const _M0FP092moonbitlang_2fcore_2fbuiltin_2fStringBuilder_24as_24_40moonbitlang_2fcore_2fbuiltin_2eLogger = { method_0: _M0IPB13StringBuilderPB6Logger13write__string, method_1: _M0IP016_24default__implPB6Logger16write__substringGRPB13StringBuilderE, method_2: _M0IPB13StringBuilderPB6Logger11write__view, method_3: _M0IPB13StringBuilderPB6Logger11write__char, method_4: _M0IP016_24default__implPB6Logger28write__string__interpolationGRPB13StringBuilderE, method_5: _M0IP016_24default__implPB6Logger5writeGRPB13StringBuilderE };
-const _M0MPB4Iter4nextN6constrS9855GRPC16string10StringViewE = 0;
-const _M0MPB4Iter4nextN6constrS9856GRPC16string10StringViewE = 0;
-const _M0MPB4Iter4nextN6constrS9855GcE = 0;
-const _M0MPB4Iter4nextN6constrS9856GcE = 0;
-const _M0MPB4Iter3newN6constrS9863GRP49LING7167111moon_2degui3src7widgets8StepItemE = 0;
-const _M0MPB4Iter3newN6constrS9863GcE = 0;
-const _M0MP49LING7167111moon_2degui3src5color5Color11transparentN6recordS36 = new _M0TP49LING7167111moon_2degui3src5color5Color(0, 0, 0, 0);
-const _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS38 = new _M0TP49LING7167111moon_2degui3src5color5Color(255, 255, 255, 255);
-const _M0FP49LING7167111moon_2degui3src4math2pi = 3.1415926535897931;
-const _M0MP49LING7167111moon_2degui3src4math12SpringConfig15default__springN6recordS193 = new _M0TP49LING7167111moon_2degui3src4math12SpringConfig(180, 26, 1);
-const _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197 = new _M0TP49LING7167111moon_2degui3src4math4Vec2(0, 0);
-const _M0MP49LING7167111moon_2degui3src4core2Id9with__intN5primeS273 = 1099511628211n;
-const _M0MP49LING7167111moon_2degui3src4core2Id10with__seedN5primeS294 = 1099511628211n;
-const _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579 = new _M0TP49LING7167111moon_2degui3src4core2Id(0n);
-const _M0MP49LING7167111moon_2degui3src4core9Modifiers4noneN6recordS1587 = new _M0TP49LING7167111moon_2degui3src4core9Modifiers(false, false, false, false);
-const _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS530 = "‹";
-const _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS546 = "...";
-const _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS554 = "›";
-const _M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__messageN7_2abindS2862 = "\n";
-const _M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS288 = "0123456789ABCDEF";
-const _M0MP49LING7167111moon_2degui3src9composite10TableStyle7defaultN6recordS3585 = new _M0TP49LING7167111moon_2degui3src9composite10TableStyle(32, 30, 6);
-const _M0MP49LING7167111moon_2degui3src9composite9PlotStyle7defaultN6recordS3586 = new _M0TP49LING7167111moon_2degui3src9composite9PlotStyle(280, 150, 38, 14, 14, 24, 280, 150, 8);
-const _M0MP49LING7167111moon_2degui3src9composite15NodeEditorStyle7defaultN6recordS3587 = new _M0TP49LING7167111moon_2degui3src9composite15NodeEditorStyle(160, 28, 5, 22, 6, 2, 24);
-const _M0MP49LING7167111moon_2degui3src9composite10FaderStyle7defaultN6recordS3589 = new _M0TP49LING7167111moon_2degui3src9composite10FaderStyle(44, 150, 6, 32, 20, 3);
-const _M0MP49LING7167111moon_2degui3src9composite15CodeEditorStyle7defaultN6recordS3590 = new _M0TP49LING7167111moon_2degui3src9composite15CodeEditorStyle(12.5, 11, 20, 44, 6);
-const _M0FP49LING7167111moon_2degui8examples6canvas19code__steps__sample = "// MoonBit Immediate-Mode Steps Navigation Widget\npub struct Steps {\n  id_salt : String\n  current : Int\n  items : Array[StepItem]\n}\n\npub fn Steps::show(self : Steps, ctx : @core.UIContext) -> Response {\n  let p = ctx.painter()\n  let count = self.items.length()\n  for i = 0; i < count; i = i + 1 {\n    let center = self.step_center(i)\n    let r = 12.0 * ctx.style.scale\n    if i < self.current {\n      // Centered vector checkmark geometry\n      p.add_circle(center, r, @color.Color::accent_primary())\n      let p1 = @math.Vec2::new(center.x - r * 0.42, center.y - r * 0.04)\n      let p2 = @math.Vec2::new(center.x - r * 0.10, center.y + r * 0.32)\n      let p3 = @math.Vec2::new(center.x + r * 0.44, center.y - r * 0.32)\n      p.add_line(p1, p2, @color.Color::white(), 1.8)\n      p.add_line(p2, p3, @color.Color::white(), 1.8)\n    }\n  }\n  ctx.allocate_space(@math.Vec2::new(ctx.available_width(), 48.0))\n}";
-const _M0FP49LING7167111moon_2degui8examples6canvas18code__mesh__sample = "// WebGL 2.0 2D Mesh Batching & Tessellation Pipeline\npub struct Vertex {\n  x : Float\n  y : Float\n  u : Float\n  v : Float\n  r : Float\n  g : Float\n  b : Float\n  a : Float\n} derive(Eq, Debug)\n\npub struct Mesh {\n  vertices : Array[Vertex]\n  indices : Array[Int]\n} derive(Eq, Debug)\n\npub fn tessellate_rect(\n  rect : @math.Rect,\n  color : @color.Color,\n  radius : Double\n) -> Mesh {\n  let mesh = Mesh::new()\n  // Direct zero-copy triangulation into GPU vertex buffer\n  mesh.append_rect_triangles(rect, color, radius)\n  mesh\n}";
-const _M0FP49LING7167111moon_2degui8examples6canvas21code__context__sample = "// Moon-EGUI Immediate-Mode Core Execution Context\npub struct UIContext {\n  input : InputState\n  id_stack : IdStack\n  layout : LayoutEngine\n  focus : FocusManager\n  layers : LayerManager\n  windows : WindowManager\n  memory : Memory\n  mut style : WidgetStyle\n  mut theme : Theme\n  mut cursor_icon : String\n  mut time : Double\n  mut frame_counter : Int\n}\n\npub fn UIContext::allocate_space(\n  self : UIContext,\n  size : @math.Vec2\n) -> (Id, @math.Rect, Response) {\n  let id = self.next_auto_id()\n  let rect = self.layout.allocate_rect(size)\n  // Hit-testing, focus, and pointer state evaluation\n  let resp = self.interact(id, rect)\n  (id, rect, resp)\n}";
-const _M0FP49LING7167111moon_2degui8examples6canvas17code__mod__sample = "module \"LING71671/moon-egui\"\n\nversion = \"0.6.0\"\n\nlicense = \"Apache-2.0\"\nreadme = \"README.md\"\nrepository = \"https://github.com/LING71671/moon-egui\"\ndescription = \"High-performance, pure MoonBit Immediate-Mode GUI library for WebAssembly, Canvas, and Games.\"\nkeywords = [\"gui\", \"egui\", \"imgui\", \"canvas\", \"wasm\", \"immediate-mode\", \"ui\"]";
-const _M0FP49LING7167111moon_2degui8examples6canvas20code__readme__sample = "# moon-egui\n\n**Lightweight Immediate-Mode GUI Library for MoonBit & WebAssembly**\n\n- 100% Pure MoonBit implementation with zero FFI dependencies\n- 42+ production-grade standard and composite widgets\n- Hardware-accelerated WebGL 2.0 mesh tessellation pipeline\n- 391 automated unit and headless integration tests (100% passing)\n\n```bash\nmoon add LING71671/moon-egui@0.6.0\n```";
-const _M0FP49LING7167111moon_2degui8examples6canvas5state = new _M0TP49LING7167111moon_2degui8examples6canvas14BenchmarkState(256, true, true, false, 5000, 5000, 0, 0, 0, 5000, 5000, 0.075, -1, -1, -1, 0, 0, 0, false, 0, false, 0, "", 1, true);
-const _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__footer__barN6legendS682 = "左键翻开 · 右键插旗 · 拖拽平移 · 滚轮缩放";
-const _M0FP49LING7167111moon_2degui8examples6canvas15logo__grid__128 = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041796, 29107075, 28976258, 28976258, 28910722, 28910466, 28910466, 28910723, 29042051, 29172870, 29172355, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29304199, 29107076, 29041795, 28976258, 28910466, 28910466, 28976258, 28976258, 28976258, 29041795, 29107845, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107076, 29107331, 29566601, 29763467, 29501064, 29238661, 29107588, 29107588, 29173125, 29304198, 29566601, 29763467, 29435527, 29172868, 29107332, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173123, 29107333, 29435528, 29763467, 29566601, 29304198, 29173124, 29107588, 29107588, 29238661, 29501064, 29763467, 29566601, 29041795, 29238405, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107332, 29172869, 29763467, 29173125, 28910721, 28844930, 28910722, 28910722, 28845185, 28845185, 28845185, 28910722, 28910721, 28844930, 28845186, 29304198, 29763467, 29238661, 28778879, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844931, 29303941, 29828747, 29304198, 28845186, 28844930, 28910721, 28910722, 28845185, 28845185, 28845185, 28910722, 28910722, 28844930, 28910721, 29173125, 29763467, 29238661, 29107331, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29172869, 29829004, 28976259, 28844930, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29369735, 29304198, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29369735, 29304199, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28844930, 29042051, 29829004, 29238405, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779904, 29304198, 29435528, 28779393, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28910723, 29829004, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779392, 29829004, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28779393, 29501064, 29303942, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779392, 29501064, 29041795, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28910722, 29763211, 28713855, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28713856, 29829004, 28910722, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107588, 29435527, 28844928, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28648063, 29632138, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107331, 29238406, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29041795, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28976259, 29566601, 28648576, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779391, 29435527, 29041795, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29566601, 28779393, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29501064, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107331, 29304198, 28582783, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29172868, 29107588, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697674, 28844931, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910979, 29697931, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29173125, 29173124, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29501065, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29435272, 28779392, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779393, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29566601, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714112, 29829004, 28779393, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29304198, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910207, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28779393, 29829004, 28779136, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29172869, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29107331, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845184, 29632137, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29632138, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29632137, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29697674, 28714112, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28975745, 29435272, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29369735, 28910467, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29304198, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976258, 29304198, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29566601, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29041795, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 28976259, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29632138, 28779649, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238662, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29369991, 28976769, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28976514, 29501064, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910465, 29697675, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28910465, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29107588, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697675, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29697674, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29173125, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28713602, 29632138, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29435528, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910721, 29369991, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29566601, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779905, 29697674, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107588, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29041796, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697675, 28910977, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779649, 29238662, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29304198, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29304198, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697674, 28910723, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29697931, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976259, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910979, 29632138, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29697675, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29632138, 28910210, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29501065, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29501064, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910464, 29632138, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29173125, 28910465, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779393, 29173125, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697674, 28779393, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910465, 29501064, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041795, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107588, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29566601, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910721, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29632137, 28844928, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910208, 29697674, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29435528, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29435528, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29501064, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28976258, 29304198, 28779649, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29566601, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29501065, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29304199, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29501065, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29632138, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107332, 28910466, 28910722, 29304198, 28779649, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29238662, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29238661, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28779649, 29304198, 28910465, 28844930, 29041796, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29697674, 28910721, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28910466, 29894540, 28845185, 0, 29107332, 29238662, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28976259, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28976258, 28976258, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29369735, 29041794, 0, 28845185, 29894541, 28910466, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29632138, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28910723, 29894540, 28910465, 0, 0, 28975745, 29369735, 28976259, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29501064, 28975746, 0, 0, 0, 0, 0, 0, 0, 0, 28779906, 29566601, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976259, 29304199, 0, 0, 0, 28910466, 29894540, 28910722, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29566601, 28779649, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 28976259, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28976258, 29697931, 28910723, 0, 0, 0, 0, 28713856, 29829004, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28779394, 29829003, 28844928, 0, 0, 0, 0, 28910722, 29763467, 28976259, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041795, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29697674, 28779394, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28844929, 29369735, 29238406, 28910721, 0, 0, 0, 0, 0, 0, 29041795, 29369734, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29632138, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 28845186, 29632138, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29369735, 28910466, 0, 0, 0, 0, 0, 0, 28976258, 29304198, 29369735, 28779393, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28779393, 29697674, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238662, 29041795, 28844929, 28845186, 28845186, 28844929, 28844929, 29107589, 29829004, 29238405, 0, 0, 0, 0, 0, 0, 0, 0, 28648063, 29369735, 28976258, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29369735, 28910721, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29304198, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976258, 29304198, 0, 0, 0, 0, 0, 0, 0, 0, 28779391, 29238405, 29829004, 29107588, 28844930, 28910465, 28845186, 28845186, 28844929, 29107332, 29107333, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714112, 29369735, 29697675, 29369735, 29369735, 29632138, 29697675, 29107333, 29042051, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29763467, 28844928, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29041796, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 28845186, 29041795, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29763468, 28845184, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238404, 29173125, 29763211, 29632138, 29369735, 29369735, 29763211, 29435271, 28582782, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238406, 28976515, 28976259, 29173124, 29107844, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041796, 29304198, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29304199, 0, 0, 0, 0, 0, 0, 0, 28714115, 29435527, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29304199, 28976258, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29107587, 28976003, 29042051, 29238406, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910209, 29435528, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697931, 28910467, 0, 0, 0, 0, 0, 0, 28976002, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29369735, 28910207, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779648, 29763467, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697675, 28910721, 0, 0, 0, 0, 0, 0, 28976003, 29697674, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28713601, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 29238662, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29435528, 28910978, 0, 0, 0, 0, 0, 0, 28844929, 29369991, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29238661, 28976003, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844928, 29632138, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107589, 28779393, 0, 0, 0, 0, 0, 0, 28844929, 29107588, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29566601, 28648319, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29697674, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29107588, 0, 0, 0, 0, 0, 0, 29238662, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29697675, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107588, 29172869, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29632138, 28910208, 0, 0, 0, 0, 28910466, 29697931, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29173125, 29107332, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714113, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28844931, 0, 0, 0, 0, 28910465, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697675, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29566601, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29566601, 28845186, 0, 0, 0, 0, 28910721, 29501064, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29632137, 28844928, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29238661, 28844929, 0, 0, 0, 0, 28779649, 29173125, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29107332, 29172868, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779391, 29829003, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976259, 28976258, 0, 0, 0, 0, 28976259, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28714113, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910721, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29566601, 28910980, 0, 0, 28845186, 29632138, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29435272, 28910465, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29304198, 28976258, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28910466, 0, 0, 28976514, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976258, 29238662, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714111, 29894540, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29632138, 28976258, 0, 0, 28845186, 29566601, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29960077, 28779137, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 29238662, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29107588, 28910722, 28910722, 28910465, 28845186, 29041796, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29304198, 28910723, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29566601, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29041796, 29697674, 29697674, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29501064, 29041794, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041540, 29042051, 28976258, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28844930, 28844930, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29238661, 28976259, 29041795, 29107331, 29107588, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107332, 29041796, 29107588, 29763467, 29566601, 29107588, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28976259, 29369735, 29697675, 29566601, 29041795, 29107333, 29172870, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29107588, 29763467, 29369735, 28845186, 28844930, 28910721, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28844930, 28910721, 29107588, 29697674, 29435527, 29238404, 29172870, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29172869, 29238662, 29632138, 28976258, 28844930, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28844929, 28845186, 29369735, 29697674, 29107332, 28976005, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041796, 29238406, 29632138, 28845185, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28844929, 29304199, 29632137, 29107333, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173125, 29829004, 28910722, 28844929, 28910722, 28910722, 28976771, 28977028, 28977284, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977284, 28977028, 28977027, 28910979, 28910722, 28845186, 28910721, 29697674, 29173124, 28779391, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29566601, 28779393, 28845186, 28976515, 28977028, 28910722, 28712061, 28644986, 28578937, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28578937, 28579193, 28645499, 28778367, 28976771, 28977028, 28910722, 28844930, 29173125, 29435527, 28779650, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29304197, 29238662, 28844930, 28910722, 28977028, 28778367, 28579193, 28910722, 29706391, 30502829, 31100093, 31365316, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431365, 31298754, 30900407, 30170787, 29309069, 28711548, 28645242, 28910722, 28976772, 28844930, 29041795, 29763211, 28779904, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173125, 29238662, 28844929, 28976771, 28910722, 28579193, 29374862, 31232191, 32758249, 33554174, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33288695, 32161241, 30370217, 28844416, 28711548, 28977028, 28845185, 28976259, 29632138, 28779392, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28976002, 29501065, 28844929, 28976771, 28844160, 28778367, 31033787, 33222903, 33554431, 33554431, 33554431, 33488125, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33488125, 33488382, 33554431, 33554431, 33554431, 32493027, 29839772, 28579450, 28977028, 28845185, 29107332, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714112, 29894540, 28779393, 28976771, 28843903, 29043590, 32227803, 33554431, 33554431, 33488125, 33488382, 33554431, 33554431, 33554431, 33488125, 33488382, 33488382, 33488125, 33554431, 33554431, 33554431, 33554431, 33488382, 33488125, 33487869, 33554174, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33488125, 33554431, 33488382, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33488125, 33488125, 33554431, 33488125, 30767795, 28644986, 28977028, 28844929, 29566601, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 29041796, 28910978, 28910465, 28910722, 32426721, 33554431, 33487868, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488126, 33554174, 33554431, 30635953, 28579450, 28977028, 28844930, 29697931, 28779392, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844931, 29763467, 28844930, 28977028, 28579450, 31497927, 33554431, 33422076, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554431, 31630539, 29972126, 29971870, 31498184, 33554174, 33554174, 33554431, 33421820, 32625381, 31564233, 30702259, 32890604, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33488126, 33554431, 33488125, 31696845, 33421307, 32095448, 32691687, 33554431, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33488382, 33422076, 29640598, 28712061, 28976771, 29369735, 28845184, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29173125, 28976515, 28777854, 29574036, 33487612, 33488382, 33554175, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 31099837, 28446326, 31232192, 31299011, 28512631, 30900407, 33554431, 33554431, 32757993, 29706904, 29109895, 28313970, 32293596, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33554431, 33554431, 32360415, 29507474, 28645755, 33554431, 30701489, 28380020, 31299011, 33422076, 33554431, 33488382, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33554431, 32028887, 28645499, 28976771, 28845186, 29369735, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041539, 29435528, 28845186, 28977028, 28579193, 31232192, 33554431, 33488125, 33554431, 33554431, 33554431, 33554431, 33554174, 33554431, 33222390, 28778110, 30701489, 33554431, 33554431, 30966969, 28645242, 33089777, 33554431, 33421820, 33554431, 31564490, 28512631, 32426721, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554431, 33023985, 30502829, 28446069, 29109639, 31696588, 33554174, 32757993, 30038945, 28379763, 29375375, 32161241, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33554175, 33355771, 29441168, 28778111, 28845443, 29763467, 28910209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763467, 28845186, 28976771, 28711548, 32227804, 33554431, 33488125, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 32492770, 28446326, 31829456, 33488125, 33488125, 32028886, 28446069, 32227547, 33554431, 33421820, 33554431, 31497928, 28446069, 32426464, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554174, 31697358, 29109639, 28777854, 31033531, 33223159, 33554431, 33554174, 33554431, 33554431, 32160985, 29442194, 28579193, 30502829, 33222389, 33554174, 33554175, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 30303655, 28645243, 28911491, 29435528, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29632137, 28910721, 28910979, 28844160, 32559332, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33488125, 33554431, 32293340, 28380533, 31962324, 33554431, 33554431, 32161497, 28446326, 32028373, 33554431, 33421819, 33554175, 31497928, 28446069, 32426464, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 29175432, 28910722, 32758762, 33554431, 33554431, 33422076, 33554431, 33488382, 33487612, 33554431, 33554431, 30502572, 28180590, 32359902, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33488125, 33554175, 30635697, 28644986, 28911491, 29107332, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29369735, 28845186, 28976771, 28711805, 32294622, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 32692200, 28446839, 31630283, 33554174, 33488382, 31896018, 28446069, 32492514, 33554431, 33421820, 33554175, 31497928, 28446069, 32426464, 33554175, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554175, 31099837, 28712062, 29441168, 31895506, 33554431, 33554431, 33554175, 33554431, 33554431, 32758506, 30369961, 28711548, 29773210, 33023472, 33554175, 33488638, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 30370474, 28645243, 28977027, 28910722, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845187, 29304198, 28910722, 28977284, 28579193, 31431878, 33554431, 33487869, 33554431, 33554431, 33554431, 33554431, 33554175, 33554174, 33421819, 29242251, 29839515, 33554431, 33554431, 30104738, 29043333, 33355257, 33554431, 33554431, 33554431, 31630283, 28512118, 32559075, 33554431, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33554431, 32426721, 29640598, 28313714, 29905564, 32492770, 33488382, 33156340, 30967482, 28645755, 28777854, 31299267, 33422076, 33554431, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33488125, 29574293, 28777853, 28911235, 28845185, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29304198, 28910722, 28976771, 28711549, 29840028, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 32160985, 28778110, 29839259, 29905821, 28711805, 31962324, 33554431, 33554431, 31298241, 29441168, 29308812, 28578937, 29507217, 29508243, 32492771, 33554431, 33488381, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 33554431, 31564490, 28778111, 28977285, 33554431, 31100093, 28049515, 30436523, 32957679, 33554431, 33554431, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33554431, 32360928, 28777598, 28976515, 28910722, 28845185, 29238662, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779393, 29369735, 28845186, 28910722, 28976771, 28645756, 32028630, 33554431, 33487869, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554431, 32956910, 31365060, 31299011, 32824812, 33554431, 33488382, 33554431, 32691687, 31896275, 32161241, 32293852, 32095192, 31962324, 33155827, 33488382, 33488125, 33488126, 33488125, 33488125, 33488125, 33488125, 33488126, 33488382, 33488382, 33554174, 33554175, 33554431, 33554431, 33488382, 33554175, 33554431, 33023728, 31034044, 33487869, 31829969, 31896275, 33554431, 33554431, 33488125, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33487869, 33554431, 30104481, 28645756, 28976771, 28910722, 28910722, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29632138, 28910721, 28910722, 28910979, 28844160, 29176458, 32957423, 33554431, 33487869, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33488125, 33488125, 33488125, 33487869, 33554431, 33554431, 33554175, 33554431, 33554431, 33488382, 33554174, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33487869, 33554431, 31365059, 28644986, 28977028, 28910722, 28845185, 29107588, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763211, 28844930, 28910722, 28910722, 28977028, 28711805, 29507730, 32890605, 33554431, 33488382, 33488125, 33554175, 33554431, 33554431, 33554431, 33488382, 33488125, 33487869, 33488125, 33488125, 33488125, 33554174, 33554431, 33554431, 33554431, 33554431, 33554431, 33487869, 33222902, 32891374, 32625638, 32360159, 32161498, 32094935, 32094679, 32161498, 32360672, 32625894, 32891374, 33223159, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33422076, 33488125, 33488125, 33488125, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33553918, 33487869, 33554431, 33554431, 31497928, 28711805, 28910979, 28910722, 28910722, 28910721, 29566601, 28910465, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107332, 28910722, 28910722, 28910722, 28910722, 28977028, 28711805, 29175945, 31829713, 33554431, 33554431, 33554431, 33488382, 33488125, 33488125, 33488125, 33488125, 33554174, 33554431, 33554431, 33554431, 33554431, 33156597, 32492770, 31696589, 30900919, 30171557, 29640342, 29242507, 28977284, 28844159, 28712061, 28711548, 28645499, 28645499, 28711548, 28777598, 28844160, 28977284, 29242507, 29640342, 30171043, 30834357, 31564233, 32294366, 33023729, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33488125, 33488125, 33488125, 33488125, 33554174, 33554431, 33554431, 33090035, 30569391, 28645499, 28910722, 28910978, 28910722, 28910722, 28844929, 29697675, 28976257, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779649, 29501064, 28910721, 28910722, 28910722, 28910722, 28977028, 28844160, 28645500, 30038176, 32028117, 33288952, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33089778, 32094936, 30901433, 29971870, 29241994, 28778110, 28579194, 28579193, 28645499, 28777598, 28844160, 28910465, 28910978, 28976771, 28976771, 28977027, 28977027, 28976771, 28911235, 28910978, 28910465, 28844160, 28777598, 28645499, 28579193, 28579193, 28711805, 29109383, 29706647, 30569391, 31630796, 32692200, 33487869, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 32825068, 31166399, 29242251, 28579450, 28976771, 28910978, 28910722, 28910722, 28910722, 29107588, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910721, 29566601, 28844929, 28910722, 28910722, 28910722, 28910722, 28910979, 28976771, 28711292, 28645755, 29375119, 30370474, 31299011, 31896275, 32227291, 31431366, 30038432, 29109896, 28645500, 28579193, 28711548, 28844160, 28910979, 28977028, 28977028, 28977028, 28976771, 28910979, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 28910979, 28976771, 28977028, 28977028, 28977028, 28976771, 28844673, 28712061, 28644986, 28579450, 28910465, 29574035, 30701489, 31962324, 32161498, 31762894, 30967225, 29972126, 28977284, 28579193, 28844160, 28977028, 28910722, 28910722, 28910722, 28910722, 28779393, 29829004, 28910209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29632138, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28976771, 28976771, 28778367, 28645242, 28579193, 28645243, 28711548, 28579450, 28645756, 28844417, 28977027, 28977028, 28976771, 28910979, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 28976771, 28977028, 28977028, 28910722, 28777854, 28579450, 28645499, 28711292, 28579450, 28579193, 28711548, 28910465, 28977028, 28910979, 28910722, 28910722, 28910722, 28910722, 28845185, 29501064, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173124, 29173125, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 28977028, 28977284, 28977028, 28976771, 28977028, 28977027, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976771, 28977028, 28977028, 28976771, 28977028, 28977028, 28976771, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29172869, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714109, 29369991, 29041795, 28779649, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29041795, 29435527, 28647809, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28713858, 29566601, 28976259, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107332, 29369735, 28648319, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714112, 29304198, 29173125, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28779393, 29435527, 29303941, 28779135, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28648065, 29238662, 29632138, 28844930, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 28910722, 29829003, 29238405, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173125, 29763211, 29107589, 28844930, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28845185, 29435528, 29304198, 29041796, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 29173125, 29763467, 29041795, 28844930, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29369735, 29632394, 29238661, 28910211, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238405, 29172868, 29763467, 29173125, 28910721, 28910979, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 28845443, 28910722, 29501064, 29632138, 29172868, 29042052, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29174151, 29107845, 29697674, 29368964, 28910209, 28911235, 28911235, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 28911235, 28910979, 28843647, 29368452, 29041795, 29108101, 29240457, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29171584, 28981135, 28978055, 29039228, 29039485, 28975232, 28910722, 28845699, 28845699, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 28911235, 28910465, 28974719, 29039228, 28909182, 29244818, 29379227, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28889329, 28826614, 28829951, 28827899, 28819429, 28805826, 28858274, 28914828, 28975745, 29104765, 29105021, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29039999, 29105022, 28846469, 28918934, 28798643, 29863897, 30926071, 31062015, 30929663, 30795000, 30793974, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825333, 28694002, 28759539, 28759539, 28825331, 28824562, 28824563, 28761079, 28697596, 28762875, 28823279, 28813527, 28805826, 28860841, 28845955, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910209, 28925350, 28812499, 28818402, 28760822, 28960511, 30732799, 30927354, 30860535, 30861048, 30861305, 30861304, 30861305, 30861561, 30795769, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28890867, 28825331, 28825331, 28759539, 28825076, 28825075, 28825075, 28825075, 28759795, 28825075, 28824818, 28824305, 28824818, 28825075, 28765183, 28759025, 28923811, 28910466, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910465, 28915599, 28810702, 28764927, 28693234, 29349617, 30992375, 30861560, 30927353, 30927353, 30927097, 30927097, 30993145, 30993145, 30927353, 30927352, 30926840, 30927097, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28824817, 28693748, 28759540, 28759795, 28759539, 28825332, 28890868, 28759796, 28759284, 28825075, 28759796, 28825075, 28890868, 28759796, 28759796, 28824049, 28828925, 28812756, 28912519, 29104765, 28910978, 28910722, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 28910722, 28910978, 28974975, 29104765, 28928687, 28631034, 29350646, 30992376, 31058169, 30992633, 30992633, 30992633, 30992633, 30992633, 30992633, 31058169, 30992633, 30992633, 31058681, 30729976, 28825333, 28759538, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28365556, 28628468, 28890868, 29087988, 29153780, 28825076, 28628466, 28825076, 28759539, 28825075, 28759540, 28825076, 28759540, 28759796, 28825076, 28759540, 28758769, 28763645, 28744911, 28976259, 28975232, 28845955, 28910722, 28910978, 28975745, 28975745, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29040769, 28910722, 28910722, 28910979, 28845443, 29170302, 28793509, 29090299, 30992375, 30992631, 31058681, 31058425, 31123961, 31123961, 31058425, 30992889, 31123961, 30992889, 30992888, 31189752, 29810422, 28628211, 28759539, 28759539, 28759795, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28496626, 28956661, 29810421, 30401783, 30927096, 30993144, 31124216, 30729975, 29022196, 28628210, 28825332, 28825587, 28759539, 28825331, 28825075, 28759539, 28759539, 28759026, 28828154, 28748503, 28976515, 28975489, 28845699, 28910722, 28910978, 29041025, 28848009, 28913288, 28975745, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 28849806, 28975746, 28910722, 28910722, 28910722, 28845955, 29170302, 28730795, 30536703, 31189239, 31058424, 31124216, 31124216, 31058680, 31124216, 31058680, 31058679, 31058424, 31386872, 30533111, 28825076, 28759539, 28825331, 28759284, 28759539, 28759794, 28760051, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825334, 28693748, 29876214, 30927096, 31321336, 31321338, 31124472, 31123960, 31123960, 31321080, 30795768, 28891123, 28759795, 28890611, 28759795, 28825075, 28825332, 28825332, 28825075, 28825846, 28823022, 28849292, 29106048, 28845699, 28910722, 28910722, 28976002, 28911493, 28811217, 28850061, 29040769, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29171328, 28805571, 28857762, 29170816, 28845698, 28910722, 28910722, 28911235, 28973950, 29332167, 31193343, 31123190, 31124474, 31123960, 31123960, 31124474, 31058424, 31123960, 31321338, 30598903, 28891123, 28694003, 28759539, 28759539, 28759539, 28825331, 28825331, 28825076, 28825332, 28890613, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759282, 28825333, 30598648, 31386617, 31321083, 31189753, 31255289, 31189753, 31189753, 31189753, 31189497, 31452153, 30270199, 28628211, 28825331, 28759538, 28825332, 28825588, 28759795, 28758769, 28698879, 28792995, 29236608, 28845698, 28910722, 28910722, 28845698, 29301632, 28733875, 28806340, 29301632, 28845442, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29171329, 28787348, 28752352, 28976515, 28976002, 28910722, 28910722, 28910978, 29041538, 28846469, 29804775, 31388157, 31255032, 31189753, 31255289, 31255545, 31387131, 31123961, 30007799, 28759795, 28759283, 28825076, 28825075, 28825075, 28759795, 28890868, 28759539, 28825331, 28825332, 28825332, 28825331, 28694004, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825333, 28824818, 28824820, 30598648, 31518459, 31190009, 31321081, 31321081, 31255801, 31190009, 31321081, 31321081, 31255801, 31321081, 31190009, 29022197, 28759284, 28825333, 28759540, 28825076, 28824562, 28894717, 28809934, 29041025, 28910978, 28910722, 28910722, 28910722, 29041282, 28847496, 28754407, 28915341, 29106305, 28845442, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29236609, 28809419, 28862124, 29301889, 28845442, 28910722, 28910722, 28845699, 29236608, 28725407, 29748991, 31057911, 31321081, 31189753, 30861304, 30138871, 29087988, 28627955, 28759796, 28890868, 28759284, 28825076, 28759540, 28825075, 28825332, 28759796, 28825589, 28825077, 28759539, 28694259, 28760052, 28825332, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759797, 28825331, 28562420, 29875958, 31517945, 31320825, 31321337, 31321337, 31321337, 31386873, 31321337, 31321337, 31321337, 31386873, 31321337, 31518201, 29548022, 28562674, 28759540, 28825076, 28825332, 28824563, 28828669, 28852885, 29171585, 28910979, 28910722, 28910722, 28910979, 29367425, 28800695, 28867257, 29367681, 28845442, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29171841, 28915855, 28818147, 28977286, 28976002, 28910722, 28910722, 28910722, 28910978, 29041538, 28614866, 29091067, 29350387, 29022452, 28759796, 28562675, 28694004, 28825076, 28825076, 28759796, 28759796, 28825333, 28825332, 28694003, 28759796, 28825332, 28825076, 28825332, 28759540, 28759796, 28825076, 28759539, 28825076, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28628208, 28759282, 28825076, 28891123, 28759796, 30992632, 31518201, 31452665, 31452665, 31452153, 31452665, 31452665, 31452665, 31452665, 31452152, 31452153, 31452665, 31649529, 29810165, 28628211, 28825075, 28825075, 28759026, 28762362, 28810704, 28975745, 28910978, 28910722, 28910722, 28845442, 29172098, 28914314, 28685792, 28978055, 29041282, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 29367682, 28802748, 28798127, 29498498, 28910979, 28910722, 28910722, 28910979, 29302658, 28857503, 28765951, 28561392, 28628466, 28825587, 28890868, 28825075, 28825332, 28759540, 28694004, 28825331, 28759282, 28825075, 28694003, 28693747, 28759795, 28890867, 28759795, 28759795, 28759283, 28759795, 28694003, 28825331, 28824819, 28694003, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825843, 28759796, 28825589, 28694003, 28628210, 29219060, 31321081, 31452409, 31452666, 31386873, 31452409, 31452409, 31452409, 31452409, 31452409, 31452409, 31452409, 31386873, 31583993, 29613557, 28628467, 28759538, 28759539, 28758768, 28764415, 28861611, 29236608, 28845698, 28910722, 28910722, 28910978, 29302915, 28803003, 28861355, 29433475, 28910979, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29106818, 28913802, 28880859, 28914059, 29106818, 28845186, 28910722, 28845186, 29106818, 28848009, 28756971, 28826103, 28759794, 28759282, 28759282, 28825075, 28825589, 28694003, 28759796, 28759282, 28759796, 28759539, 28759539, 28694003, 28825075, 28759539, 28759539, 28759539, 28759539, 28759539, 28759539, 28694003, 28759282, 28759796, 28825332, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759795, 28759797, 28825846, 28759796, 28825588, 28628468, 29416438, 31518202, 31583738, 31583738, 31583738, 31518202, 31518202, 31583738, 31518202, 31518202, 31518202, 31583994, 31583740, 31518202, 29088244, 28759795, 28825076, 28825076, 28824563, 28763133, 28920731, 29105792, 28845442, 28910722, 28910722, 28976002, 28845700, 28849292, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041282, 28847497, 28848265, 29041538, 28910722, 28910722, 28910722, 28910722, 28910979, 28812757, 28763391, 28758514, 28825332, 28825332, 28824820, 28824820, 28824820, 28825332, 28694004, 28694004, 28824820, 28824820, 28824820, 28694004, 28694004, 28825588, 28825334, 28759796, 28759284, 28890868, 28890868, 28825076, 28825846, 28825077, 28760053, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759797, 28825332, 28825075, 28759795, 28890867, 28956403, 28759283, 29153781, 31452666, 31649530, 31649530, 31649530, 31649530, 31649530, 31649786, 31649530, 31649530, 31715322, 31649530, 31846650, 30664183, 28628468, 28890868, 28759796, 28825076, 28758513, 28829695, 28854425, 29302401, 28845699, 28845442, 28910722, 28910722, 28910722, 29172098, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 28910978, 28910978, 28910978, 28910978, 28910978, 28910978, 28910978, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29106818, 29041282, 28910722, 28910722, 28845186, 28910978, 28910723, 28976259, 28879320, 28697340, 28759281, 28890867, 28759795, 28759795, 28759283, 28890867, 28759795, 28890867, 28759795, 28759795, 28759795, 28890867, 28759795, 28759281, 28759283, 28890867, 28759796, 29022196, 28759796, 28497137, 28627699, 28759795, 28825075, 28890868, 28759284, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759539, 28890869, 28890868, 28694002, 28694002, 28759538, 28825589, 28824821, 28562675, 30993144, 31912442, 31715322, 31781370, 31781370, 31715322, 31781370, 31780858, 31780858, 31780858, 31780858, 31583992, 29153781, 28694260, 28825332, 28825332, 28825332, 28824306, 28697597, 28803516, 29107075, 29499781, 29434245, 28910722, 28910722, 28910722, 28845442, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041539, 29434245, 29499781, 29434245, 29499781, 29499781, 29434245, 29434245, 29499781, 29237892, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28910722, 28910722, 28845186, 29237892, 29434245, 29630597, 28787862, 28762876, 28759026, 28694002, 28825077, 28825589, 28825589, 28825589, 28694002, 28825589, 28694002, 28825589, 28825589, 28825074, 28825077, 28760053, 28824818, 28890613, 28694005, 30335735, 31583738, 31255800, 30926840, 29744887, 28562930, 28759285, 28759282, 28825077, 28759794, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28694005, 28890870, 28824820, 28759798, 28825588, 28825588, 28825588, 28890356, 28562675, 29810679, 31912442, 31912187, 31912187, 31846650, 31912187, 31846650, 31846650, 31846394, 32174843, 31846651, 29416437, 28694003, 28890867, 28825075, 28825075, 28759539, 28825332, 28824560, 28633855, 28742600, 28989347, 28794534, 28847496, 29107075, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29172355, 28848523, 28796589, 28923041, 28922528, 28792225, 28858531, 28923041, 28922527, 28926633, 28855195, 29107075, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041540, 28855452, 29055396, 28995507, 28628212, 28695030, 28824820, 28824820, 28824820, 28759798, 28824820, 28824820, 28824820, 28628212, 28825588, 28824820, 28825588, 28825588, 28759796, 28759540, 28759794, 28627954, 29613301, 32043771, 32043771, 32043771, 32043771, 31912442, 30599160, 28693748, 28890870, 28890870, 28825077, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28693744, 28694003, 28694003, 28759795, 28890611, 28759795, 28890611, 28694003, 28759795, 28890611, 28562419, 30533111, 32175101, 31977723, 31912443, 31977979, 31977979, 32109051, 32109051, 31321082, 29284853, 28628209, 28825587, 28825587, 28825587, 28825587, 28759538, 28760051, 28825843, 28824048, 28633599, 28770303, 28770303, 28848778, 29303429, 28910723, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 29434502, 28917393, 28770303, 28834047, 28901375, 28901375, 28704767, 28770303, 28834047, 28704767, 28803517, 29303428, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29303428, 28805057, 28639231, 28569599, 28694003, 28628208, 28759795, 28890611, 28890611, 28759795, 28759795, 28890611, 28694003, 28890611, 28759027, 28890611, 28759795, 28759795, 28759282, 28825587, 28825075, 28627955, 30795768, 32240637, 31912443, 31977981, 31912187, 31912187, 32174845, 30401785, 28431091, 28956403, 28694003, 28825076, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28891127, 28693493, 28824821, 28825845, 28694005, 28825077, 28694002, 28825077, 28825845, 28694002, 28890613, 28824817, 28693493, 30598903, 32043515, 32175099, 32306429, 31977979, 31255801, 29942008, 28694004, 28694004, 28825588, 28760052, 28760052, 28759539, 28694259, 28759794, 28694005, 28628466, 28825845, 28757999, 28952041, 28964863, 28790941, 29761928, 28845186, 28910722, 28910722, 28910722, 28845186, 28845186, 28910723, 29631111, 28861612, 28897535, 28952812, 28823023, 28823023, 28823020, 28823023, 28691180, 28693234, 28753124, 28912518, 29303684, 28779650, 28845186, 28910722, 28910722, 28845186, 28779650, 29369221, 28846982, 28820455, 28758002, 28823020, 28825077, 28694002, 28694002, 28694002, 28825077, 28825845, 28694005, 28694002, 28825077, 28825845, 28694002, 28825077, 28825845, 28824821, 28825075, 28759796, 28825332, 28694004, 30927097, 32175099, 32044027, 32043515, 31977979, 31977977, 32175101, 31517945, 28759283, 28759029, 28825077, 28759797, 28759540, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28760053, 28759028, 28891380, 28890356, 28825588, 28825591, 28825588, 28825588, 28825588, 28825588, 28825588, 28694004, 28759796, 28496884, 30072823, 30402041, 29810422, 29153268, 28628468, 28496882, 28825076, 28825332, 28759540, 28694260, 28694260, 28759797, 28825847, 28890867, 28956404, 28890356, 28825588, 28825588, 28890356, 28825588, 28890356, 28915598, 29696904, 29238149, 28976259, 28976258, 29041795, 29369221, 29696904, 28786836, 28896255, 28890356, 28825588, 28825588, 28825588, 28825588, 28890356, 28825588, 28955121, 0, 28866488, 29173125, 29565831, 29107332, 28976258, 28976258, 29107332, 29565831, 29173382, 28802234, 0, 28757745, 28825588, 28890356, 28628212, 28890356, 28825588, 28891380, 28825588, 28825588, 28825588, 28825588, 28825588, 28825588, 28825588, 28628212, 28694259, 28759797, 28825076, 28890868, 28562418, 30270199, 32371963, 32043259, 32043771, 32043771, 32109307, 32109307, 31714809, 29153782, 28825075, 28891380, 28759796, 28759029, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28890099, 0, 28824559, 0, 28825587, 0, 28824563, 28824563, 0, 0, 28824563, 0, 28825587, 28825587, 0, 28167920, 28365809, 28627953, 28825075, 28956659, 28825075, 28825075, 28825077, 28693745, 28759280, 28955891, 0, 28824563, 28824559, 28824563, 0, 28825587, 28825587, 28824559, 0, 0, 28988320, 29109898, 28976772, 28910722, 28976772, 29044618, 28925349, 0, 0, 28824563, 28825587, 0, 0, 28824563, 0, 0, 28825587, 28691691, 0, 28807109, 29113233, 29042823, 28910723, 28910723, 29042822, 29047954, 28677575, 0, 28691691, 0, 0, 28825587, 0, 0, 0, 0, 28824563, 28824563, 0, 0, 28824563, 0, 0, 28824563, 28824563, 28825587, 28694003, 28825076, 28693747, 28825332, 31715065, 32568827, 32175355, 32175355, 32175099, 32437757, 31321337, 28628467, 0, 28562419, 0, 28824563, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825587, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29072080, 28805315, 28745426, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28818403, 28872135, 29002695, 28818403, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759797, 28759538, 28759795, 28628467, 29285109, 31518457, 32635389, 32634875, 32569339, 31978233, 29745145, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825332, 28825076, 28759795, 28628211, 28694003, 29745141, 30927095, 31517946, 29876213, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28694004, 28825073, 28891124, 28562417, 28299505, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1629 = 4;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1630 = 2;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1631 = 3;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1632 = 5;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1633 = 8;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1634 = 9;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1635 = 6;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1636 = 7;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1637 = 12;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1638 = 13;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1639 = 10;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1640 = 11;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1641 = 0;
-const _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1642 = 1;
-const _M0FPB4seed = _M0FPB12random__seed();
-const _M0MP49LING7167111moon_2degui3src4core13WindowManager3newN6constrS1578 = 32;
-const _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1580 = 128;
-const _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1581 = 128;
-const _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1582 = 128;
-const _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1583 = 64;
-const _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1584 = 32;
-const _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1585 = 256;
-const _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1586 = 64;
-const _M0MP49LING7167111moon_2degui3src4core9UIContext3newN6constrS1590 = 256;
-const _M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx = _M0MP49LING7167111moon_2degui3src4core9UIContext3new();
-const _M0FP49LING7167111moon_2degui8examples6canvas3ctx = _M0MP49LING7167111moon_2degui3src4core9UIContext3new();
-const _M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx = _M0MP49LING7167111moon_2degui3src4core9UIContext3new();
-const _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einnerN6constrS3591 = 0;
-const _M0FP49LING7167111moon_2degui8examples6canvas13studio__state = new _M0TP49LING7167111moon_2degui8examples6canvas11StudioState([new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("steps_mbt", "src/widgets/steps.mbt", "steps.mbt", _M0FP49LING7167111moon_2degui8examples6canvas19code__steps__sample), new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("mesh_mbt", "src/draw/mesh.mbt", "mesh.mbt", _M0FP49LING7167111moon_2degui8examples6canvas18code__mesh__sample), new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("context_mbt", "src/core/context.mbt", "context.mbt", _M0FP49LING7167111moon_2degui8examples6canvas21code__context__sample), new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("moon_mod", "moon.mod", "moon.mod", _M0FP49LING7167111moon_2degui8examples6canvas17code__mod__sample), new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("readme_md", "README.md", "README.md", _M0FP49LING7167111moon_2degui8examples6canvas20code__readme__sample)], [0, 1, 2], 0, 0.22, 0.72, [new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("=== Moon-EGUI Studio (100% Pure Canvas 2D / Wasm-GC) ===", _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary()), new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Zero HTML DOM elements. Full immediate-mode pipeline active.", _M0MP49LING7167111moon_2degui3src5color5Color15text__secondary()), new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Click files on left to switch, edit code in center, run commands below.", _M0MP49LING7167111moon_2degui3src5color5Color11text__muted()), new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("$ moon test", _M0MP49LING7167111moon_2degui3src5color5Color13accent__hover()), new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Total tests: 335, passed: 335, failed: 0 (100% passing).", _M0MP49LING7167111moon_2degui3src5color5Color7success())], 0, false, "", 0, ["root", "src", "widgets", "draw", "core"], false);
-const _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld3newN6constrS1643 = 64;
-const _M0FP49LING7167111moon_2degui8examples6canvas9mines__st = new _M0TP49LING7167111moon_2degui8examples6canvas10MinesState(_M0MP49LING7167111moon_2degui8examples6canvas9MineWorld3new(20260913n), -14, -12, 22, false, false, false, false, false, false, false);
-const _M0FP49LING7167111moon_2degui8examples6canvas10mines__ctx = _M0MP49LING7167111moon_2degui3src4core9UIContext3new();
-const _M0FP49LING7167111moon_2degui8examples6canvas14gallery__stateN6constrS1628 = "main_mbt";
-const _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state = new _M0TP49LING7167111moon_2degui8examples6canvas12GalleryState(0, true, false, false, true, true, false, true, false, 1, 1.25, 85, 120, 80, 1, 5, 0, 4.5, 1, 1, 1200, 25, 0, 6, 0.75, 0, 0.65, 0.65, 0, 1, 0, 0.68, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__stateN6constrS1628, ["src", "assets"], 0, "MoonBit Developer", "dev@moonbitlang.com", "///| Welcome to moon-egui native CodeEditor\npub fn render(ui : @core.UIContext) -> Unit {\n  ui.label(\"Pure MoonBit Wasm Engine!\")\n  @widgets.button(ui, \"Live Immediate-Mode\")\n}", [], false, "", 0, false, _M0MP49LING7167111moon_2degui3src4math4Vec23new(180, 140), "Ready", "", 0.45, "id", 0, [_M0MP49LING7167111moon_2degui3src9composite11TableColumn11new_2einner("id", "ID", 60, 50, true), _M0MP49LING7167111moon_2degui3src9composite11TableColumn11new_2einner("name", "Name", 140, 80, true), _M0MP49LING7167111moon_2degui3src9composite11TableColumn11new_2einner("role", "Role", 110, 70, true), _M0MP49LING7167111moon_2degui3src9composite11TableColumn11new_2einner("score", "Score", 80, 60, true)], 1, false, "None", 0, true, true, true, [12, 28, 19, 35, 22, 48, 38, 55, 42, 68, 60, 85], _M0MP49LING7167111moon_2degui3src5color5Color3rgb(79, 70, 229), "None", "None", _M0MP49LING7167111moon_2degui3src9composite8DockTree5split(0, 0.28, _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("explorer", "资源管理器", false), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("outline", "大纲视图", false)], 0), _M0MP49LING7167111moon_2degui3src9composite8DockTree5split(1, 0.62, _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("canvas", "CAD 视口", false), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("shader", "着色器源码", true)], 0), _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("console", "运行日志 (Output)", true), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("terminal", "终端 (Terminal)", true)], 0))), [_M0MP49LING7167111moon_2degui3src9composite8NodeItem3new("audio_src", "音频源 (Audio Source)", _M0MP49LING7167111moon_2degui3src4math4Vec23new(30, 40), _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4None__, new _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4Some([_M0MP49LING7167111moon_2degui3src9composite8NodePort6output("out_wav", "PCM Wave", undefined)]), _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary(), undefined), _M0MP49LING7167111moon_2degui3src9composite8NodeItem11new_2einner("dsp_filter", "低通滤波 (LowPass DSP)", _M0MP49LING7167111moon_2degui3src4math4Vec23new(240, 40), [_M0MP49LING7167111moon_2degui3src9composite8NodePort5input("in_audio", "Input", undefined)], [_M0MP49LING7167111moon_2degui3src9composite8NodePort6output("out_filtered", "Filtered", undefined)], _M0MP49LING7167111moon_2degui3src5color5Color7success(), undefined), _M0MP49LING7167111moon_2degui3src9composite8NodeItem3new("sink_out", "扬声器输出 (Audio Sink)", _M0MP49LING7167111moon_2degui3src4math4Vec23new(450, 70), new _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4Some([_M0MP49LING7167111moon_2degui3src9composite8NodePort5input("in_sink", "Left / Right", undefined)]), _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortEE4None__, _M0MP49LING7167111moon_2degui3src5color5Color7warning(), undefined)], [_M0MP49LING7167111moon_2degui3src9composite14NodeConnection3new("audio_src", "out_wav", "dsp_filter", "in_audio"), _M0MP49LING7167111moon_2degui3src9composite14NodeConnection3new("dsp_filter", "out_filtered", "sink_out", "in_sink")], 200, 120, _M0MP49LING7167111moon_2degui3src4math8Spring2D3new(_M0MP49LING7167111moon_2degui3src4math4Vec23new(200, 120), undefined), 180, 20, false, false);
-const _M0FP49LING7167111moon_2degui3src7widgets15button__primaryN6constrS3128 = true;
-const _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcaseN6constrS1654 = new _M0DTPC16option6OptionGdE4Some(560);
-const _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcaseN6constrS1655 = new _M0DTPC16option6OptionGdE4Some(560);
-const _M0FP49LING7167111moon_2degui8examples6canvas22draw__window__showcaseN6constrS1656 = "gallery_win";
-const _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einnerN5tupleS3129 = { _0: "...", _1: -1 };
-const _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS1647 = new _M0DTPC16option6OptionGdE4Some(24);
-const _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS1648 = new _M0DTPC16option6OptionGdE4Some(6);
-const _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS1649 = new _M0DTPC16option6OptionGdE4Some(18);
-const _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS1644 = "⌘C";
-const _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS1645 = "⌘V";
-const _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS1646 = "F12";
-const _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3121 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(1);
-const _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3122 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(2);
-const _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3123 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(3);
-const _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3124 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(4);
-const _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3125 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(5);
-const _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3126 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(1);
-const _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3127 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(1);
-const _M0MPC16string10StringView4findN6constrS9865 = 0;
-const _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS1650 = new _M0DTPC16option6OptionGdE4Some(0);
-const _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS1651 = new _M0DTPC16option6OptionGdE4Some(50);
-const _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS1652 = new _M0DTPC16option6OptionGdE4Some(-24);
-const _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS1653 = new _M0DTPC16option6OptionGdE4Some(24);
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite9PlotPointE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite10PlotSeriesE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TextSpanE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+function _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets8StepItemE(param0, param1) {
+  this.buf = param0;
+  this.len = param1;
+}
+var _M0FP092moonbitlang_2fcore_2fbuiltin_2fStringBuilder_24as_24_40moonbitlang_2fcore_2fbuiltin_2eLogger = { method_0: _M0IPB13StringBuilderPB6Logger13write__string, method_1: _M0IP016_24default__implPB6Logger16write__substringGRPB13StringBuilderE, method_2: _M0IPB13StringBuilderPB6Logger11write__view, method_3: _M0IPB13StringBuilderPB6Logger11write__char, method_4: _M0IP016_24default__implPB6Logger28write__string__interpolationGRPB13StringBuilderE, method_5: _M0IP016_24default__implPB6Logger5writeGRPB13StringBuilderE };
+var _M0MPB4Iter4nextN6constrS782GRPC16string10StringViewE = 0;
+var _M0MPB4Iter4nextN6constrS783GRPC16string10StringViewE = 0;
+var _M0MPB4Iter4nextN6constrS790GcE = 0;
+var _M0MPB4Iter4nextN6constrS791GcE = 0;
+var _M0MPB4Iter4IterN6constrS808GRPC16string10StringViewE = 0;
+var _M0MPB4Iter4IterN6constrS814GcE = 0;
+var _M0MP49LING7167111moon_2degui3src5color5Color11transparentN6recordS2317 = new _M0TP49LING7167111moon_2degui3src5color5Color(0, 0, 0, 0);
+var _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS2318 = new _M0TP49LING7167111moon_2degui3src5color5Color(255, 255, 255, 255);
+var _M0FP49LING7167111moon_2degui3src4math2pi = 3.1415926535897931;
+var _M0MP49LING7167111moon_2degui3src4math12SpringConfig15default__springN6recordS2321 = new _M0TP49LING7167111moon_2degui3src4math12SpringConfig(180, 26, 1);
+var _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365 = new _M0TP49LING7167111moon_2degui3src4math4Vec2(0, 0);
+var _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723 = new _M0TP49LING7167111moon_2degui3src4core2Id(0n);
+var _M0MP49LING7167111moon_2degui3src4core9Modifiers4noneN6recordS3138 = new _M0TP49LING7167111moon_2degui3src4core9Modifiers(false, false, false, false);
+var _M0MP49LING7167111moon_2degui3src9composite10TableStyle7defaultN6recordS5217 = new _M0TP49LING7167111moon_2degui3src9composite10TableStyle(32, 30, 6);
+var _M0MP49LING7167111moon_2degui3src9composite9PlotStyle7defaultN6recordS5536 = new _M0TP49LING7167111moon_2degui3src9composite9PlotStyle(280, 150, 38, 14, 14, 24, 280, 150, 8);
+var _M0MP49LING7167111moon_2degui3src9composite15NodeEditorStyle7defaultN6recordS5744 = new _M0TP49LING7167111moon_2degui3src9composite15NodeEditorStyle(160, 28, 5, 22, 6, 2, 24);
+var _M0MP49LING7167111moon_2degui3src9composite10FaderStyle7defaultN6recordS6192 = new _M0TP49LING7167111moon_2degui3src9composite10FaderStyle(44, 150, 6, 32, 20, 3);
+var _M0MP49LING7167111moon_2degui3src9composite15CodeEditorStyle7defaultN6recordS6948 = new _M0TP49LING7167111moon_2degui3src9composite15CodeEditorStyle(12.5, 11, 20, 44, 6);
+var _M0FP49LING7167111moon_2degui8examples6canvas19code__steps__sample = "// MoonBit Immediate-Mode Steps Navigation Widget\npub struct Steps {\n  id_salt : String\n  current : Int\n  items : Array[StepItem]\n}\n\npub fn Steps::show(self : Steps, ctx : @core.UIContext) -> Response {\n  let p = ctx.painter()\n  let count = self.items.length()\n  for i = 0; i < count; i = i + 1 {\n    let center = self.step_center(i)\n    let r = 12.0 * ctx.style.scale\n    if i < self.current {\n      // Centered vector checkmark geometry\n      p.add_circle(center, r, @color.Color::accent_primary())\n      let p1 = @math.Vec2::new(center.x - r * 0.42, center.y - r * 0.04)\n      let p2 = @math.Vec2::new(center.x - r * 0.10, center.y + r * 0.32)\n      let p3 = @math.Vec2::new(center.x + r * 0.44, center.y - r * 0.32)\n      p.add_line(p1, p2, @color.Color::white(), 1.8)\n      p.add_line(p2, p3, @color.Color::white(), 1.8)\n    }\n  }\n  ctx.allocate_space(@math.Vec2::new(ctx.available_width(), 48.0))\n}";
+var _M0FP49LING7167111moon_2degui8examples6canvas18code__mesh__sample = "// WebGL 2.0 2D Mesh Batching & Tessellation Pipeline\npub struct Vertex {\n  x : Float\n  y : Float\n  u : Float\n  v : Float\n  r : Float\n  g : Float\n  b : Float\n  a : Float\n} derive(Eq, Debug)\n\npub struct Mesh {\n  vertices : Array[Vertex]\n  indices : Array[Int]\n} derive(Eq, Debug)\n\npub fn tessellate_rect(\n  rect : @math.Rect,\n  color : @color.Color,\n  radius : Double\n) -> Mesh {\n  let mesh = Mesh::new()\n  // Direct zero-copy triangulation into GPU vertex buffer\n  mesh.append_rect_triangles(rect, color, radius)\n  mesh\n}";
+var _M0FP49LING7167111moon_2degui8examples6canvas21code__context__sample = "// Moon-EGUI Immediate-Mode Core Execution Context\npub struct UIContext {\n  input : InputState\n  id_stack : IdStack\n  layout : LayoutEngine\n  focus : FocusManager\n  layers : LayerManager\n  windows : WindowManager\n  memory : Memory\n  mut style : WidgetStyle\n  mut theme : Theme\n  mut cursor_icon : String\n  mut time : Double\n  mut frame_counter : Int\n}\n\npub fn UIContext::allocate_space(\n  self : UIContext,\n  size : @math.Vec2\n) -> (Id, @math.Rect, Response) {\n  let id = self.next_auto_id()\n  let rect = self.layout.allocate_rect(size)\n  // Hit-testing, focus, and pointer state evaluation\n  let resp = self.interact(id, rect)\n  (id, rect, resp)\n}";
+var _M0FP49LING7167111moon_2degui8examples6canvas17code__mod__sample = "module \"LING71671/moon-egui\"\n\nversion = \"0.6.1\"\n\nlicense = \"Apache-2.0\"\nreadme = \"README.md\"\nrepository = \"https://github.com/LING71671/moon-egui\"\ndescription = \"High-performance, pure MoonBit Immediate-Mode GUI library for WebAssembly, Canvas, and Games.\"\nkeywords = [\"gui\", \"egui\", \"imgui\", \"canvas\", \"wasm\", \"immediate-mode\", \"ui\"]";
+var _M0FP49LING7167111moon_2degui8examples6canvas20code__readme__sample = "# moon-egui\n\n**Lightweight Immediate-Mode GUI Library for MoonBit & WebAssembly**\n\n- 100% Pure MoonBit implementation with zero FFI dependencies\n- 42+ production-grade standard and composite widgets\n- Hardware-accelerated WebGL 2.0 mesh tessellation pipeline\n- 391 automated unit and headless integration tests (100% passing)\n\n```bash\nmoon add LING71671/moon-egui@0.6.1\n```";
+var _M0FP49LING7167111moon_2degui8examples6canvas5state = new _M0TP49LING7167111moon_2degui8examples6canvas14BenchmarkState(256, true, true, false, 5000, 5000, 0, 0, 0, 5000, 5000, 0.075, -1, -1, -1, 0, 0, 0, false, 0, false, 0, "", 1, true);
+var _M0FP49LING7167111moon_2degui8examples6canvas15logo__grid__128 = new _M0TPB5ArrayGiE([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041796, 29107075, 28976258, 28976258, 28910722, 28910466, 28910466, 28910723, 29042051, 29172870, 29172355, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29304199, 29107076, 29041795, 28976258, 28910466, 28910466, 28976258, 28976258, 28976258, 29041795, 29107845, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107076, 29107331, 29566601, 29763467, 29501064, 29238661, 29107588, 29107588, 29173125, 29304198, 29566601, 29763467, 29435527, 29172868, 29107332, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173123, 29107333, 29435528, 29763467, 29566601, 29304198, 29173124, 29107588, 29107588, 29238661, 29501064, 29763467, 29566601, 29041795, 29238405, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107332, 29172869, 29763467, 29173125, 28910721, 28844930, 28910722, 28910722, 28845185, 28845185, 28845185, 28910722, 28910721, 28844930, 28845186, 29304198, 29763467, 29238661, 28778879, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844931, 29303941, 29828747, 29304198, 28845186, 28844930, 28910721, 28910722, 28845185, 28845185, 28845185, 28910722, 28910722, 28844930, 28910721, 29173125, 29763467, 29238661, 29107331, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29172869, 29829004, 28976259, 28844930, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29369735, 29304198, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29369735, 29304199, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28844930, 29042051, 29829004, 29238405, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779904, 29304198, 29435528, 28779393, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28910723, 29829004, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779392, 29829004, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28779393, 29501064, 29303942, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779392, 29501064, 29041795, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28910722, 29763211, 28713855, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28713856, 29829004, 28910722, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107588, 29435527, 28844928, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28648063, 29632138, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107331, 29238406, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29041795, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28976259, 29566601, 28648576, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779391, 29435527, 29041795, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29566601, 28779393, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29501064, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107331, 29304198, 28582783, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29172868, 29107588, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697674, 28844931, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910979, 29697931, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29173125, 29173124, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29501065, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29435272, 28779392, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779393, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29566601, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714112, 29829004, 28779393, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29304198, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910207, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28779393, 29829004, 28779136, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29172869, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29107331, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845184, 29632137, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29632138, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29632137, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29697674, 28714112, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28975745, 29435272, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29369735, 28910467, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29304198, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976258, 29304198, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29566601, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29041795, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 28976259, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29632138, 28779649, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238662, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29369991, 28976769, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28976514, 29501064, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910465, 29697675, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28910465, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29107588, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697675, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29697674, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29173125, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28713602, 29632138, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29435528, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910721, 29369991, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29566601, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779905, 29697674, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107588, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29041796, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697675, 28910977, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779649, 29238662, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29304198, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29304198, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697674, 28910723, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29697931, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976259, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910979, 29632138, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29697675, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29632138, 28910210, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29501065, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29501064, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910464, 29632138, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29173125, 28910465, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779393, 29173125, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697674, 28779393, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910465, 29501064, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041795, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107588, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29566601, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910721, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29632137, 28844928, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910208, 29697674, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29435528, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29435528, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29501064, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28976258, 29304198, 28779649, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29566601, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29501065, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29304199, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29501065, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29632138, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107332, 28910466, 28910722, 29304198, 28779649, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29238662, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29238661, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28779649, 29304198, 28910465, 28844930, 29041796, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29697674, 28910721, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28910466, 29894540, 28845185, 0, 29107332, 29238662, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28976259, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28976258, 28976258, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29369735, 29041794, 0, 28845185, 29894541, 28910466, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29632138, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28910723, 29894540, 28910465, 0, 0, 28975745, 29369735, 28976259, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29501064, 28975746, 0, 0, 0, 0, 0, 0, 0, 0, 28779906, 29566601, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976259, 29304199, 0, 0, 0, 28910466, 29894540, 28910722, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29566601, 28779649, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 28976259, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28976258, 29697931, 28910723, 0, 0, 0, 0, 28713856, 29829004, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28779394, 29829003, 28844928, 0, 0, 0, 0, 28910722, 29763467, 28976259, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041795, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29697674, 28779394, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28844929, 29369735, 29238406, 28910721, 0, 0, 0, 0, 0, 0, 29041795, 29369734, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29632138, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 28845186, 29632138, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29369735, 28910466, 0, 0, 0, 0, 0, 0, 28976258, 29304198, 29369735, 28779393, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28779393, 29697674, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238662, 29041795, 28844929, 28845186, 28845186, 28844929, 28844929, 29107589, 29829004, 29238405, 0, 0, 0, 0, 0, 0, 0, 0, 28648063, 29369735, 28976258, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29369735, 28910721, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29304198, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976258, 29304198, 0, 0, 0, 0, 0, 0, 0, 0, 28779391, 29238405, 29829004, 29107588, 28844930, 28910465, 28845186, 28845186, 28844929, 29107332, 29107333, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714112, 29369735, 29697675, 29369735, 29369735, 29632138, 29697675, 29107333, 29042051, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29763467, 28844928, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29041796, 28844930, 0, 0, 0, 0, 0, 0, 0, 0, 28845186, 29041795, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29763468, 28845184, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238404, 29173125, 29763211, 29632138, 29369735, 29369735, 29763211, 29435271, 28582782, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238406, 28976515, 28976259, 29173124, 29107844, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041796, 29304198, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29304199, 0, 0, 0, 0, 0, 0, 0, 28714115, 29435527, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29304199, 28976258, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29107587, 28976003, 29042051, 29238406, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910209, 29435528, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697931, 28910467, 0, 0, 0, 0, 0, 0, 28976002, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29369735, 28910207, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779648, 29763467, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697675, 28910721, 0, 0, 0, 0, 0, 0, 28976003, 29697674, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28713601, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 29238662, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29435528, 28910978, 0, 0, 0, 0, 0, 0, 28844929, 29369991, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29238661, 28976003, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844928, 29632138, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107589, 28779393, 0, 0, 0, 0, 0, 0, 28844929, 29107588, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29566601, 28648319, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29697674, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29107588, 0, 0, 0, 0, 0, 0, 29238662, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29697675, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107588, 29172869, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29632138, 28910208, 0, 0, 0, 0, 28910466, 29697931, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29173125, 29107332, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714113, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28844931, 0, 0, 0, 0, 28910465, 29763211, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29697675, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29566601, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29566601, 28845186, 0, 0, 0, 0, 28910721, 29501064, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29632137, 28844928, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29238661, 28844929, 0, 0, 0, 0, 28779649, 29173125, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29107332, 29172868, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779391, 29829003, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976259, 28976258, 0, 0, 0, 0, 28976259, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763211, 28714113, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910721, 29369735, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29566601, 28910980, 0, 0, 28845186, 29632138, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29435272, 28910465, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29304198, 28976258, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844930, 29763467, 28910466, 0, 0, 28976514, 29763467, 28844930, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976258, 29238662, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714111, 29894540, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 29632138, 28976258, 0, 0, 28845186, 29566601, 28910721, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29960077, 28779137, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 29238662, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29107588, 28910722, 28910722, 28910465, 28845186, 29041796, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29304198, 28910723, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29566601, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29041796, 29697674, 29697674, 29041795, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29501064, 29041794, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041540, 29042051, 28976258, 28910722, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28844930, 28844930, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29238661, 28976259, 29041795, 29107331, 29107588, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107332, 29041796, 29107588, 29763467, 29566601, 29107588, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28976259, 29369735, 29697675, 29566601, 29041795, 29107333, 29172870, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29107588, 29763467, 29369735, 28845186, 28844930, 28910721, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28844930, 28910721, 29107588, 29697674, 29435527, 29238404, 29172870, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29172869, 29238662, 29632138, 28976258, 28844930, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 28844929, 28845186, 29369735, 29697674, 29107332, 28976005, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041796, 29238406, 29632138, 28845185, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28844929, 29304199, 29632137, 29107333, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173125, 29829004, 28910722, 28844929, 28910722, 28910722, 28976771, 28977028, 28977284, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977028, 28977284, 28977028, 28977027, 28910979, 28910722, 28845186, 28910721, 29697674, 29173124, 28779391, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238661, 29566601, 28779393, 28845186, 28976515, 28977028, 28910722, 28712061, 28644986, 28578937, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28579193, 28578937, 28579193, 28645499, 28778367, 28976771, 28977028, 28910722, 28844930, 29173125, 29435527, 28779650, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29304197, 29238662, 28844930, 28910722, 28977028, 28778367, 28579193, 28910722, 29706391, 30502829, 31100093, 31365316, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431109, 31431365, 31298754, 30900407, 30170787, 29309069, 28711548, 28645242, 28910722, 28976772, 28844930, 29041795, 29763211, 28779904, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173125, 29238662, 28844929, 28976771, 28910722, 28579193, 29374862, 31232191, 32758249, 33554174, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33288695, 32161241, 30370217, 28844416, 28711548, 28977028, 28845185, 28976259, 29632138, 28779392, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28976002, 29501065, 28844929, 28976771, 28844160, 28778367, 31033787, 33222903, 33554431, 33554431, 33554431, 33488125, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33487869, 33488125, 33488382, 33554431, 33554431, 33554431, 32493027, 29839772, 28579450, 28977028, 28845185, 29107332, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714112, 29894540, 28779393, 28976771, 28843903, 29043590, 32227803, 33554431, 33554431, 33488125, 33488382, 33554431, 33554431, 33554431, 33488125, 33488382, 33488382, 33488125, 33554431, 33554431, 33554431, 33554431, 33488382, 33488125, 33487869, 33554174, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33488125, 33554431, 33488382, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33488125, 33488125, 33554431, 33488125, 30767795, 28644986, 28977028, 28844929, 29566601, 28845186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 29041796, 28910978, 28910465, 28910722, 32426721, 33554431, 33487868, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488126, 33554174, 33554431, 30635953, 28579450, 28977028, 28844930, 29697931, 28779392, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844931, 29763467, 28844930, 28977028, 28579450, 31497927, 33554431, 33422076, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554431, 31630539, 29972126, 29971870, 31498184, 33554174, 33554174, 33554431, 33421820, 32625381, 31564233, 30702259, 32890604, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33488126, 33554431, 33488125, 31696845, 33421307, 32095448, 32691687, 33554431, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33488382, 33422076, 29640598, 28712061, 28976771, 29369735, 28845184, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845185, 29173125, 28976515, 28777854, 29574036, 33487612, 33488382, 33554175, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 31099837, 28446326, 31232192, 31299011, 28512631, 30900407, 33554431, 33554431, 32757993, 29706904, 29109895, 28313970, 32293596, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33554431, 33554431, 32360415, 29507474, 28645755, 33554431, 30701489, 28380020, 31299011, 33422076, 33554431, 33488382, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33554431, 32028887, 28645499, 28976771, 28845186, 29369735, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041539, 29435528, 28845186, 28977028, 28579193, 31232192, 33554431, 33488125, 33554431, 33554431, 33554431, 33554431, 33554174, 33554431, 33222390, 28778110, 30701489, 33554431, 33554431, 30966969, 28645242, 33089777, 33554431, 33421820, 33554431, 31564490, 28512631, 32426721, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554431, 33023985, 30502829, 28446069, 29109639, 31696588, 33554174, 32757993, 30038945, 28379763, 29375375, 32161241, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33554175, 33355771, 29441168, 28778111, 28845443, 29763467, 28910209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763467, 28845186, 28976771, 28711548, 32227804, 33554431, 33488125, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 32492770, 28446326, 31829456, 33488125, 33488125, 32028886, 28446069, 32227547, 33554431, 33421820, 33554431, 31497928, 28446069, 32426464, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554174, 31697358, 29109639, 28777854, 31033531, 33223159, 33554431, 33554174, 33554431, 33554431, 32160985, 29442194, 28579193, 30502829, 33222389, 33554174, 33554175, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 30303655, 28645243, 28911491, 29435528, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29632137, 28910721, 28910979, 28844160, 32559332, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33488125, 33554431, 32293340, 28380533, 31962324, 33554431, 33554431, 32161497, 28446326, 32028373, 33554431, 33421819, 33554175, 31497928, 28446069, 32426464, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 29175432, 28910722, 32758762, 33554431, 33554431, 33422076, 33554431, 33488382, 33487612, 33554431, 33554431, 30502572, 28180590, 32359902, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33488125, 33554175, 30635697, 28644986, 28911491, 29107332, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844930, 29369735, 28845186, 28976771, 28711805, 32294622, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 32692200, 28446839, 31630283, 33554174, 33488382, 31896018, 28446069, 32492514, 33554431, 33421820, 33554175, 31497928, 28446069, 32426464, 33554175, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554175, 31099837, 28712062, 29441168, 31895506, 33554431, 33554431, 33554175, 33554431, 33554431, 32758506, 30369961, 28711548, 29773210, 33023472, 33554175, 33488638, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 30370474, 28645243, 28977027, 28910722, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28845187, 29304198, 28910722, 28977284, 28579193, 31431878, 33554431, 33487869, 33554431, 33554431, 33554431, 33554431, 33554175, 33554174, 33421819, 29242251, 29839515, 33554431, 33554431, 30104738, 29043333, 33355257, 33554431, 33554431, 33554431, 31630283, 28512118, 32559075, 33554431, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33554431, 32426721, 29640598, 28313714, 29905564, 32492770, 33488382, 33156340, 30967482, 28645755, 28777854, 31299267, 33422076, 33554431, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33488125, 29574293, 28777853, 28911235, 28845185, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29304198, 28910722, 28976771, 28711549, 29840028, 33554431, 33488126, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 32160985, 28778110, 29839259, 29905821, 28711805, 31962324, 33554431, 33554431, 31298241, 29441168, 29308812, 28578937, 29507217, 29508243, 32492771, 33554431, 33488381, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 33554431, 31564490, 28778111, 28977285, 33554431, 31100093, 28049515, 30436523, 32957679, 33554431, 33554431, 33554175, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33554431, 32360928, 28777598, 28976515, 28910722, 28845185, 29238662, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779393, 29369735, 28845186, 28910722, 28976771, 28645756, 32028630, 33554431, 33487869, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33554431, 32956910, 31365060, 31299011, 32824812, 33554431, 33488382, 33554431, 32691687, 31896275, 32161241, 32293852, 32095192, 31962324, 33155827, 33488382, 33488125, 33488126, 33488125, 33488125, 33488125, 33488125, 33488126, 33488382, 33488382, 33554174, 33554175, 33554431, 33554431, 33488382, 33554175, 33554431, 33023728, 31034044, 33487869, 31829969, 31896275, 33554431, 33554431, 33488125, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554175, 33487869, 33554431, 30104481, 28645756, 28976771, 28910722, 28910722, 28910722, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910722, 29632138, 28910721, 28910722, 28910979, 28844160, 29176458, 32957423, 33554431, 33487869, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33488382, 33488125, 33488125, 33488125, 33487869, 33554431, 33554431, 33554175, 33554431, 33554431, 33488382, 33554174, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33487869, 33554431, 31365059, 28644986, 28977028, 28910722, 28845185, 29107588, 28844929, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910466, 29763211, 28844930, 28910722, 28910722, 28977028, 28711805, 29507730, 32890605, 33554431, 33488382, 33488125, 33554175, 33554431, 33554431, 33554431, 33488382, 33488125, 33487869, 33488125, 33488125, 33488125, 33554174, 33554431, 33554431, 33554431, 33554431, 33554431, 33487869, 33222902, 32891374, 32625638, 32360159, 32161498, 32094935, 32094679, 32161498, 32360672, 32625894, 32891374, 33223159, 33488382, 33554431, 33554431, 33554431, 33554431, 33554431, 33554174, 33422076, 33488125, 33488125, 33488125, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33553918, 33487869, 33554431, 33554431, 31497928, 28711805, 28910979, 28910722, 28910722, 28910721, 29566601, 28910465, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29107332, 28910722, 28910722, 28910722, 28910722, 28977028, 28711805, 29175945, 31829713, 33554431, 33554431, 33554431, 33488382, 33488125, 33488125, 33488125, 33488125, 33554174, 33554431, 33554431, 33554431, 33554431, 33156597, 32492770, 31696589, 30900919, 30171557, 29640342, 29242507, 28977284, 28844159, 28712061, 28711548, 28645499, 28645499, 28711548, 28777598, 28844160, 28977284, 29242507, 29640342, 30171043, 30834357, 31564233, 32294366, 33023729, 33554431, 33554431, 33554431, 33554431, 33554431, 33488125, 33488125, 33488125, 33488125, 33488125, 33554174, 33554431, 33554431, 33090035, 30569391, 28645499, 28910722, 28910978, 28910722, 28910722, 28844929, 29697675, 28976257, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28779649, 29501064, 28910721, 28910722, 28910722, 28910722, 28977028, 28844160, 28645500, 30038176, 32028117, 33288952, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 33089778, 32094936, 30901433, 29971870, 29241994, 28778110, 28579194, 28579193, 28645499, 28777598, 28844160, 28910465, 28910978, 28976771, 28976771, 28977027, 28977027, 28976771, 28911235, 28910978, 28910465, 28844160, 28777598, 28645499, 28579193, 28579193, 28711805, 29109383, 29706647, 30569391, 31630796, 32692200, 33487869, 33554431, 33554431, 33554431, 33554431, 33554431, 33554431, 32825068, 31166399, 29242251, 28579450, 28976771, 28910978, 28910722, 28910722, 28910722, 29107588, 28910466, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28910721, 29566601, 28844929, 28910722, 28910722, 28910722, 28910722, 28910979, 28976771, 28711292, 28645755, 29375119, 30370474, 31299011, 31896275, 32227291, 31431366, 30038432, 29109896, 28645500, 28579193, 28711548, 28844160, 28910979, 28977028, 28977028, 28977028, 28976771, 28910979, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 28910979, 28976771, 28977028, 28977028, 28977028, 28976771, 28844673, 28712061, 28644986, 28579450, 28910465, 29574035, 30701489, 31962324, 32161498, 31762894, 30967225, 29972126, 28977284, 28579193, 28844160, 28977028, 28910722, 28910722, 28910722, 28910722, 28779393, 29829004, 28910209, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28844929, 29632138, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28976771, 28976771, 28778367, 28645242, 28579193, 28645243, 28711548, 28579450, 28645756, 28844417, 28977027, 28977028, 28976771, 28910979, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 28976771, 28977028, 28977028, 28910722, 28777854, 28579450, 28645499, 28711292, 28579450, 28579193, 28711548, 28910465, 28977028, 28910979, 28910722, 28910722, 28910722, 28910722, 28845185, 29501064, 28845185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173124, 29173125, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 28977028, 28977284, 28977028, 28976771, 28977028, 28977027, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28976771, 28977028, 28977028, 28976771, 28977028, 28977028, 28976771, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29172869, 29173125, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714109, 29369991, 29041795, 28779649, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29041795, 29435527, 28647809, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28713858, 29566601, 28976259, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845185, 29107332, 29369735, 28648319, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28714112, 29304198, 29173125, 28844929, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28779393, 29435527, 29303941, 28779135, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28648065, 29238662, 29632138, 28844930, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910721, 28910722, 29829003, 29238405, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29173125, 29763211, 29107589, 28844930, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28845185, 29435528, 29304198, 29041796, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29041795, 29173125, 29763467, 29041795, 28844930, 28845185, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28844929, 29369735, 29632394, 29238661, 28910211, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29238405, 29172868, 29763467, 29173125, 28910721, 28910979, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 28845443, 28910722, 29501064, 29632138, 29172868, 29042052, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29174151, 29107845, 29697674, 29368964, 28910209, 28911235, 28911235, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 28911235, 28910979, 28843647, 29368452, 29041795, 29108101, 29240457, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29171584, 28981135, 28978055, 29039228, 29039485, 28975232, 28910722, 28845699, 28845699, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 28911235, 28910465, 28974719, 29039228, 28909182, 29244818, 29379227, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28889329, 28826614, 28829951, 28827899, 28819429, 28805826, 28858274, 28914828, 28975745, 29104765, 29105021, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29039999, 29105022, 28846469, 28918934, 28798643, 29863897, 30926071, 31062015, 30929663, 30795000, 30793974, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825333, 28694002, 28759539, 28759539, 28825331, 28824562, 28824563, 28761079, 28697596, 28762875, 28823279, 28813527, 28805826, 28860841, 28845955, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910209, 28925350, 28812499, 28818402, 28760822, 28960511, 30732799, 30927354, 30860535, 30861048, 30861305, 30861304, 30861305, 30861561, 30795769, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28890867, 28825331, 28825331, 28759539, 28825076, 28825075, 28825075, 28825075, 28759795, 28825075, 28824818, 28824305, 28824818, 28825075, 28765183, 28759025, 28923811, 28910466, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910465, 28915599, 28810702, 28764927, 28693234, 29349617, 30992375, 30861560, 30927353, 30927353, 30927097, 30927097, 30993145, 30993145, 30927353, 30927352, 30926840, 30927097, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28824817, 28693748, 28759540, 28759795, 28759539, 28825332, 28890868, 28759796, 28759284, 28825075, 28759796, 28825075, 28890868, 28759796, 28759796, 28824049, 28828925, 28812756, 28912519, 29104765, 28910978, 28910722, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 28910722, 28910978, 28974975, 29104765, 28928687, 28631034, 29350646, 30992376, 31058169, 30992633, 30992633, 30992633, 30992633, 30992633, 30992633, 31058169, 30992633, 30992633, 31058681, 30729976, 28825333, 28759538, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28365556, 28628468, 28890868, 29087988, 29153780, 28825076, 28628466, 28825076, 28759539, 28825075, 28759540, 28825076, 28759540, 28759796, 28825076, 28759540, 28758769, 28763645, 28744911, 28976259, 28975232, 28845955, 28910722, 28910978, 28975745, 28975745, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29040769, 28910722, 28910722, 28910979, 28845443, 29170302, 28793509, 29090299, 30992375, 30992631, 31058681, 31058425, 31123961, 31123961, 31058425, 30992889, 31123961, 30992889, 30992888, 31189752, 29810422, 28628211, 28759539, 28759539, 28759795, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28496626, 28956661, 29810421, 30401783, 30927096, 30993144, 31124216, 30729975, 29022196, 28628210, 28825332, 28825587, 28759539, 28825331, 28825075, 28759539, 28759539, 28759026, 28828154, 28748503, 28976515, 28975489, 28845699, 28910722, 28910978, 29041025, 28848009, 28913288, 28975745, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 28849806, 28975746, 28910722, 28910722, 28910722, 28845955, 29170302, 28730795, 30536703, 31189239, 31058424, 31124216, 31124216, 31058680, 31124216, 31058680, 31058679, 31058424, 31386872, 30533111, 28825076, 28759539, 28825331, 28759284, 28759539, 28759794, 28760051, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825334, 28693748, 29876214, 30927096, 31321336, 31321338, 31124472, 31123960, 31123960, 31321080, 30795768, 28891123, 28759795, 28890611, 28759795, 28825075, 28825332, 28825332, 28825075, 28825846, 28823022, 28849292, 29106048, 28845699, 28910722, 28910722, 28976002, 28911493, 28811217, 28850061, 29040769, 28910978, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29171328, 28805571, 28857762, 29170816, 28845698, 28910722, 28910722, 28911235, 28973950, 29332167, 31193343, 31123190, 31124474, 31123960, 31123960, 31124474, 31058424, 31123960, 31321338, 30598903, 28891123, 28694003, 28759539, 28759539, 28759539, 28825331, 28825331, 28825076, 28825332, 28890613, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759282, 28825333, 30598648, 31386617, 31321083, 31189753, 31255289, 31189753, 31189753, 31189753, 31189497, 31452153, 30270199, 28628211, 28825331, 28759538, 28825332, 28825588, 28759795, 28758769, 28698879, 28792995, 29236608, 28845698, 28910722, 28910722, 28845698, 29301632, 28733875, 28806340, 29301632, 28845442, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29171329, 28787348, 28752352, 28976515, 28976002, 28910722, 28910722, 28910978, 29041538, 28846469, 29804775, 31388157, 31255032, 31189753, 31255289, 31255545, 31387131, 31123961, 30007799, 28759795, 28759283, 28825076, 28825075, 28825075, 28759795, 28890868, 28759539, 28825331, 28825332, 28825332, 28825331, 28694004, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825333, 28824818, 28824820, 30598648, 31518459, 31190009, 31321081, 31321081, 31255801, 31190009, 31321081, 31321081, 31255801, 31321081, 31190009, 29022197, 28759284, 28825333, 28759540, 28825076, 28824562, 28894717, 28809934, 29041025, 28910978, 28910722, 28910722, 28910722, 29041282, 28847496, 28754407, 28915341, 29106305, 28845442, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29236609, 28809419, 28862124, 29301889, 28845442, 28910722, 28910722, 28845699, 29236608, 28725407, 29748991, 31057911, 31321081, 31189753, 30861304, 30138871, 29087988, 28627955, 28759796, 28890868, 28759284, 28825076, 28759540, 28825075, 28825332, 28759796, 28825589, 28825077, 28759539, 28694259, 28760052, 28825332, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759797, 28825331, 28562420, 29875958, 31517945, 31320825, 31321337, 31321337, 31321337, 31386873, 31321337, 31321337, 31321337, 31386873, 31321337, 31518201, 29548022, 28562674, 28759540, 28825076, 28825332, 28824563, 28828669, 28852885, 29171585, 28910979, 28910722, 28910722, 28910979, 29367425, 28800695, 28867257, 29367681, 28845442, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29171841, 28915855, 28818147, 28977286, 28976002, 28910722, 28910722, 28910722, 28910978, 29041538, 28614866, 29091067, 29350387, 29022452, 28759796, 28562675, 28694004, 28825076, 28825076, 28759796, 28759796, 28825333, 28825332, 28694003, 28759796, 28825332, 28825076, 28825332, 28759540, 28759796, 28825076, 28759539, 28825076, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28628208, 28759282, 28825076, 28891123, 28759796, 30992632, 31518201, 31452665, 31452665, 31452153, 31452665, 31452665, 31452665, 31452665, 31452152, 31452153, 31452665, 31649529, 29810165, 28628211, 28825075, 28825075, 28759026, 28762362, 28810704, 28975745, 28910978, 28910722, 28910722, 28845442, 29172098, 28914314, 28685792, 28978055, 29041282, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910979, 29367682, 28802748, 28798127, 29498498, 28910979, 28910722, 28910722, 28910979, 29302658, 28857503, 28765951, 28561392, 28628466, 28825587, 28890868, 28825075, 28825332, 28759540, 28694004, 28825331, 28759282, 28825075, 28694003, 28693747, 28759795, 28890867, 28759795, 28759795, 28759283, 28759795, 28694003, 28825331, 28824819, 28694003, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825843, 28759796, 28825589, 28694003, 28628210, 29219060, 31321081, 31452409, 31452666, 31386873, 31452409, 31452409, 31452409, 31452409, 31452409, 31452409, 31452409, 31386873, 31583993, 29613557, 28628467, 28759538, 28759539, 28758768, 28764415, 28861611, 29236608, 28845698, 28910722, 28910722, 28910978, 29302915, 28803003, 28861355, 29433475, 28910979, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29106818, 28913802, 28880859, 28914059, 29106818, 28845186, 28910722, 28845186, 29106818, 28848009, 28756971, 28826103, 28759794, 28759282, 28759282, 28825075, 28825589, 28694003, 28759796, 28759282, 28759796, 28759539, 28759539, 28694003, 28825075, 28759539, 28759539, 28759539, 28759539, 28759539, 28759539, 28694003, 28759282, 28759796, 28825332, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759795, 28759797, 28825846, 28759796, 28825588, 28628468, 29416438, 31518202, 31583738, 31583738, 31583738, 31518202, 31518202, 31583738, 31518202, 31518202, 31518202, 31583994, 31583740, 31518202, 29088244, 28759795, 28825076, 28825076, 28824563, 28763133, 28920731, 29105792, 28845442, 28910722, 28910722, 28976002, 28845700, 28849292, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041282, 28847497, 28848265, 29041538, 28910722, 28910722, 28910722, 28910722, 28910979, 28812757, 28763391, 28758514, 28825332, 28825332, 28824820, 28824820, 28824820, 28825332, 28694004, 28694004, 28824820, 28824820, 28824820, 28694004, 28694004, 28825588, 28825334, 28759796, 28759284, 28890868, 28890868, 28825076, 28825846, 28825077, 28760053, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759797, 28825332, 28825075, 28759795, 28890867, 28956403, 28759283, 29153781, 31452666, 31649530, 31649530, 31649530, 31649530, 31649530, 31649786, 31649530, 31649530, 31715322, 31649530, 31846650, 30664183, 28628468, 28890868, 28759796, 28825076, 28758513, 28829695, 28854425, 29302401, 28845699, 28845442, 28910722, 28910722, 28910722, 29172098, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 28910978, 28910978, 28910978, 28910978, 28910978, 28910978, 28910978, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29106818, 29041282, 28910722, 28910722, 28845186, 28910978, 28910723, 28976259, 28879320, 28697340, 28759281, 28890867, 28759795, 28759795, 28759283, 28890867, 28759795, 28890867, 28759795, 28759795, 28759795, 28890867, 28759795, 28759281, 28759283, 28890867, 28759796, 29022196, 28759796, 28497137, 28627699, 28759795, 28825075, 28890868, 28759284, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759539, 28890869, 28890868, 28694002, 28694002, 28759538, 28825589, 28824821, 28562675, 30993144, 31912442, 31715322, 31781370, 31781370, 31715322, 31781370, 31780858, 31780858, 31780858, 31780858, 31583992, 29153781, 28694260, 28825332, 28825332, 28825332, 28824306, 28697597, 28803516, 29107075, 29499781, 29434245, 28910722, 28910722, 28910722, 28845442, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041539, 29434245, 29499781, 29434245, 29499781, 29499781, 29434245, 29434245, 29499781, 29237892, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 28910722, 28910722, 28845186, 29237892, 29434245, 29630597, 28787862, 28762876, 28759026, 28694002, 28825077, 28825589, 28825589, 28825589, 28694002, 28825589, 28694002, 28825589, 28825589, 28825074, 28825077, 28760053, 28824818, 28890613, 28694005, 30335735, 31583738, 31255800, 30926840, 29744887, 28562930, 28759285, 28759282, 28825077, 28759794, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28694005, 28890870, 28824820, 28759798, 28825588, 28825588, 28825588, 28890356, 28562675, 29810679, 31912442, 31912187, 31912187, 31846650, 31912187, 31846650, 31846650, 31846394, 32174843, 31846651, 29416437, 28694003, 28890867, 28825075, 28825075, 28759539, 28825332, 28824560, 28633855, 28742600, 28989347, 28794534, 28847496, 29107075, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28845442, 29172355, 28848523, 28796589, 28923041, 28922528, 28792225, 28858531, 28923041, 28922527, 28926633, 28855195, 29107075, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 29041540, 28855452, 29055396, 28995507, 28628212, 28695030, 28824820, 28824820, 28824820, 28759798, 28824820, 28824820, 28824820, 28628212, 28825588, 28824820, 28825588, 28825588, 28759796, 28759540, 28759794, 28627954, 29613301, 32043771, 32043771, 32043771, 32043771, 31912442, 30599160, 28693748, 28890870, 28890870, 28825077, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28693744, 28694003, 28694003, 28759795, 28890611, 28759795, 28890611, 28694003, 28759795, 28890611, 28562419, 30533111, 32175101, 31977723, 31912443, 31977979, 31977979, 32109051, 32109051, 31321082, 29284853, 28628209, 28825587, 28825587, 28825587, 28825587, 28759538, 28760051, 28825843, 28824048, 28633599, 28770303, 28770303, 28848778, 29303429, 28910723, 28910722, 28910722, 28910722, 28910722, 28910722, 28910978, 29434502, 28917393, 28770303, 28834047, 28901375, 28901375, 28704767, 28770303, 28834047, 28704767, 28803517, 29303428, 28845186, 28910722, 28910722, 28910722, 28910722, 28910722, 28910722, 28845186, 29303428, 28805057, 28639231, 28569599, 28694003, 28628208, 28759795, 28890611, 28890611, 28759795, 28759795, 28890611, 28694003, 28890611, 28759027, 28890611, 28759795, 28759795, 28759282, 28825587, 28825075, 28627955, 30795768, 32240637, 31912443, 31977981, 31912187, 31912187, 32174845, 30401785, 28431091, 28956403, 28694003, 28825076, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28891127, 28693493, 28824821, 28825845, 28694005, 28825077, 28694002, 28825077, 28825845, 28694002, 28890613, 28824817, 28693493, 30598903, 32043515, 32175099, 32306429, 31977979, 31255801, 29942008, 28694004, 28694004, 28825588, 28760052, 28760052, 28759539, 28694259, 28759794, 28694005, 28628466, 28825845, 28757999, 28952041, 28964863, 28790941, 29761928, 28845186, 28910722, 28910722, 28910722, 28845186, 28845186, 28910723, 29631111, 28861612, 28897535, 28952812, 28823023, 28823023, 28823020, 28823023, 28691180, 28693234, 28753124, 28912518, 29303684, 28779650, 28845186, 28910722, 28910722, 28845186, 28779650, 29369221, 28846982, 28820455, 28758002, 28823020, 28825077, 28694002, 28694002, 28694002, 28825077, 28825845, 28694005, 28694002, 28825077, 28825845, 28694002, 28825077, 28825845, 28824821, 28825075, 28759796, 28825332, 28694004, 30927097, 32175099, 32044027, 32043515, 31977979, 31977977, 32175101, 31517945, 28759283, 28759029, 28825077, 28759797, 28759540, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28760053, 28759028, 28891380, 28890356, 28825588, 28825591, 28825588, 28825588, 28825588, 28825588, 28825588, 28694004, 28759796, 28496884, 30072823, 30402041, 29810422, 29153268, 28628468, 28496882, 28825076, 28825332, 28759540, 28694260, 28694260, 28759797, 28825847, 28890867, 28956404, 28890356, 28825588, 28825588, 28890356, 28825588, 28890356, 28915598, 29696904, 29238149, 28976259, 28976258, 29041795, 29369221, 29696904, 28786836, 28896255, 28890356, 28825588, 28825588, 28825588, 28825588, 28890356, 28825588, 28955121, 0, 28866488, 29173125, 29565831, 29107332, 28976258, 28976258, 29107332, 29565831, 29173382, 28802234, 0, 28757745, 28825588, 28890356, 28628212, 28890356, 28825588, 28891380, 28825588, 28825588, 28825588, 28825588, 28825588, 28825588, 28825588, 28628212, 28694259, 28759797, 28825076, 28890868, 28562418, 30270199, 32371963, 32043259, 32043771, 32043771, 32109307, 32109307, 31714809, 29153782, 28825075, 28891380, 28759796, 28759029, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28890099, 0, 28824559, 0, 28825587, 0, 28824563, 28824563, 0, 0, 28824563, 0, 28825587, 28825587, 0, 28167920, 28365809, 28627953, 28825075, 28956659, 28825075, 28825075, 28825077, 28693745, 28759280, 28955891, 0, 28824563, 28824559, 28824563, 0, 28825587, 28825587, 28824559, 0, 0, 28988320, 29109898, 28976772, 28910722, 28976772, 29044618, 28925349, 0, 0, 28824563, 28825587, 0, 0, 28824563, 0, 0, 28825587, 28691691, 0, 28807109, 29113233, 29042823, 28910723, 28910723, 29042822, 29047954, 28677575, 0, 28691691, 0, 0, 28825587, 0, 0, 0, 0, 28824563, 28824563, 0, 0, 28824563, 0, 0, 28824563, 28824563, 28825587, 28694003, 28825076, 28693747, 28825332, 31715065, 32568827, 32175355, 32175355, 32175099, 32437757, 31321337, 28628467, 0, 28562419, 0, 28824563, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825587, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29072080, 28805315, 28745426, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28818403, 28872135, 29002695, 28818403, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28759797, 28759538, 28759795, 28628467, 29285109, 31518457, 32635389, 32634875, 32569339, 31978233, 29745145, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28825332, 28825076, 28759795, 28628211, 28694003, 29745141, 30927095, 31517946, 29876213, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 28694004, 28825073, 28891124, 28562417, 28299505, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 16384);
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7116 = 4;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7117 = 2;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7118 = 3;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7119 = 5;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7120 = 8;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7121 = 9;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7122 = 6;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7123 = 7;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7124 = 12;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7125 = 13;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7126 = 10;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7127 = 11;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7128 = 0;
+var _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7129 = 1;
+var _M0FPB4seed = _M0FPB12random__seed();
+var _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2973 = 128;
+var _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2974 = 128;
+var _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2975 = 128;
+var _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2976 = 64;
+var _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2977 = 32;
+var _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2978 = 256;
+var _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2979 = 64;
+var _M0MP49LING7167111moon_2degui3src4core13WindowManager3newN6constrS2561 = 32;
+var _M0MP49LING7167111moon_2degui3src4core9UIContext3newN6constrS3207 = 256;
+var _M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx = _M0MP49LING7167111moon_2degui3src4core9UIContext3new();
+var _M0FP49LING7167111moon_2degui8examples6canvas3ctx = _M0MP49LING7167111moon_2degui3src4core9UIContext3new();
+var _M0MP49LING7167111moon_2degui3src4core2Id10with__seedN5primeS2987 = 1099511628211n;
+var _M0MP49LING7167111moon_2degui3src4core2Id9with__intN5primeS2777 = 1099511628211n;
+var _M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx = _M0MP49LING7167111moon_2degui3src4core9UIContext3new();
+var _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einnerN6constrS6949 = 0;
+var _M0FP49LING7167111moon_2degui8examples6canvas13studio__state = new _M0TP49LING7167111moon_2degui8examples6canvas11StudioState(new _M0TPB5ArrayGRP49LING7167111moon_2degui8examples6canvas10StudioFileE([new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("steps_mbt", "src/widgets/steps.mbt", "steps.mbt", _M0FP49LING7167111moon_2degui8examples6canvas19code__steps__sample), new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("mesh_mbt", "src/draw/mesh.mbt", "mesh.mbt", _M0FP49LING7167111moon_2degui8examples6canvas18code__mesh__sample), new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("context_mbt", "src/core/context.mbt", "context.mbt", _M0FP49LING7167111moon_2degui8examples6canvas21code__context__sample), new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("moon_mod", "moon.mod", "moon.mod", _M0FP49LING7167111moon_2degui8examples6canvas17code__mod__sample), new _M0TP49LING7167111moon_2degui8examples6canvas10StudioFile("readme_md", "README.md", "README.md", _M0FP49LING7167111moon_2degui8examples6canvas20code__readme__sample)], 5), new _M0TPB5ArrayGiE([0, 1, 2], 3), 0, 0.22, 0.72, new _M0TPB5ArrayGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE([new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Moon-EGUI Studio · Canvas 2D", _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary()), new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Sample console output. Commands do not run on your machine.", _M0MP49LING7167111moon_2degui3src5color5Color15text__secondary()), new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Select a file to edit its in-memory copy.", _M0MP49LING7167111moon_2degui3src5color5Color11text__muted()), new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("$ moon test", _M0MP49LING7167111moon_2degui3src5color5Color13accent__hover()), new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Example output · 391 tests passed on MoonBit 1.0 RC3.", _M0MP49LING7167111moon_2degui3src5color5Color7success())], 5), 0, false, "", 0, new _M0TPB5ArrayGsE(["root", "src", "widgets", "draw", "core"], 5), false);
+var _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einnerN7backendS7158 = "JavaScript · Canvas 2D";
+var _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__footer__barN6legendS7416 = "左键翻开 · 右键插旗 · 拖拽平移 · 滚轮缩放";
+var _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld3newN6constrS7395 = 64;
+var _M0FP49LING7167111moon_2degui8examples6canvas9mines__st = new _M0TP49LING7167111moon_2degui8examples6canvas10MinesState(_M0MP49LING7167111moon_2degui8examples6canvas9MineWorld3new(20260913n), -14, -12, 22, false, false, false, false, false, false, false);
+var _M0FP49LING7167111moon_2degui8examples6canvas10mines__ctx = _M0MP49LING7167111moon_2degui3src4core9UIContext3new();
+var _M0FP49LING7167111moon_2degui8examples6canvas14gallery__stateN6constrS7103 = "main_mbt";
+var _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state = new _M0TP49LING7167111moon_2degui8examples6canvas12GalleryState(0, true, false, false, true, true, false, true, false, 1, 1.25, 85, 120, 80, 1, 5, 0, 4.5, 1, 1, 1200, 25, 0, 6, 0.75, 0, 0.65, 0.65, 0, 1, 0, 0.68, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__stateN6constrS7103, new _M0TPB5ArrayGsE(["src", "assets"], 2), 0, "MoonBit Developer", "dev@moonbitlang.com", "///| Welcome to moon-egui native CodeEditor\npub fn render(ui : @core.UIContext) -> Unit {\n  ui.label(\"Pure MoonBit Wasm Engine!\")\n  @widgets.button(ui, \"Live Immediate-Mode\")\n}", new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets5ToastE([], 0), false, "", 0, false, _M0MP49LING7167111moon_2degui3src4math4Vec23new(180, 140), "Ready", "", 0.45, "id", 0, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite11TableColumnE([_M0MP49LING7167111moon_2degui3src9composite11TableColumn11new_2einner("id", "ID", 60, 50, true), _M0MP49LING7167111moon_2degui3src9composite11TableColumn11new_2einner("name", "Name", 140, 80, true), _M0MP49LING7167111moon_2degui3src9composite11TableColumn11new_2einner("role", "Role", 110, 70, true), _M0MP49LING7167111moon_2degui3src9composite11TableColumn11new_2einner("score", "Score", 80, 60, true)], 4), 1, false, "None", 0, true, true, true, new _M0TPB5ArrayGdE([12, 28, 19, 35, 22, 48, 38, 55, 42, 68, 60, 85], 12), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(79, 70, 229), "None", "None", _M0MP49LING7167111moon_2degui3src9composite8DockTree5split(0, 0.28, _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner(new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite7DockTabE([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("explorer", "资源管理器", false), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("outline", "大纲视图", false)], 2), 0), _M0MP49LING7167111moon_2degui3src9composite8DockTree5split(1, 0.62, _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner(new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite7DockTabE([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("canvas", "CAD 视口", false), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("shader", "着色器源码", true)], 2), 0), _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner(new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite7DockTabE([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("console", "运行日志 (Output)", true), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("terminal", "终端 (Terminal)", true)], 2), 0))), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodeItemE([_M0MP49LING7167111moon_2degui3src9composite8NodeItem3new("audio_src", "音频源 (Audio Source)", _M0MP49LING7167111moon_2degui3src4math4Vec23new(30, 40), undefined, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortE([_M0MP49LING7167111moon_2degui3src9composite8NodePort6output("out_wav", "PCM Wave", undefined)], 1), _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary(), undefined), _M0MP49LING7167111moon_2degui3src9composite8NodeItem11new_2einner("dsp_filter", "低通滤波 (LowPass DSP)", _M0MP49LING7167111moon_2degui3src4math4Vec23new(240, 40), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortE([_M0MP49LING7167111moon_2degui3src9composite8NodePort5input("in_audio", "Input", undefined)], 1), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortE([_M0MP49LING7167111moon_2degui3src9composite8NodePort6output("out_filtered", "Filtered", undefined)], 1), _M0MP49LING7167111moon_2degui3src5color5Color7success(), undefined), _M0MP49LING7167111moon_2degui3src9composite8NodeItem3new("sink_out", "扬声器输出 (Audio Sink)", _M0MP49LING7167111moon_2degui3src4math4Vec23new(450, 70), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortE([_M0MP49LING7167111moon_2degui3src9composite8NodePort5input("in_sink", "Left / Right", undefined)], 1), undefined, _M0MP49LING7167111moon_2degui3src5color5Color7warning(), undefined)], 3), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite14NodeConnectionE([_M0MP49LING7167111moon_2degui3src9composite14NodeConnection3new("audio_src", "out_wav", "dsp_filter", "in_audio"), _M0MP49LING7167111moon_2degui3src9composite14NodeConnection3new("dsp_filter", "out_filtered", "sink_out", "in_sink")], 2), 200, 120, _M0MP49LING7167111moon_2degui3src4math8Spring2D3new(_M0MP49LING7167111moon_2degui3src4math4Vec23new(200, 120), undefined), 180, 20, false, false);
+var _M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS6766 = "0123456789ABCDEF";
+var _M0FP49LING7167111moon_2degui3src7widgets15button__primaryN6constrS4921 = true;
+var _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcaseN5titleS7886 = "即时模式按钮与微下沉行程 (Button Suite)";
+var _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcaseN7primaryS7887 = "主要按钮 (Primary)";
+var _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcaseN6normalS7888 = "次级按钮 (Normal)";
+var _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcaseN6constrS8160 = new _M0DTPC16option6OptionGdE4Some(560);
+var _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcaseN6constrS8161 = new _M0DTPC16option6OptionGdE4Some(560);
+var _M0FP49LING7167111moon_2degui8examples6canvas22draw__window__showcaseN6constrS8243 = "gallery_win";
+var _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einnerN5tupleS4946 = { _0: "...", _1: -1 };
+var _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS8079 = new _M0DTPC16option6OptionGdE4Some(24);
+var _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS8080 = new _M0DTPC16option6OptionGdE4Some(6);
+var _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS8081 = new _M0DTPC16option6OptionGdE4Some(18);
+var _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS7959 = "⌘C";
+var _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS7960 = "⌘V";
+var _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS7961 = "F12";
+var _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4480 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(1);
+var _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4481 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(2);
+var _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4482 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(3);
+var _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4483 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(4);
+var _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4484 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(5);
+var _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4485 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(1);
+var _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4486 = new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(1);
+var _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS4510 = "‹";
+var _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS4511 = "...";
+var _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS4512 = "›";
+var _M0MPC16string10StringView4findN6constrS947 = 0;
+var _M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__messageN6recordS4612 = new _M0TPC16string10StringView("\n", 0, 1);
+var _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS8151 = new _M0DTPC16option6OptionGdE4Some(0);
+var _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS8152 = new _M0DTPC16option6OptionGdE4Some(50);
+var _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS8153 = new _M0DTPC16option6OptionGdE4Some(-24);
+var _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS8154 = new _M0DTPC16option6OptionGdE4Some(24);
+function _M0MPC16string10StringView12unsafe__view(self, start, end) {
+  return new _M0TPC16string10StringView(self.str, self.start + start | 0, self.start + end | 0);
+}
 function _M0FPB13consume4__acc(acc, input) {
   const _p = (acc >>> 0) + ((Math.imul(input, -1028477379) | 0) >>> 0) | 0;
-  const _p$2 = 17;
-  return Math.imul(_p << _p$2 | (_p >>> (32 - _p$2 | 0) | 0), 668265263) | 0;
+  return Math.imul(_p << 17 | (_p >>> 15 | 0), 668265263) | 0;
 }
 function _M0MPB6Hasher8consume4(self, input) {
   self.acc = _M0FPB13consume4__acc(self.acc, input);
@@ -1204,17 +1342,317 @@ function _M0MPB6Hasher13combine__uint(self, value) {
   self.acc = (self.acc >>> 0) + (4 >>> 0) | 0;
   _M0MPB6Hasher8consume4(self, value);
 }
-function _M0MPB13StringBuilder13write__objectGiE(self, obj) {
-  _M0IP016_24default__implPB4Show6outputGiE(obj, { self: self, method_table: _M0FP092moonbitlang_2fcore_2fbuiltin_2fStringBuilder_24as_24_40moonbitlang_2fcore_2fbuiltin_2eLogger });
+function _M0MPC15array10FixedArray12unsafe__blitGRPB17UnsafeMaybeUninitGRP49LING7167111moon_2degui3src7widgets14PaginationItemEE(dst, dst_offset, src, src_offset, len) {
+  if (dst === src && dst_offset < src_offset) {
+    let _tmp = 0;
+    while (true) {
+      const i = _tmp;
+      if (i < len) {
+        const _tmp$2 = dst_offset + i | 0;
+        const _tmp$3 = src_offset + i | 0;
+        if (_tmp$2 >>> 0 < dst.length) {
+          dst[_tmp$2] = _tmp$3 >>> 0 < src.length ? src[_tmp$3] : $oob();
+        } else {
+          $oob();
+        }
+        _tmp = i + 1 | 0;
+        continue;
+      } else {
+        return;
+      }
+    }
+  } else {
+    let _tmp = len - 1 | 0;
+    let _tmp$2 = len > 0;
+    while (true) {
+      const i = _tmp;
+      const _more = _tmp$2;
+      if (_more) {
+        const _tmp$3 = dst_offset + i | 0;
+        const _tmp$4 = src_offset + i | 0;
+        if (_tmp$3 >>> 0 < dst.length) {
+          dst[_tmp$3] = _tmp$4 >>> 0 < src.length ? src[_tmp$4] : $oob();
+        } else {
+          $oob();
+        }
+        _tmp = i - 1 | 0;
+        _tmp$2 = i > 0;
+        continue;
+      } else {
+        return;
+      }
+    }
+  }
 }
-function _M0MPB13StringBuilder13write__objectGdE(self, obj) {
-  _M0IP016_24default__implPB4Show6outputGdE(obj, { self: self, method_table: _M0FP092moonbitlang_2fcore_2fbuiltin_2fStringBuilder_24as_24_40moonbitlang_2fcore_2fbuiltin_2eLogger });
+function _M0MPC15array10FixedArray12unsafe__blitGRPB17UnsafeMaybeUninitGRP49LING7167111moon_2degui3src4core3KeyEE(dst, dst_offset, src, src_offset, len) {
+  if (dst === src && dst_offset < src_offset) {
+    let _tmp = 0;
+    while (true) {
+      const i = _tmp;
+      if (i < len) {
+        const _tmp$2 = dst_offset + i | 0;
+        const _tmp$3 = src_offset + i | 0;
+        if (_tmp$2 >>> 0 < dst.length) {
+          dst[_tmp$2] = _tmp$3 >>> 0 < src.length ? src[_tmp$3] : $oob();
+        } else {
+          $oob();
+        }
+        _tmp = i + 1 | 0;
+        continue;
+      } else {
+        return;
+      }
+    }
+  } else {
+    let _tmp = len - 1 | 0;
+    let _tmp$2 = len > 0;
+    while (true) {
+      const i = _tmp;
+      const _more = _tmp$2;
+      if (_more) {
+        const _tmp$3 = dst_offset + i | 0;
+        const _tmp$4 = src_offset + i | 0;
+        if (_tmp$3 >>> 0 < dst.length) {
+          dst[_tmp$3] = _tmp$4 >>> 0 < src.length ? src[_tmp$4] : $oob();
+        } else {
+          $oob();
+        }
+        _tmp = i - 1 | 0;
+        _tmp$2 = i > 0;
+        continue;
+      } else {
+        return;
+      }
+    }
+  }
+}
+function _M0MPC15array10FixedArray12unsafe__blitGRPB17UnsafeMaybeUninitGiEE(dst, dst_offset, src, src_offset, len) {
+  if (dst === src && dst_offset < src_offset) {
+    let _tmp = 0;
+    while (true) {
+      const i = _tmp;
+      if (i < len) {
+        const _tmp$2 = dst_offset + i | 0;
+        const _tmp$3 = src_offset + i | 0;
+        if (_tmp$2 >>> 0 < dst.length) {
+          dst[_tmp$2] = _tmp$3 >>> 0 < src.length ? src[_tmp$3] : $oob();
+        } else {
+          $oob();
+        }
+        _tmp = i + 1 | 0;
+        continue;
+      } else {
+        return;
+      }
+    }
+  } else {
+    let _tmp = len - 1 | 0;
+    let _tmp$2 = len > 0;
+    while (true) {
+      const i = _tmp;
+      const _more = _tmp$2;
+      if (_more) {
+        const _tmp$3 = dst_offset + i | 0;
+        const _tmp$4 = src_offset + i | 0;
+        if (_tmp$3 >>> 0 < dst.length) {
+          dst[_tmp$3] = _tmp$4 >>> 0 < src.length ? src[_tmp$4] : $oob();
+        } else {
+          $oob();
+        }
+        _tmp = i - 1 | 0;
+        _tmp$2 = i > 0;
+        continue;
+      } else {
+        return;
+      }
+    }
+  }
+}
+function _M0MPB18UninitializedArray12unsafe__blitGRP49LING7167111moon_2degui3src4core5EventE(dst, dst_offset, src, src_offset, len) {
+  _M0MPC15array10FixedArray12unsafe__blitGRPB17UnsafeMaybeUninitGRP49LING7167111moon_2degui3src7widgets14PaginationItemEE(dst, dst_offset, src, src_offset, len);
+}
+function _M0MPB18UninitializedArray12unsafe__blitGRP49LING7167111moon_2degui3src4core3KeyE(dst, dst_offset, src, src_offset, len) {
+  _M0MPC15array10FixedArray12unsafe__blitGRPB17UnsafeMaybeUninitGRP49LING7167111moon_2degui3src4core3KeyEE(dst, dst_offset, src, src_offset, len);
+}
+function _M0MPB18UninitializedArray12unsafe__blitGiE(dst, dst_offset, src, src_offset, len) {
+  _M0MPC15array10FixedArray12unsafe__blitGRPB17UnsafeMaybeUninitGiEE(dst, dst_offset, src, src_offset, len);
+}
+function _M0MPB18UninitializedArray23unsafe__make__and__blitGRP49LING7167111moon_2degui3src4core5EventE(src, allocate_len, src_offset, dst_offset, blit_len) {
+  const dst = new Array(allocate_len);
+  _M0MPB18UninitializedArray12unsafe__blitGRP49LING7167111moon_2degui3src4core5EventE(dst, dst_offset, src, src_offset, blit_len);
+  return dst;
+}
+function _M0MPB18UninitializedArray23unsafe__make__and__blitGRP49LING7167111moon_2degui3src4core3KeyE(src, allocate_len, src_offset, dst_offset, blit_len) {
+  const dst = new Array(allocate_len);
+  _M0MPB18UninitializedArray12unsafe__blitGRP49LING7167111moon_2degui3src4core3KeyE(dst, dst_offset, src, src_offset, blit_len);
+  return dst;
+}
+function _M0MPB18UninitializedArray23unsafe__make__and__blitGiE(src, allocate_len, src_offset, dst_offset, blit_len) {
+  const dst = new Array(allocate_len);
+  _M0MPB18UninitializedArray12unsafe__blitGiE(dst, dst_offset, src, src_offset, blit_len);
+  return dst;
 }
 function _M0MPB13StringBuilder13write__objectGsE(self, obj) {
   _M0IP016_24default__implPB4Show6outputGsE(obj, { self: self, method_table: _M0FP092moonbitlang_2fcore_2fbuiltin_2fStringBuilder_24as_24_40moonbitlang_2fcore_2fbuiltin_2eLogger });
 }
-function _M0MPB13StringBuilder21StringBuilder_2einner(size_hint) {
-  return new _M0TPB13StringBuilder("");
+function _M0MPB13StringBuilder13write__objectGiE(self, obj) {
+  _M0IP016_24default__implPB4Show6outputGiE(obj, { self: self, method_table: _M0FP092moonbitlang_2fcore_2fbuiltin_2fStringBuilder_24as_24_40moonbitlang_2fcore_2fbuiltin_2eLogger });
+}
+function _M0MPB18UninitializedArray23make__and__blit_2einnerGRP49LING7167111moon_2degui3src4core5EventE(src, allocate_len, len, src_offset, dst_offset) {
+  let _tmp;
+  if (allocate_len >= 0) {
+    let _tmp$2;
+    if (len >= 0) {
+      let _tmp$3;
+      const _p = src.length;
+      if (src_offset >= 0 && src_offset <= (_p - len | 0)) {
+        _tmp$3 = dst_offset >= 0 && dst_offset <= (allocate_len - len | 0);
+      } else {
+        _tmp$3 = false;
+      }
+      _tmp$2 = _tmp$3;
+    } else {
+      _tmp$2 = false;
+    }
+    _tmp = _tmp$2;
+  } else {
+    _tmp = false;
+  }
+  if (_tmp) {
+    return _M0MPB18UninitializedArray23unsafe__make__and__blitGRP49LING7167111moon_2degui3src4core5EventE(src, allocate_len, src_offset, dst_offset, len);
+  } else {
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p = "bounds check failed: allocate_len = ";
+    _string_builder.val = `${_string_builder.val}${_p}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, allocate_len);
+    const _p$2 = ", src_offset = ";
+    _string_builder.val = `${_string_builder.val}${_p$2}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, src_offset);
+    const _p$3 = ", dst_offset = ";
+    _string_builder.val = `${_string_builder.val}${_p$3}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, dst_offset);
+    const _p$4 = ", len = ";
+    _string_builder.val = `${_string_builder.val}${_p$4}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, len);
+    const _p$5 = ", src.length = ";
+    _string_builder.val = `${_string_builder.val}${_p$5}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, src.length);
+    return $panic(_string_builder.val);
+  }
+}
+function _M0MPB18UninitializedArray23make__and__blit_2einnerGRP49LING7167111moon_2degui3src4core3KeyE(src, allocate_len, len, src_offset, dst_offset) {
+  let _tmp;
+  if (allocate_len >= 0) {
+    let _tmp$2;
+    if (len >= 0) {
+      let _tmp$3;
+      const _p = src.length;
+      if (src_offset >= 0 && src_offset <= (_p - len | 0)) {
+        _tmp$3 = dst_offset >= 0 && dst_offset <= (allocate_len - len | 0);
+      } else {
+        _tmp$3 = false;
+      }
+      _tmp$2 = _tmp$3;
+    } else {
+      _tmp$2 = false;
+    }
+    _tmp = _tmp$2;
+  } else {
+    _tmp = false;
+  }
+  if (_tmp) {
+    return _M0MPB18UninitializedArray23unsafe__make__and__blitGRP49LING7167111moon_2degui3src4core3KeyE(src, allocate_len, src_offset, dst_offset, len);
+  } else {
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p = "bounds check failed: allocate_len = ";
+    _string_builder.val = `${_string_builder.val}${_p}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, allocate_len);
+    const _p$2 = ", src_offset = ";
+    _string_builder.val = `${_string_builder.val}${_p$2}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, src_offset);
+    const _p$3 = ", dst_offset = ";
+    _string_builder.val = `${_string_builder.val}${_p$3}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, dst_offset);
+    const _p$4 = ", len = ";
+    _string_builder.val = `${_string_builder.val}${_p$4}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, len);
+    const _p$5 = ", src.length = ";
+    _string_builder.val = `${_string_builder.val}${_p$5}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, src.length);
+    return $panic(_string_builder.val);
+  }
+}
+function _M0MPB18UninitializedArray23make__and__blit_2einnerGiE(src, allocate_len, len, src_offset, dst_offset) {
+  let _tmp;
+  if (allocate_len >= 0) {
+    let _tmp$2;
+    if (len >= 0) {
+      let _tmp$3;
+      const _p = src.length;
+      if (src_offset >= 0 && src_offset <= (_p - len | 0)) {
+        _tmp$3 = dst_offset >= 0 && dst_offset <= (allocate_len - len | 0);
+      } else {
+        _tmp$3 = false;
+      }
+      _tmp$2 = _tmp$3;
+    } else {
+      _tmp$2 = false;
+    }
+    _tmp = _tmp$2;
+  } else {
+    _tmp = false;
+  }
+  if (_tmp) {
+    return _M0MPB18UninitializedArray23unsafe__make__and__blitGiE(src, allocate_len, src_offset, dst_offset, len);
+  } else {
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p = "bounds check failed: allocate_len = ";
+    _string_builder.val = `${_string_builder.val}${_p}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, allocate_len);
+    const _p$2 = ", src_offset = ";
+    _string_builder.val = `${_string_builder.val}${_p$2}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, src_offset);
+    const _p$3 = ", dst_offset = ";
+    _string_builder.val = `${_string_builder.val}${_p$3}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, dst_offset);
+    const _p$4 = ", len = ";
+    _string_builder.val = `${_string_builder.val}${_p$4}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, len);
+    const _p$5 = ", src.length = ";
+    _string_builder.val = `${_string_builder.val}${_p$5}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, src.length);
+    return $panic(_string_builder.val);
+  }
+}
+function _M0MPB18UninitializedArray19unsafe__blit__fixedGsE(dst, dst_offset, src, src_offset, len) {
+  let _tmp = len - 1 | 0;
+  let _tmp$2 = len > 0;
+  while (true) {
+    const i = _tmp;
+    const _more = _tmp$2;
+    if (_more) {
+      const _tmp$3 = dst_offset + i | 0;
+      const _tmp$4 = src_offset + i | 0;
+      if (_tmp$3 >>> 0 < dst.length) {
+        dst[_tmp$3] = _tmp$4 >>> 0 < src.length ? src[_tmp$4] : $oob();
+      } else {
+        $oob();
+      }
+      _tmp = i - 1 | 0;
+      _tmp$2 = i > 0;
+      continue;
+    } else {
+      return;
+    }
+  }
+}
+function _M0MPB18UninitializedArray36unsafe__make__and__blit__from__fixedGsE(src, allocate_len, src_offset, dst_offset, blit_len) {
+  const dst = new Array(allocate_len);
+  _M0MPB18UninitializedArray19unsafe__blit__fixedGsE(dst, dst_offset, src, src_offset, blit_len);
+  return dst;
+}
+function _M0MPB13StringBuilder21StringBuilder_2einner(capacity) {
+  return capacity >= 0 ? new _M0TPB13StringBuilder("") : $panic("capacity must be non-negative");
 }
 function _M0IPB13StringBuilderPB6Logger11write__char(self, ch) {
   self.val = `${self.val}${String.fromCodePoint(ch)}`;
@@ -1225,18 +1663,55 @@ function _M0IPB13StringBuilderPB6Logger13write__string(self, str) {
 function _M0FPB32code__point__of__surrogate__pair(leading, trailing) {
   return (((Math.imul(leading - 55296 | 0, 1024) | 0) + trailing | 0) - 56320 | 0) + 65536 | 0;
 }
-function _M0MPC16string10StringView12view_2einner(self, start_offset, end_offset) {
-  let end_offset$2;
-  if (end_offset === undefined) {
-    end_offset$2 = self.end - self.start | 0;
+function _M0MPC16string6String26unsafe__clamp__end__offset(self, base, lo, end_bound, end) {
+  const rel_lo = lo - base | 0;
+  const len = end_bound - base | 0;
+  if (end <= rel_lo) {
+    return lo;
   } else {
-    const _Some = end_offset;
-    end_offset$2 = _Some;
+    if (end >= len) {
+      return end_bound;
+    } else {
+      const pos = base + end | 0;
+      let _tmp;
+      const _p = self.charCodeAt(pos);
+      if (_p >= 56320 && _p <= 57343) {
+        const _p$2 = self.charCodeAt(pos - 1 | 0);
+        _tmp = _p$2 >= 55296 && _p$2 <= 56319;
+      } else {
+        _tmp = false;
+      }
+      if (_tmp) {
+        return pos - 1 | 0;
+      } else {
+        return pos;
+      }
+    }
   }
-  if (start_offset >= 0 && (start_offset <= end_offset$2 && end_offset$2 <= (self.end - self.start | 0))) {
-    return new _M0TPC16string10StringView(self.str, self.start + start_offset | 0, self.start + end_offset$2 | 0);
+}
+function _M0MPC16string6String28unsafe__clamp__start__offset(self, base, end_bound, start) {
+  const len = end_bound - base | 0;
+  if (start <= 0) {
+    return base;
   } else {
-    return $panic();
+    if (start >= len) {
+      return end_bound;
+    } else {
+      const pos = base + start | 0;
+      let _tmp;
+      const _p = self.charCodeAt(pos);
+      if (_p >= 56320 && _p <= 57343) {
+        const _p$2 = self.charCodeAt(pos - 1 | 0);
+        _tmp = _p$2 >= 55296 && _p$2 <= 56319;
+      } else {
+        _tmp = false;
+      }
+      if (_tmp) {
+        return pos + 1 | 0;
+      } else {
+        return pos;
+      }
+    }
   }
 }
 function _M0MPB6Hasher12combine__int(self, value) {
@@ -1245,14 +1720,14 @@ function _M0MPB6Hasher12combine__int(self, value) {
 function _M0MPB6Hasher7combineGUsiEE(self, value) {
   _M0IPC15tuple6Tuple2PB4Hash13hash__combineGsiE(value, self);
 }
-function _M0MPB6Hasher7combineGRP49LING7167111moon_2degui3src4core2IdE(self, value) {
-  _M0IP49LING7167111moon_2degui3src4core2IdPB4Hash13hash__combine(value, self);
+function _M0MPB6Hasher7combineGiE(self, value) {
+  _M0IPC13int3IntPB4Hash13hash__combine(value, self);
 }
 function _M0MPB6Hasher7combineGsE(self, value) {
   _M0IPC16string6StringPB4Hash13hash__combine(value, self);
 }
-function _M0MPB6Hasher7combineGiE(self, value) {
-  _M0IPC13int3IntPB4Hash13hash__combine(value, self);
+function _M0MPB6Hasher7combineGRP49LING7167111moon_2degui3src4core2IdE(self, value) {
+  _M0IP49LING7167111moon_2degui3src4core2IdPB4Hash13hash__combine(value, self);
 }
 function _M0IPC15tuple6Tuple2PB4Hash13hash__combineGsiE(self, hasher) {
   const _a = self._0;
@@ -1260,11 +1735,11 @@ function _M0IPC15tuple6Tuple2PB4Hash13hash__combineGsiE(self, hasher) {
   _M0MPB6Hasher7combineGsE(hasher, _a);
   _M0MPB6Hasher7combineGiE(hasher, _b);
 }
-function _M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(x, y) {
-  return !(BigInt.asUintN(64, x.val) === BigInt.asUintN(64, y.val));
-}
 function _M0IP016_24default__implPB2Eq10not__equalGOsE(x, y) {
   return !_M0IPC16option6OptionPB2Eq5equalGsE(x, y);
+}
+function _M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(x, y) {
+  return !(BigInt.asUintN(64, x.val) === BigInt.asUintN(64, y.val));
 }
 function _M0MPB6Hasher14Hasher_2einner(seed) {
   return new _M0TPB6Hasher((seed >>> 0) + (374761393 >>> 0) | 0);
@@ -1310,60 +1785,31 @@ function _M0IP016_24default__implPB6Logger28write__string__interpolationGRPB13St
 function _M0IP016_24default__implPB6Logger5writeGRPB13StringBuilderE(self, show) {
   show.method_table.method_0(show.self, { self: self, method_table: _M0FP092moonbitlang_2fcore_2fbuiltin_2fStringBuilder_24as_24_40moonbitlang_2fcore_2fbuiltin_2eLogger });
 }
-function _M0MPC16string6String11sub_2einner(self, start, end) {
-  const len = self.length;
-  let end$2;
-  if (end === undefined) {
-    end$2 = len;
-  } else {
-    const _Some = end;
-    const _end = _Some;
-    end$2 = _end;
-  }
-  if (start >= 0 && (start <= end$2 && end$2 <= len)) {
-    if (start < len) {
-      const _p = self.charCodeAt(start);
-      if (!(_p >= 56320 && _p <= 57343)) {
-      } else {
-        $panic();
-      }
-    }
-    if (end$2 < len) {
-      const _p = self.charCodeAt(end$2);
-      if (!(_p >= 56320 && _p <= 57343)) {
-      } else {
-        $panic();
-      }
-    }
-    return new _M0TPC16string10StringView(self, start, end$2);
-  } else {
-    return $panic();
-  }
-}
 function _M0IP016_24default__implPB6Logger16write__substringGRPB13StringBuilderE(self, value, start, len) {
-  _M0IPB13StringBuilderPB6Logger11write__view(self, _M0MPC16string6String11sub_2einner(value, start, start + len | 0));
-}
-function _M0IP016_24default__implPB4Show6outputGiE(self, logger) {
-  logger.method_table.method_0(logger.self, _M0IPC13int3IntPB4Show10to__string(self));
-}
-function _M0IP016_24default__implPB4Show6outputGdE(self, logger) {
-  logger.method_table.method_0(logger.self, _M0IPC16double6DoublePB4Show10to__string(self));
+  const _bind = start + len | 0;
+  const _bind$2 = value.length;
+  const _bind$3 = _M0MPC16string6String28unsafe__clamp__start__offset(value, 0, _bind$2, start);
+  const _bind$4 = _M0MPC16string6String26unsafe__clamp__end__offset(value, 0, _bind$3, _bind$2, _bind);
+  _M0IPB13StringBuilderPB6Logger11write__view(self, new _M0TPC16string10StringView(value, _bind$3, _bind$4));
 }
 function _M0IP016_24default__implPB4Show6outputGsE(self, logger) {
   logger.method_table.method_0(logger.self, self);
+}
+function _M0IP016_24default__implPB4Show6outputGiE(self, logger) {
+  logger.method_table.method_0(logger.self, _M0IPC13int3IntPB4Show10to__string(self));
 }
 function _M0MPB4Iter4nextGRPC16string10StringViewE(self) {
   const _func = self.f;
   const result = _func();
   const _bind = self.size_hint;
   if (result === undefined) {
-    self.size_hint = _M0MPB4Iter4nextN6constrS9856GRPC16string10StringViewE;
+    self.size_hint = _M0MPB4Iter4nextN6constrS783GRPC16string10StringViewE;
   } else {
     if (_bind === undefined) {
     } else {
       const _Some = _bind;
       const _n = _Some;
-      self.size_hint = _n > 0 ? _n - 1 | 0 : _M0MPB4Iter4nextN6constrS9855GRPC16string10StringViewE;
+      self.size_hint = _n > 0 ? _n - 1 | 0 : _M0MPB4Iter4nextN6constrS782GRPC16string10StringViewE;
     }
   }
   return result;
@@ -1373,13 +1819,13 @@ function _M0MPB4Iter4nextGcE(self) {
   const result = _func();
   const _bind = self.size_hint;
   if (result === -1) {
-    self.size_hint = _M0MPB4Iter4nextN6constrS9856GcE;
+    self.size_hint = _M0MPB4Iter4nextN6constrS791GcE;
   } else {
     if (_bind === undefined) {
     } else {
       const _Some = _bind;
       const _n = _Some;
-      self.size_hint = _n > 0 ? _n - 1 | 0 : _M0MPB4Iter4nextN6constrS9855GcE;
+      self.size_hint = _n > 0 ? _n - 1 | 0 : _M0MPB4Iter4nextN6constrS790GcE;
     }
   }
   return result;
@@ -1387,25 +1833,25 @@ function _M0MPB4Iter4nextGcE(self) {
 function _M0MPC13int3Int18to__string_2einner(self, radix) {
   return _M0FPB19int__to__string__js(self, radix);
 }
-function _M0MPB4Iter3newGRP49LING7167111moon_2degui3src7widgets8StepItemE(f, size_hint) {
+function _M0MPB4Iter4IterGRPC16string10StringViewE(f, size_hint) {
   let size_hint$2;
   if (size_hint === undefined) {
     size_hint$2 = undefined;
   } else {
     const _Some = size_hint;
     const _n = _Some;
-    size_hint$2 = _n > 0 ? _n : _M0MPB4Iter3newN6constrS9863GRP49LING7167111moon_2degui3src7widgets8StepItemE;
+    size_hint$2 = _n > 0 ? _n : _M0MPB4Iter4IterN6constrS808GRPC16string10StringViewE;
   }
-  return new _M0TPB4IterGRP49LING7167111moon_2degui3src7widgets8StepItemE(f, size_hint$2);
+  return new _M0TPB4IterGRPC16string10StringViewE(f, size_hint$2);
 }
-function _M0MPB4Iter3newGcE(f, size_hint) {
+function _M0MPB4Iter4IterGcE(f, size_hint) {
   let size_hint$2;
   if (size_hint === undefined) {
     size_hint$2 = undefined;
   } else {
     const _Some = size_hint;
     const _n = _Some;
-    size_hint$2 = _n > 0 ? _n : _M0MPB4Iter3newN6constrS9863GcE;
+    size_hint$2 = _n > 0 ? _n : _M0MPB4Iter4IterN6constrS814GcE;
   }
   return new _M0TPB4IterGcE(f, size_hint$2);
 }
@@ -1416,7 +1862,7 @@ function _M0MPC16string10StringView4iter(self) {
   const start = self.start;
   const end = self.end;
   const index = new _M0TPB8MutLocalGiE(start);
-  return _M0MPB4Iter3newGcE(() => {
+  return _M0MPB4Iter4IterGcE(() => {
     if (index.val < end) {
       const c1 = self.str.charCodeAt(index.val);
       if (c1 >= 55296 && c1 <= 56319 && (index.val + 1 | 0) < self.end) {
@@ -1433,20 +1879,6 @@ function _M0MPC16string10StringView4iter(self) {
     }
   }, undefined);
 }
-function _M0MPC16string6String12view_2einner(self, start_offset, end_offset) {
-  let end_offset$2;
-  if (end_offset === undefined) {
-    end_offset$2 = self.length;
-  } else {
-    const _Some = end_offset;
-    end_offset$2 = _Some;
-  }
-  if (start_offset >= 0 && (start_offset <= end_offset$2 && end_offset$2 <= self.length)) {
-    return new _M0TPC16string10StringView(self, start_offset, end_offset$2);
-  } else {
-    return $panic();
-  }
-}
 function _M0IPB13StringBuilderPB6Logger11write__view(self, str) {
   self.val = `${self.val}${_M0MPC16string10StringView9to__owned(str)}`;
 }
@@ -1460,23 +1892,15 @@ function _M0FPB19kmp__failure__table(pattern) {
     if (i < m) {
       const c = pattern.str.charCodeAt(pattern.start + i | 0);
       while (true) {
-        let _tmp$2;
-        if (k > 0) {
-          const _p = pattern.str.charCodeAt(pattern.start + k | 0);
-          _tmp$2 = c !== _p;
-        } else {
-          _tmp$2 = false;
-        }
-        if (_tmp$2) {
-          const _tmp$3 = k - 1 | 0;
-          k = _tmp$3 >>> 0 < table.length ? table[_tmp$3] : $oob();
+        if (k > 0 && c !== pattern.str.charCodeAt(pattern.start + k | 0)) {
+          const _tmp$2 = k - 1 | 0;
+          k = _tmp$2 >>> 0 < table.length ? table[_tmp$2] : $oob();
           continue;
         } else {
           break;
         }
       }
-      const _p = pattern.str.charCodeAt(pattern.start + k | 0);
-      if (c === _p) {
+      if (c === pattern.str.charCodeAt(pattern.start + k | 0)) {
         k = k + 1 | 0;
       }
       if (i >>> 0 < table.length) {
@@ -1503,23 +1927,15 @@ function _M0FPB24find__pattern__kmp__from(target, pattern, start) {
     if (i < n) {
       const c = target.str.charCodeAt(target.start + i | 0);
       while (true) {
-        let _tmp$2;
-        if (k > 0) {
-          const _p = pattern.str.charCodeAt(pattern.start + k | 0);
-          _tmp$2 = c !== _p;
-        } else {
-          _tmp$2 = false;
-        }
-        if (_tmp$2) {
-          const _tmp$3 = k - 1 | 0;
-          k = _tmp$3 >>> 0 < table.length ? table[_tmp$3] : $oob();
+        if (k > 0 && c !== pattern.str.charCodeAt(pattern.start + k | 0)) {
+          const _tmp$2 = k - 1 | 0;
+          k = _tmp$2 >>> 0 < table.length ? table[_tmp$2] : $oob();
           continue;
         } else {
           break;
         }
       }
-      const _p = pattern.str.charCodeAt(pattern.start + k | 0);
-      if (c === _p) {
+      if (c === pattern.str.charCodeAt(pattern.start + k | 0)) {
         k = k + 1 | 0;
       }
       if (k === m) {
@@ -1538,15 +1954,7 @@ function _M0FPB36find__two__anchor__candidate__scalar(data, start, candidate_end
   while (true) {
     const pos = _tmp;
     if (pos < candidate_end) {
-      let _tmp$2;
-      const _p = data.charCodeAt(pos);
-      if (_p === first) {
-        const _p$2 = data.charCodeAt(pos + last_offset | 0);
-        _tmp$2 = _p$2 === last;
-      } else {
-        _tmp$2 = false;
-      }
-      if (_tmp$2) {
+      if (data.charCodeAt(pos) === first && data.charCodeAt(pos + last_offset | 0) === last) {
         return pos;
       }
       _tmp = pos + 1 | 0;
@@ -1564,9 +1972,7 @@ function _M0FPB21string__ranges__equal(left, left_start, right, right_start, len
   while (true) {
     const i = _tmp;
     if (i < length) {
-      const _p = left.charCodeAt(left_start + i | 0);
-      const _p$2 = right.charCodeAt(right_start + i | 0);
-      if (_p !== _p$2) {
+      if (left.charCodeAt(left_start + i | 0) !== right.charCodeAt(right_start + i | 0)) {
         return false;
       }
       _tmp = i + 1 | 0;
@@ -1613,13 +2019,22 @@ function _M0FPB22find__by__two__anchors(target, pattern) {
     }
   }
 }
+function _M0FPB13find__pattern(target, pattern) {
+  if ((pattern.end - pattern.start | 0) <= 250) {
+    const target_start = target.start;
+    const pattern_start = pattern.start;
+    const found = _M0FPB13js__index__of(target.str, target_start, target_start + (target.end - target.start | 0) | 0, _M0FPB13js__substring(pattern.str, pattern_start, pattern_start + (pattern.end - pattern.start | 0) | 0));
+    return found < 0 ? undefined : found - target_start | 0;
+  } else {
+    return _M0FPB22find__by__two__anchors(target, pattern);
+  }
+}
 function _M0FPB24find__code__unit__scalar(data, start, end, code) {
   let _tmp = start;
   while (true) {
     const pos = _tmp;
     if (pos < end) {
-      const _p = data.charCodeAt(pos);
-      if (_p === code) {
+      if (data.charCodeAt(pos) === code) {
         return pos;
       }
       _tmp = pos + 1 | 0;
@@ -1630,36 +2045,122 @@ function _M0FPB24find__code__unit__scalar(data, start, end, code) {
   }
 }
 function _M0FPB30find__code__unit__from__string(data, start, end, code) {
-  return _M0FPB24find__code__unit__scalar(data, start, end, code);
+  return (end - start | 0) <= 8 ? _M0FPB24find__code__unit__scalar(data, start, end, code) : _M0FPB13js__index__of(data, start, end, _M0FPB22js__code__unit__string(code));
 }
 function _M0FPB28find__code__unit__from__view(target, start, end, code) {
   const target_start = target.start;
   const found = _M0FPB30find__code__unit__from__string(target.str, target_start + start | 0, target_start + end | 0, code);
   return found < 0 ? -1 : found - target_start | 0;
 }
+function _M0MPC16string10StringView16find__code__unit(self, code) {
+  const found = _M0FPB28find__code__unit__from__view(self, 0, self.end - self.start | 0, code);
+  return found < 0 ? undefined : found;
+}
 function _M0MPC16string10StringView4find(self, str) {
   const pattern_len = str.end - str.start | 0;
   switch (pattern_len) {
     case 0: {
-      return _M0MPC16string10StringView4findN6constrS9865;
+      return _M0MPC16string10StringView4findN6constrS947;
     }
     case 1: {
-      const found = _M0FPB28find__code__unit__from__view(self, 0, self.end - self.start | 0, str.str.charCodeAt(str.start));
-      return found < 0 ? undefined : found;
+      return _M0MPC16string10StringView16find__code__unit(self, str.str.charCodeAt(str.start));
     }
     default: {
-      return pattern_len > (self.end - self.start | 0) ? undefined : _M0FPB22find__by__two__anchors(self, str);
+      return pattern_len > (self.end - self.start | 0) ? undefined : _M0FPB13find__pattern(self, str);
     }
   }
 }
-function _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self, value) {
-  _M0MPB7JSArray4push(self, value);
+function _M0FPB23array__growth__capacity(current, len, required) {
+  if (required < len) {
+    $panic("Array capacity overflow");
+  }
+  const start = current === 0 ? 8 : current;
+  let _tmp = start;
+  while (true) {
+    const space = _tmp;
+    if (space < required) {
+      const next = Math.imul(space, 2) | 0;
+      if (next <= space) {
+        return required;
+      }
+      _tmp = next;
+      continue;
+    } else {
+      return space;
+    }
+  }
 }
-function _M0MPC15array5Array4pushGiE(self, value) {
-  _M0MPB7JSArray4push(self, value);
+function _M0MPC15array5Array8capacityGRP49LING7167111moon_2degui3src4core5EventE(self) {
+  return self.buf.length;
+}
+function _M0MPC15array5Array8capacityGRP49LING7167111moon_2degui3src4core3KeyE(self) {
+  return self.buf.length;
+}
+function _M0MPC15array5Array8capacityGiE(self) {
+  return self.buf.length;
+}
+function _M0MPC15array5Array14resize__bufferGRP49LING7167111moon_2degui3src4core5EventE(self, new_capacity) {
+  const old_buf = self.buf;
+  self.buf = [];
+  const len = self.len;
+  const copy_len = len < new_capacity ? len : new_capacity;
+  const new_buf = _M0MPB18UninitializedArray23make__and__blit_2einnerGRP49LING7167111moon_2degui3src4core5EventE(old_buf, new_capacity, copy_len, 0, 0);
+  self.buf = new_buf;
+}
+function _M0MPC15array5Array14resize__bufferGRP49LING7167111moon_2degui3src4core3KeyE(self, new_capacity) {
+  const old_buf = self.buf;
+  self.buf = [];
+  const len = self.len;
+  const copy_len = len < new_capacity ? len : new_capacity;
+  const new_buf = _M0MPB18UninitializedArray23make__and__blit_2einnerGRP49LING7167111moon_2degui3src4core3KeyE(old_buf, new_capacity, copy_len, 0, 0);
+  self.buf = new_buf;
+}
+function _M0MPC15array5Array14resize__bufferGiE(self, new_capacity) {
+  const old_buf = self.buf;
+  self.buf = [];
+  const len = self.len;
+  const copy_len = len < new_capacity ? len : new_capacity;
+  const new_buf = _M0MPB18UninitializedArray23make__and__blit_2einnerGiE(old_buf, new_capacity, copy_len, 0, 0);
+  self.buf = new_buf;
+}
+function _M0MPC15array5Array7reallocGRP49LING7167111moon_2degui3src4core5EventE(self, required) {
+  const old_cap = _M0MPC15array5Array8capacityGRP49LING7167111moon_2degui3src4core5EventE(self);
+  const new_cap = _M0FPB23array__growth__capacity(old_cap, self.len, required);
+  _M0MPC15array5Array14resize__bufferGRP49LING7167111moon_2degui3src4core5EventE(self, new_cap);
+}
+function _M0MPC15array5Array7reallocGRP49LING7167111moon_2degui3src4core3KeyE(self, required) {
+  const old_cap = _M0MPC15array5Array8capacityGRP49LING7167111moon_2degui3src4core3KeyE(self);
+  const new_cap = _M0FPB23array__growth__capacity(old_cap, self.len, required);
+  _M0MPC15array5Array14resize__bufferGRP49LING7167111moon_2degui3src4core3KeyE(self, new_cap);
+}
+function _M0MPC15array5Array7reallocGiE(self, required) {
+  const old_cap = _M0MPC15array5Array8capacityGiE(self);
+  const new_cap = _M0FPB23array__growth__capacity(old_cap, self.len, required);
+  _M0MPC15array5Array14resize__bufferGiE(self, new_cap);
+}
+function _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self, value) {
+  if (self.len === self.buf.length) {
+    _M0MPC15array5Array7reallocGRP49LING7167111moon_2degui3src4core5EventE(self, self.len + 1 | 0);
+  }
+  const length = self.len;
+  self.buf[length] = value;
+  self.len = length + 1 | 0;
 }
 function _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core3KeyE(self, value) {
-  _M0MPB7JSArray4push(self, value);
+  if (self.len === self.buf.length) {
+    _M0MPC15array5Array7reallocGRP49LING7167111moon_2degui3src4core3KeyE(self, self.len + 1 | 0);
+  }
+  const length = self.len;
+  self.buf[length] = value;
+  self.len = length + 1 | 0;
+}
+function _M0MPC15array5Array4pushGiE(self, value) {
+  if (self.len === self.buf.length) {
+    _M0MPC15array5Array7reallocGiE(self, self.len + 1 | 0);
+  }
+  const length = self.len;
+  self.buf[length] = value;
+  self.len = length + 1 | 0;
 }
 function _M0MPB4Iter3mapGcRPC16string10StringViewE(self, f) {
   return new _M0TPB4IterGRPC16string10StringViewE(() => {
@@ -1679,10 +2180,13 @@ function _M0IPC14char4CharPB4Show10to__string(self) {
 function _M0MPC16string10StringView5split(self, sep) {
   const sep_len = sep.end - sep.start | 0;
   if (sep_len === 0) {
-    return _M0MPB4Iter3mapGcRPC16string10StringViewE(_M0MPC16string10StringView4iter(self), (c) => _M0MPC16string6String12view_2einner(_M0IPC14char4CharPB4Show10to__string(c), 0, undefined));
+    return _M0MPB4Iter3mapGcRPC16string10StringViewE(_M0MPC16string10StringView4iter(self), (c) => {
+      const _bind = _M0IPC14char4CharPB4Show10to__string(c);
+      return new _M0TPC16string10StringView(_bind, 0, _bind.length);
+    });
   }
   const remaining = new _M0TPB8MutLocalGORPC16string10StringViewE(self);
-  return _M0MPB4Iter3newGRP49LING7167111moon_2degui3src7widgets8StepItemE(() => {
+  return _M0MPB4Iter4IterGRPC16string10StringViewE(() => {
     const _bind = remaining.val;
     if (_bind === undefined) {
       return undefined;
@@ -1696,8 +2200,8 @@ function _M0MPC16string10StringView5split(self, sep) {
       } else {
         const _Some$2 = _bind$2;
         const _end = _Some$2;
-        remaining.val = _M0MPC16string10StringView12view_2einner(_view, _end + sep_len | 0, undefined);
-        return _M0MPC16string10StringView12view_2einner(_view, 0, _end);
+        remaining.val = _M0MPC16string10StringView12unsafe__view(_view, _end + sep_len | 0, _view.end - _view.start | 0);
+        return _M0MPC16string10StringView12unsafe__view(_view, 0, _end);
       }
     }
   }, undefined);
@@ -1711,7 +2215,7 @@ function _M0IPC13int3IntPB4Show10to__string(self) {
 function _M0MPC15array9ArrayView4iterGRP49LING7167111moon_2degui3src7widgets8StepItemE(self) {
   const i = new _M0TPB8MutLocalGiE(0);
   const len = self.end - self.start | 0;
-  return _M0MPB4Iter3newGRP49LING7167111moon_2degui3src7widgets8StepItemE(() => {
+  return _M0MPB4Iter4IterGRPC16string10StringViewE(() => {
     if (i.val < len) {
       const elem = self.buf[self.start + i.val | 0];
       i.val = i.val + 1 | 0;
@@ -1722,22 +2226,34 @@ function _M0MPC15array9ArrayView4iterGRP49LING7167111moon_2degui3src7widgets8Ste
   }, len);
 }
 function _M0MPC15array5Array4iterGRP49LING7167111moon_2degui3src7widgets8StepItemE(self) {
-  return _M0MPC15array9ArrayView4iterGRP49LING7167111moon_2degui3src7widgets8StepItemE(new _M0TPB9ArrayViewGRP49LING7167111moon_2degui3src7widgets8StepItemE(self, 0, self.length));
+  return _M0MPC15array9ArrayView4iterGRP49LING7167111moon_2degui3src7widgets8StepItemE(new _M0TPB9ArrayViewGRP49LING7167111moon_2degui3src7widgets8StepItemE(self.buf, 0, self.len));
 }
-function _M0IPC16option6OptionPB2Eq5equalGsE(self, other) {
-  if (self === undefined) {
-    return other === undefined;
+function _M0MPC15array10FixedArray11from__arrayGRP49LING7167111moon_2degui3src4draw7DrawCmdE(array) {
+  const _p = array.end - array.start | 0;
+  if (_p <= 0) {
+    return [];
   } else {
-    const _Some = self;
-    const _x = _Some;
-    if (other === undefined) {
-      return false;
-    } else {
-      const _Some$2 = other;
-      const _y = _Some$2;
-      return _x === _y;
+    const _p$2 = $make_array_len_and_init(_p, array.buf[array.start + 0 | 0]);
+    let _tmp = 1;
+    while (true) {
+      const _p$3 = _tmp;
+      if (_p$3 < _p) {
+        if (_p$3 >>> 0 < _p$2.length) {
+          _p$2[_p$3] = array.buf[array.start + _p$3 | 0];
+        } else {
+          $oob();
+        }
+        _tmp = _p$3 + 1 | 0;
+        continue;
+      } else {
+        break;
+      }
     }
+    return _p$2;
   }
+}
+function _M0MPC15array5Array20unsafe__make__uninitGsE(len) {
+  return new _M0TPB5ArrayGsE(new Array(len), len);
 }
 function _M0IPC16option6OptionPB2Eq5equalGiE(self, other) {
   if (self === undefined) {
@@ -1754,14 +2270,32 @@ function _M0IPC16option6OptionPB2Eq5equalGiE(self, other) {
     }
   }
 }
-function _M0MPC16option6Option10unwrap__orGsE(self, default_) {
+function _M0IPC16option6OptionPB2Eq5equalGsE(self, other) {
   if (self === undefined) {
-    return default_;
+    return other === undefined;
+  } else {
+    const _Some = self;
+    const _x = _Some;
+    if (other === undefined) {
+      return false;
+    } else {
+      const _Some$2 = other;
+      const _y = _Some$2;
+      return _x === _y;
+    }
+  }
+}
+function _M0MPC16option6Option10unwrap__orGsE(self, default$$) {
+  if (self === undefined) {
+    return default$$;
   } else {
     const _Some = self;
     const _t = _Some;
     return _t;
   }
+}
+function _M0FPB21calc__grow__threshold(capacity) {
+  return (Math.imul(capacity / 16 | 0, 13) | 0) + ((Math.imul(capacity % 16 | 0, 13) | 0) / 16 | 0) | 0;
 }
 function _M0MPC13int3Int20next__power__of__two(self) {
   if (self >= 0) {
@@ -1779,18 +2313,21 @@ function _M0MPC13int3Int20next__power__of__two(self) {
 function _M0FPB8new__mapGmRP49LING7167111moon_2degui8examples6canvas9MineChunkE(capacity) {
   const capacity$2 = _M0MPC13int3Int20next__power__of__two(capacity);
   const _bind = capacity$2 - 1 | 0;
-  const _bind$2 = (Math.imul(capacity$2, 13) | 0) / 16 | 0;
+  const _bind$2 = _M0FPB21calc__grow__threshold(capacity$2);
   const _bind$3 = $make_array_len_and_init(capacity$2, undefined);
   const _bind$4 = undefined;
   return new _M0TPB3MapGmRP49LING7167111moon_2degui8examples6canvas9MineChunkE(_bind$3, 0, capacity$2, _bind, _bind$2, _bind$4, -1);
 }
 function _M0FPB21capacity__for__length(length) {
-  let capacity = _M0MPC13int3Int20next__power__of__two(length);
-  const _p = capacity;
-  if (length > ((Math.imul(_p, 13) | 0) / 16 | 0)) {
-    capacity = Math.imul(capacity, 2) | 0;
+  if (length <= _M0FPB21calc__grow__threshold(1073741824)) {
+    let capacity = _M0MPC13int3Int20next__power__of__two(length);
+    if (length > _M0FPB21calc__grow__threshold(capacity)) {
+      capacity = Math.imul(capacity, 2) | 0;
+    }
+    return capacity;
+  } else {
+    return $panic("Map capacity overflow");
   }
-  return capacity;
 }
 function _M0MPB3Map20add__entry__to__tailGmRP49LING7167111moon_2degui8examples6canvas9MineChunkE(self, idx, entry) {
   const _bind = self.tail;
@@ -1890,8 +2427,7 @@ function _M0MPB3Map4growGmRP49LING7167111moon_2degui8examples6canvas9MineChunkE(
   self.entries = $make_array_len_and_init(new_capacity, undefined);
   self.capacity = new_capacity;
   self.capacity_mask = new_capacity - 1 | 0;
-  const _p = self.capacity;
-  self.grow_at = (Math.imul(_p, 13) | 0) / 16 | 0;
+  self.grow_at = _M0FPB21calc__grow__threshold(self.capacity);
   self.size = 0;
   self.head = undefined;
   self.tail = -1;
@@ -1968,8 +2504,7 @@ function _M0MPB3Map3MapGmRP49LING7167111moon_2degui8examples6canvas9MineChunkE(a
   } else {
     const _Some = capacity;
     const _capacity = _Some;
-    const _p = _M0FPB21capacity__for__length(length);
-    capacity$2 = _capacity > _p ? _capacity : _p;
+    capacity$2 = _capacity >= 0 ? _M0FPB21capacity__for__length(_capacity > length ? _capacity : length) : $panic("capacity must be non-negative");
   }
   const m = _M0FPB8new__mapGmRP49LING7167111moon_2degui8examples6canvas9MineChunkE(capacity$2);
   const _bind = arr.end - arr.start | 0;
@@ -2046,10 +2581,11 @@ function _M0MPB6Hasher15combine__string(self, value) {
   const _bind = value.length;
   let _tmp = 0;
   while (true) {
-    const i = _tmp;
-    if (i < _bind) {
-      _M0MPB6Hasher13combine__uint(self, value.charCodeAt(i));
-      _tmp = i + 1 | 0;
+    const _ = _tmp;
+    if (_ < _bind) {
+      const cu = value.charCodeAt(_);
+      _M0MPB6Hasher13combine__uint(self, cu);
+      _tmp = _ + 1 | 0;
       continue;
     } else {
       return;
@@ -2088,96 +2624,66 @@ function _M0MPC16double6Double5round(_tmp) {
 function _M0IPC16double6DoublePB3Mod3mod(self, other) {
   return _M0MPC16double6Double8mod__ffi(self, other);
 }
-function _M0MPC16double6Double3max(self, other) {
-  return self !== self ? other : other !== other ? self : self > other ? self : other;
+function _M0MPC16double6Double3max(_tmp, _tmp$2) {
+  return Math.max(_tmp, _tmp$2);
 }
-function _M0IPC16double6DoublePB4Show10to__string(self) {
-  return String(self);
+function _M0MPC15array5Array44unsafe__make__and__blit__from__fixed_2einnerGsE(src, allocate_len, len, src_offset, dst_offset) {
+  return new _M0TPB5ArrayGsE(_M0MPB18UninitializedArray36unsafe__make__and__blit__from__fixedGsE(src, allocate_len, src_offset, dst_offset, len), allocate_len);
 }
-function _M0FPB7printlnGsE(input) {
-  console.log(input);
-}
-function _M0MPC15array5Array28unsafe__truncate__to__lengthGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self, new_len) {
-  _M0MPB7JSArray11set__length(self, new_len);
-}
-function _M0MPC15array5Array28unsafe__truncate__to__lengthGRP49LING7167111moon_2degui3src4core3KeyE(self, new_len) {
-  _M0MPB7JSArray11set__length(self, new_len);
-}
-function _M0MPC15array5Array11unsafe__popGRP49LING7167111moon_2degui3src4core11LayoutScopeE(self) {
-  return _M0MPB7JSArray3pop(self);
-}
-function _M0MPC15array5Array3popGRP49LING7167111moon_2degui3src4core11LayoutScopeE(self) {
-  if (self.length === 0) {
-    return undefined;
+function _M0MPC15array5Array6removeGRP49LING7167111moon_2degui3src4core3KeyE(self, index) {
+  if (index >= 0 && index < self.len) {
+    const value = self.buf[index];
+    _M0MPB18UninitializedArray12unsafe__blitGRP49LING7167111moon_2degui3src4core3KeyE(self.buf, index, self.buf, index + 1 | 0, (self.len - index | 0) - 1 | 0);
+    const _p = self.len - 1 | 0;
+    if (_p <= self.len) {
+      self.len = _p;
+    } else {
+      $panic();
+    }
+    return value;
   } else {
-    const v = _M0MPC15array5Array11unsafe__popGRP49LING7167111moon_2degui3src4core11LayoutScopeE(self);
-    return v;
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p = "index out of bounds: the len is from 0 to ";
+    _string_builder.val = `${_string_builder.val}${_p}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, self.len);
+    const _p$2 = " but the index is ";
+    _string_builder.val = `${_string_builder.val}${_p$2}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, index);
+    return $panic(_string_builder.val);
   }
 }
 function _M0MPC15array5Array6removeGsE(self, index) {
-  if (index >= 0 && index < self.length) {
-    const value = index >>> 0 < self.length ? self[index] : $oob();
-    _M0MPB7JSArray6splice(self, index, 1);
+  if (index >= 0 && index < self.len) {
+    const value = self.buf[index];
+    _M0MPB18UninitializedArray12unsafe__blitGRP49LING7167111moon_2degui3src4core5EventE(self.buf, index, self.buf, index + 1 | 0, (self.len - index | 0) - 1 | 0);
+    const _p = self.len - 1 | 0;
+    if (_p <= self.len) {
+      self.len = _p;
+    } else {
+      $panic();
+    }
     return value;
   } else {
-    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(60);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "index out of bounds: the len is from 0 to ");
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder, self.length);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, " but the index is ");
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p = "index out of bounds: the len is from 0 to ";
+    _string_builder.val = `${_string_builder.val}${_p}`;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder, self.len);
+    const _p$2 = " but the index is ";
+    _string_builder.val = `${_string_builder.val}${_p$2}`;
     _M0MPB13StringBuilder13write__objectGiE(_string_builder, index);
-    return $panic();
+    return $panic(_string_builder.val);
   }
 }
-function _M0MPC15array5Array6removeGRP49LING7167111moon_2degui3src4core3KeyE(self, index) {
-  if (index >= 0 && index < self.length) {
-    const value = index >>> 0 < self.length ? self[index] : $oob();
-    _M0MPB7JSArray6splice(self, index, 1);
-    return value;
-  } else {
-    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(60);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "index out of bounds: the len is from 0 to ");
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder, self.length);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, " but the index is ");
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder, index);
-    return $panic();
-  }
-}
-function _M0MPC15array5Array4copyGsE(self) {
-  return _M0MPB7JSArray4copy(self);
-}
-function _M0MPC15array5Array2atGiE(self, index) {
-  const len = self.length;
-  return index >= 0 && index < len ? self[index] : $panic();
-}
-function _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self, index) {
-  const len = self.length;
-  return index >= 0 && index < len ? self[index] : $panic();
-}
-function _M0MPC15array5Array2atGRP49LING7167111moon_2degui3src4core3KeyE(self, index) {
-  const len = self.length;
-  return index >= 0 && index < len ? self[index] : $panic();
-}
-function _M0MPC15array5Array2atGdE(self, index) {
-  const len = self.length;
-  return index >= 0 && index < len ? self[index] : $panic();
-}
-function _M0MPC15array5Array3setGmE(self, index, value) {
-  const len = self.length;
-  if (index >= 0 && index < len) {
-    self[index] = value;
-    return;
-  } else {
-    $panic();
-    return;
-  }
+function _M0MPC15array5Array12unsafe__blitGsE(dst, dst_offset, src, src_offset, len) {
+  _M0MPC15array10FixedArray12unsafe__blitGRPB17UnsafeMaybeUninitGRP49LING7167111moon_2degui3src7widgets14PaginationItemEE(dst.buf, dst_offset, src.buf, src_offset, len);
 }
 function _M0MPC15array5Array4makeGmE(len, elem) {
-  const arr = new Array(len);
+  const arr = _M0MPC15array5Array20unsafe__make__uninitGsE(len);
   let _tmp = 0;
   while (true) {
     const i = _tmp;
     if (i < len) {
-      arr[i] = elem;
+      arr.buf[i] = elem;
       _tmp = i + 1 | 0;
       continue;
     } else {
@@ -2186,36 +2692,56 @@ function _M0MPC15array5Array4makeGmE(len, elem) {
   }
   return arr;
 }
-function _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self) {
-  _M0MPC15array5Array28unsafe__truncate__to__lengthGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self, 0);
+function _M0MPC15array5Array3popGRP49LING7167111moon_2degui3src4math4RectE(self) {
+  const len = self.len;
+  if (len === 0) {
+    return undefined;
+  } else {
+    const index = len - 1 | 0;
+    const v = self.buf[index];
+    self.len = index;
+    return v;
+  }
+}
+function _M0MPC15array5Array4copyGsE(self) {
+  const len = self.len;
+  if (len === 0) {
+    return new _M0TPB5ArrayGsE([], 0);
+  }
+  const arr = _M0MPC15array5Array20unsafe__make__uninitGsE(len);
+  _M0MPC15array5Array12unsafe__blitGsE(arr, 0, self, 0, len);
+  return arr;
+}
+function _M0MPC15array5Array18from__fixed__arrayGsE(arr) {
+  const len = arr.length;
+  return _M0MPC15array5Array44unsafe__make__and__blit__from__fixed_2einnerGsE(arr, len, len, 0, 0);
+}
+function _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self) {
+  if (0 <= self.len) {
+    self.len = 0;
+    return;
+  } else {
+    $panic();
+    return;
+  }
 }
 function _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core3KeyE(self) {
-  _M0MPC15array5Array28unsafe__truncate__to__lengthGRP49LING7167111moon_2degui3src4core3KeyE(self, 0);
-}
-function _M0MPC15array5Array8containsGsE(self, value) {
-  const _bind = self.length;
-  let _tmp = 0;
-  while (true) {
-    const _ = _tmp;
-    if (_ < _bind) {
-      const v = self[_];
-      if (v === value) {
-        return true;
-      }
-      _tmp = _ + 1 | 0;
-      continue;
-    } else {
-      return false;
-    }
+  if (0 <= self.len) {
+    self.len = 0;
+    return;
+  } else {
+    $panic();
+    return;
   }
 }
 function _M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core3KeyE(self, value) {
-  const _bind = self.length;
+  const _bind = self.len;
+  const _bind$2 = self.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const v = self[_];
+      const v = _bind$2[_];
       if (_M0IP49LING7167111moon_2degui3src4core3KeyPB2Eq5equal(v, value)) {
         return true;
       }
@@ -2226,13 +2752,32 @@ function _M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core3KeyE(s
     }
   }
 }
-function _M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core2IdE(self, value) {
-  const _bind = self.length;
+function _M0MPC15array5Array8containsGsE(self, value) {
+  const _bind = self.len;
+  const _bind$2 = self.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const v = self[_];
+      const v = _bind$2[_];
+      if (v === value) {
+        return true;
+      }
+      _tmp = _ + 1 | 0;
+      continue;
+    } else {
+      return false;
+    }
+  }
+}
+function _M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core2IdE(self, value) {
+  const _bind = self.len;
+  const _bind$2 = self.buf;
+  let _tmp = 0;
+  while (true) {
+    const _ = _tmp;
+    if (_ < _bind) {
+      const v = _bind$2[_];
       if (BigInt.asUintN(64, v.val) === BigInt.asUintN(64, value.val)) {
         return true;
       }
@@ -2250,23 +2795,11 @@ function _M0MPC17hashmap7HashMap5clearGUsiEdE(self) {
   _M0MPC15array10FixedArray12fill_2einnerGORPC17hashmap5EntryGUsiEdEE(self.entries, undefined, 0, undefined);
   self.size = 0;
 }
-function _M0FPC17hashmap12new__hashmapGUsiEdE(capacity) {
+function _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(capacity) {
   const capacity$2 = _M0MPC13int3Int20next__power__of__two(capacity);
   const _bind = $make_array_len_and_init(capacity$2, undefined);
   const _bind$2 = capacity$2 - 1 | 0;
-  return new _M0TPC17hashmap7HashMapGUsiEdE(_bind, capacity$2, _bind$2, 0);
-}
-function _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(capacity) {
-  const capacity$2 = _M0MPC13int3Int20next__power__of__two(capacity);
-  const _bind = $make_array_len_and_init(capacity$2, undefined);
-  const _bind$2 = capacity$2 - 1 | 0;
-  return new _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(_bind, capacity$2, _bind$2, 0);
-}
-function _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdiE(capacity) {
-  const capacity$2 = _M0MPC13int3Int20next__power__of__two(capacity);
-  const _bind = $make_array_len_and_init(capacity$2, undefined);
-  const _bind$2 = capacity$2 - 1 | 0;
-  return new _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(_bind, capacity$2, _bind$2, 0);
+  return new _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(_bind, capacity$2, _bind$2, 0);
 }
 function _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IddE(capacity) {
   const capacity$2 = _M0MPC13int3Int20next__power__of__two(capacity);
@@ -2280,106 +2813,19 @@ function _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdbE(
   const _bind$2 = capacity$2 - 1 | 0;
   return new _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdbE(_bind, capacity$2, _bind$2, 0);
 }
-function _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(capacity) {
+function _M0FPC17hashmap12new__hashmapGUsiEdE(capacity) {
   const capacity$2 = _M0MPC13int3Int20next__power__of__two(capacity);
   const _bind = $make_array_len_and_init(capacity$2, undefined);
   const _bind$2 = capacity$2 - 1 | 0;
-  return new _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(_bind, capacity$2, _bind$2, 0);
+  return new _M0TPC17hashmap7HashMapGUsiEdE(_bind, capacity$2, _bind$2, 0);
 }
-function _M0MPC17hashmap7HashMap10push__awayGUsiEdE(self, idx, entry) {
-  let _tmp = entry.psl + 1 | 0;
-  let _tmp$2 = idx + 1 & self.capacity_mask;
-  let _tmp$3 = entry;
-  while (true) {
-    const psl = _tmp;
-    const idx$2 = _tmp$2;
-    const entry$2 = _tmp$3;
-    const _bind = self.entries[idx$2];
-    if (_bind === undefined) {
-      entry$2.psl = psl;
-      self.entries[idx$2] = entry$2;
-      return;
-    } else {
-      const _Some = _bind;
-      const _curr_entry = _Some;
-      if (psl > _curr_entry.psl) {
-        entry$2.psl = psl;
-        self.entries[idx$2] = entry$2;
-        _tmp = _curr_entry.psl + 1 | 0;
-        _tmp$2 = idx$2 + 1 & self.capacity_mask;
-        _tmp$3 = _curr_entry;
-        continue;
-      } else {
-        _tmp = psl + 1 | 0;
-        _tmp$2 = idx$2 + 1 & self.capacity_mask;
-        continue;
-      }
-    }
-  }
+function _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdiE(capacity) {
+  const capacity$2 = _M0MPC13int3Int20next__power__of__two(capacity);
+  const _bind = $make_array_len_and_init(capacity$2, undefined);
+  const _bind$2 = capacity$2 - 1 | 0;
+  return new _M0TPC17hashmap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(_bind, capacity$2, _bind$2, 0);
 }
 function _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx, entry) {
-  let _tmp = entry.psl + 1 | 0;
-  let _tmp$2 = idx + 1 & self.capacity_mask;
-  let _tmp$3 = entry;
-  while (true) {
-    const psl = _tmp;
-    const idx$2 = _tmp$2;
-    const entry$2 = _tmp$3;
-    const _bind = self.entries[idx$2];
-    if (_bind === undefined) {
-      entry$2.psl = psl;
-      self.entries[idx$2] = entry$2;
-      return;
-    } else {
-      const _Some = _bind;
-      const _curr_entry = _Some;
-      if (psl > _curr_entry.psl) {
-        entry$2.psl = psl;
-        self.entries[idx$2] = entry$2;
-        _tmp = _curr_entry.psl + 1 | 0;
-        _tmp$2 = idx$2 + 1 & self.capacity_mask;
-        _tmp$3 = _curr_entry;
-        continue;
-      } else {
-        _tmp = psl + 1 | 0;
-        _tmp$2 = idx$2 + 1 & self.capacity_mask;
-        continue;
-      }
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdiE(self, idx, entry) {
-  let _tmp = entry.psl + 1 | 0;
-  let _tmp$2 = idx + 1 & self.capacity_mask;
-  let _tmp$3 = entry;
-  while (true) {
-    const psl = _tmp;
-    const idx$2 = _tmp$2;
-    const entry$2 = _tmp$3;
-    const _bind = self.entries[idx$2];
-    if (_bind === undefined) {
-      entry$2.psl = psl;
-      self.entries[idx$2] = entry$2;
-      return;
-    } else {
-      const _Some = _bind;
-      const _curr_entry = _Some;
-      if (psl > _curr_entry.psl) {
-        entry$2.psl = psl;
-        self.entries[idx$2] = entry$2;
-        _tmp = _curr_entry.psl + 1 | 0;
-        _tmp$2 = idx$2 + 1 & self.capacity_mask;
-        _tmp$3 = _curr_entry;
-        continue;
-      } else {
-        _tmp = psl + 1 | 0;
-        _tmp$2 = idx$2 + 1 & self.capacity_mask;
-        continue;
-      }
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, idx, entry) {
   let _tmp = entry.psl + 1 | 0;
   let _tmp$2 = idx + 1 & self.capacity_mask;
   let _tmp$3 = entry;
@@ -2472,29 +2918,63 @@ function _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core
     }
   }
 }
-function _M0MPC17hashmap7HashMap20rehash__place__entryGUsiEdE(self, entry) {
-  const hash = entry.hash;
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
+function _M0MPC17hashmap7HashMap10push__awayGUsiEdE(self, idx, entry) {
+  let _tmp = entry.psl + 1 | 0;
+  let _tmp$2 = idx + 1 & self.capacity_mask;
+  let _tmp$3 = entry;
   while (true) {
     const psl = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
+    const idx$2 = _tmp$2;
+    const entry$2 = _tmp$3;
+    const _bind = self.entries[idx$2];
     if (_bind === undefined) {
-      entry.psl = psl;
-      self.entries[idx] = entry;
-      return undefined;
+      entry$2.psl = psl;
+      self.entries[idx$2] = entry$2;
+      return;
     } else {
       const _Some = _bind;
-      const _curr = _Some;
-      if (psl > _curr.psl) {
-        _M0MPC17hashmap7HashMap10push__awayGUsiEdE(self, idx, _curr);
-        entry.psl = psl;
-        self.entries[idx] = entry;
-        return undefined;
+      const _curr_entry = _Some;
+      if (psl > _curr_entry.psl) {
+        entry$2.psl = psl;
+        self.entries[idx$2] = entry$2;
+        _tmp = _curr_entry.psl + 1 | 0;
+        _tmp$2 = idx$2 + 1 & self.capacity_mask;
+        _tmp$3 = _curr_entry;
+        continue;
       } else {
         _tmp = psl + 1 | 0;
-        _tmp$2 = idx + 1 & self.capacity_mask;
+        _tmp$2 = idx$2 + 1 & self.capacity_mask;
+        continue;
+      }
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdiE(self, idx, entry) {
+  let _tmp = entry.psl + 1 | 0;
+  let _tmp$2 = idx + 1 & self.capacity_mask;
+  let _tmp$3 = entry;
+  while (true) {
+    const psl = _tmp;
+    const idx$2 = _tmp$2;
+    const entry$2 = _tmp$3;
+    const _bind = self.entries[idx$2];
+    if (_bind === undefined) {
+      entry$2.psl = psl;
+      self.entries[idx$2] = entry$2;
+      return;
+    } else {
+      const _Some = _bind;
+      const _curr_entry = _Some;
+      if (psl > _curr_entry.psl) {
+        entry$2.psl = psl;
+        self.entries[idx$2] = entry$2;
+        _tmp = _curr_entry.psl + 1 | 0;
+        _tmp$2 = idx$2 + 1 & self.capacity_mask;
+        _tmp$3 = _curr_entry;
+        continue;
+      } else {
+        _tmp = psl + 1 | 0;
+        _tmp$2 = idx$2 + 1 & self.capacity_mask;
         continue;
       }
     }
@@ -2517,62 +2997,6 @@ function _M0MPC17hashmap7HashMap20rehash__place__entryGRP49LING7167111moon_2degu
       const _curr = _Some;
       if (psl > _curr.psl) {
         _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx, _curr);
-        entry.psl = psl;
-        self.entries[idx] = entry;
-        return undefined;
-      } else {
-        _tmp = psl + 1 | 0;
-        _tmp$2 = idx + 1 & self.capacity_mask;
-        continue;
-      }
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap20rehash__place__entryGRP49LING7167111moon_2degui3src4core2IdiE(self, entry) {
-  const hash = entry.hash;
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const psl = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      entry.psl = psl;
-      self.entries[idx] = entry;
-      return undefined;
-    } else {
-      const _Some = _bind;
-      const _curr = _Some;
-      if (psl > _curr.psl) {
-        _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdiE(self, idx, _curr);
-        entry.psl = psl;
-        self.entries[idx] = entry;
-        return undefined;
-      } else {
-        _tmp = psl + 1 | 0;
-        _tmp$2 = idx + 1 & self.capacity_mask;
-        continue;
-      }
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap20rehash__place__entryGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, entry) {
-  const hash = entry.hash;
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const psl = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      entry.psl = psl;
-      self.entries[idx] = entry;
-      return undefined;
-    } else {
-      const _Some = _bind;
-      const _curr = _Some;
-      if (psl > _curr.psl) {
-        _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, idx, _curr);
         entry.psl = psl;
         self.entries[idx] = entry;
         return undefined;
@@ -2640,28 +3064,59 @@ function _M0MPC17hashmap7HashMap20rehash__place__entryGRP49LING7167111moon_2degu
     }
   }
 }
-function _M0MPC17hashmap7HashMap4growGUsiEdE(self) {
-  const old_entries = self.entries;
-  const new_capacity = self.capacity << 1;
-  self.entries = $make_array_len_and_init(new_capacity, undefined);
-  self.capacity = new_capacity;
-  self.capacity_mask = new_capacity - 1 | 0;
-  const _bind = old_entries.length;
+function _M0MPC17hashmap7HashMap20rehash__place__entryGUsiEdE(self, entry) {
+  const hash = entry.hash;
   let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
   while (true) {
-    const _ = _tmp;
-    if (_ < _bind) {
-      const entry = old_entries[_];
-      if (entry === undefined) {
-      } else {
-        const _Some = entry;
-        const _entry = _Some;
-        _M0MPC17hashmap7HashMap20rehash__place__entryGUsiEdE(self, _entry);
-      }
-      _tmp = _ + 1 | 0;
-      continue;
+    const psl = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      entry.psl = psl;
+      self.entries[idx] = entry;
+      return undefined;
     } else {
-      return;
+      const _Some = _bind;
+      const _curr = _Some;
+      if (psl > _curr.psl) {
+        _M0MPC17hashmap7HashMap10push__awayGUsiEdE(self, idx, _curr);
+        entry.psl = psl;
+        self.entries[idx] = entry;
+        return undefined;
+      } else {
+        _tmp = psl + 1 | 0;
+        _tmp$2 = idx + 1 & self.capacity_mask;
+        continue;
+      }
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap20rehash__place__entryGRP49LING7167111moon_2degui3src4core2IdiE(self, entry) {
+  const hash = entry.hash;
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const psl = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      entry.psl = psl;
+      self.entries[idx] = entry;
+      return undefined;
+    } else {
+      const _Some = _bind;
+      const _curr = _Some;
+      if (psl > _curr.psl) {
+        _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdiE(self, idx, _curr);
+        entry.psl = psl;
+        self.entries[idx] = entry;
+        return undefined;
+      } else {
+        _tmp = psl + 1 | 0;
+        _tmp$2 = idx + 1 & self.capacity_mask;
+        continue;
+      }
     }
   }
 }
@@ -2682,56 +3137,6 @@ function _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRP49
         const _Some = entry;
         const _entry = _Some;
         _M0MPC17hashmap7HashMap20rehash__place__entryGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, _entry);
-      }
-      _tmp = _ + 1 | 0;
-      continue;
-    } else {
-      return;
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdiE(self) {
-  const old_entries = self.entries;
-  const new_capacity = self.capacity << 1;
-  self.entries = $make_array_len_and_init(new_capacity, undefined);
-  self.capacity = new_capacity;
-  self.capacity_mask = new_capacity - 1 | 0;
-  const _bind = old_entries.length;
-  let _tmp = 0;
-  while (true) {
-    const _ = _tmp;
-    if (_ < _bind) {
-      const entry = old_entries[_];
-      if (entry === undefined) {
-      } else {
-        const _Some = entry;
-        const _entry = _Some;
-        _M0MPC17hashmap7HashMap20rehash__place__entryGRP49LING7167111moon_2degui3src4core2IdiE(self, _entry);
-      }
-      _tmp = _ + 1 | 0;
-      continue;
-    } else {
-      return;
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self) {
-  const old_entries = self.entries;
-  const new_capacity = self.capacity << 1;
-  self.entries = $make_array_len_and_init(new_capacity, undefined);
-  self.capacity = new_capacity;
-  self.capacity_mask = new_capacity - 1 | 0;
-  const _bind = old_entries.length;
-  let _tmp = 0;
-  while (true) {
-    const _ = _tmp;
-    if (_ < _bind) {
-      const entry = old_entries[_];
-      if (entry === undefined) {
-      } else {
-        const _Some = entry;
-        const _entry = _Some;
-        _M0MPC17hashmap7HashMap20rehash__place__entryGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, _entry);
       }
       _tmp = _ + 1 | 0;
       continue;
@@ -2790,54 +3195,53 @@ function _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdbE(s
     }
   }
 }
-function _M0MPC17hashmap7HashMap15set__with__hashGUsiEdE(self, key, value, hash) {
+function _M0MPC17hashmap7HashMap4growGUsiEdE(self) {
+  const old_entries = self.entries;
+  const new_capacity = self.capacity << 1;
+  self.entries = $make_array_len_and_init(new_capacity, undefined);
+  self.capacity = new_capacity;
+  self.capacity_mask = new_capacity - 1 | 0;
+  const _bind = old_entries.length;
   let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
   while (true) {
-    const psl = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      if (self.size >= (self.capacity / 2 | 0)) {
-        _M0MPC17hashmap7HashMap4growGUsiEdE(self);
-        _tmp = 0;
-        _tmp$2 = hash & self.capacity_mask;
-        continue;
-      }
-      const entry = new _M0TPC17hashmap5EntryGUsiEdE(psl, hash, key, value);
-      self.entries[idx] = entry;
-      self.size = self.size + 1 | 0;
-      return undefined;
-    } else {
-      const _Some = _bind;
-      const _curr_entry = _Some;
-      let _tmp$3;
-      if (_curr_entry.hash === hash) {
-        const _p = _curr_entry.key;
-        _tmp$3 = _p._0 === key._0 && _p._1 === key._1;
+    const _ = _tmp;
+    if (_ < _bind) {
+      const entry = old_entries[_];
+      if (entry === undefined) {
       } else {
-        _tmp$3 = false;
+        const _Some = entry;
+        const _entry = _Some;
+        _M0MPC17hashmap7HashMap20rehash__place__entryGUsiEdE(self, _entry);
       }
-      if (_tmp$3) {
-        _curr_entry.value = value;
-        return undefined;
-      }
-      if (psl > _curr_entry.psl) {
-        if (self.size >= (self.capacity / 2 | 0)) {
-          _M0MPC17hashmap7HashMap4growGUsiEdE(self);
-          _tmp = 0;
-          _tmp$2 = hash & self.capacity_mask;
-          continue;
-        }
-        _M0MPC17hashmap7HashMap10push__awayGUsiEdE(self, idx, _curr_entry);
-        const entry = new _M0TPC17hashmap5EntryGUsiEdE(psl, hash, key, value);
-        self.entries[idx] = entry;
-        self.size = self.size + 1 | 0;
-        return undefined;
-      }
-      _tmp = psl + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
+      _tmp = _ + 1 | 0;
       continue;
+    } else {
+      return;
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdiE(self) {
+  const old_entries = self.entries;
+  const new_capacity = self.capacity << 1;
+  self.entries = $make_array_len_and_init(new_capacity, undefined);
+  self.capacity = new_capacity;
+  self.capacity_mask = new_capacity - 1 | 0;
+  const _bind = old_entries.length;
+  let _tmp = 0;
+  while (true) {
+    const _ = _tmp;
+    if (_ < _bind) {
+      const entry = old_entries[_];
+      if (entry === undefined) {
+      } else {
+        const _Some = entry;
+        const _entry = _Some;
+        _M0MPC17hashmap7HashMap20rehash__place__entryGRP49LING7167111moon_2degui3src4core2IdiE(self, _entry);
+      }
+      _tmp = _ + 1 | 0;
+      continue;
+    } else {
+      return;
     }
   }
 }
@@ -2882,108 +3286,6 @@ function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src
         }
         _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx, _curr_entry);
         const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(psl, hash, key, value);
-        self.entries[idx] = entry;
-        self.size = self.size + 1 | 0;
-        return undefined;
-      }
-      _tmp = psl + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
-      continue;
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdiE(self, key, value, hash) {
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const psl = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      if (self.size >= (self.capacity / 2 | 0)) {
-        _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdiE(self);
-        _tmp = 0;
-        _tmp$2 = hash & self.capacity_mask;
-        continue;
-      }
-      const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdiE(psl, hash, key, value);
-      self.entries[idx] = entry;
-      self.size = self.size + 1 | 0;
-      return undefined;
-    } else {
-      const _Some = _bind;
-      const _curr_entry = _Some;
-      let _tmp$3;
-      if (_curr_entry.hash === hash) {
-        const _p = _curr_entry.key;
-        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
-      } else {
-        _tmp$3 = false;
-      }
-      if (_tmp$3) {
-        _curr_entry.value = value;
-        return undefined;
-      }
-      if (psl > _curr_entry.psl) {
-        if (self.size >= (self.capacity / 2 | 0)) {
-          _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdiE(self);
-          _tmp = 0;
-          _tmp$2 = hash & self.capacity_mask;
-          continue;
-        }
-        _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdiE(self, idx, _curr_entry);
-        const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdiE(psl, hash, key, value);
-        self.entries[idx] = entry;
-        self.size = self.size + 1 | 0;
-        return undefined;
-      }
-      _tmp = psl + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
-      continue;
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key, value, hash) {
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const psl = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      if (self.size >= (self.capacity / 2 | 0)) {
-        _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self);
-        _tmp = 0;
-        _tmp$2 = hash & self.capacity_mask;
-        continue;
-      }
-      const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(psl, hash, key, value);
-      self.entries[idx] = entry;
-      self.size = self.size + 1 | 0;
-      return undefined;
-    } else {
-      const _Some = _bind;
-      const _curr_entry = _Some;
-      let _tmp$3;
-      if (_curr_entry.hash === hash) {
-        const _p = _curr_entry.key;
-        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
-      } else {
-        _tmp$3 = false;
-      }
-      if (_tmp$3) {
-        _curr_entry.value = value;
-        return undefined;
-      }
-      if (psl > _curr_entry.psl) {
-        if (self.size >= (self.capacity / 2 | 0)) {
-          _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self);
-          _tmp = 0;
-          _tmp$2 = hash & self.capacity_mask;
-          continue;
-        }
-        _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, idx, _curr_entry);
-        const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(psl, hash, key, value);
         self.entries[idx] = entry;
         self.size = self.size + 1 | 0;
         return undefined;
@@ -3045,57 +3347,6 @@ function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src
     }
   }
 }
-function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, value, hash) {
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const psl = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      if (self.size >= (self.capacity / 2 | 0)) {
-        _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self);
-        _tmp = 0;
-        _tmp$2 = hash & self.capacity_mask;
-        continue;
-      }
-      const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(psl, hash, key, value);
-      self.entries[idx] = entry;
-      self.size = self.size + 1 | 0;
-      return undefined;
-    } else {
-      const _Some = _bind;
-      const _curr_entry = _Some;
-      let _tmp$3;
-      if (_curr_entry.hash === hash) {
-        const _p = _curr_entry.key;
-        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
-      } else {
-        _tmp$3 = false;
-      }
-      if (_tmp$3) {
-        _curr_entry.value = value;
-        return undefined;
-      }
-      if (psl > _curr_entry.psl) {
-        if (self.size >= (self.capacity / 2 | 0)) {
-          _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self);
-          _tmp = 0;
-          _tmp$2 = hash & self.capacity_mask;
-          continue;
-        }
-        _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx, _curr_entry);
-        const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(psl, hash, key, value);
-        self.entries[idx] = entry;
-        self.size = self.size + 1 | 0;
-        return undefined;
-      }
-      _tmp = psl + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
-      continue;
-    }
-  }
-}
 function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdbE(self, key, value, hash) {
   let _tmp = 0;
   let _tmp$2 = hash & self.capacity_mask;
@@ -3137,6 +3388,108 @@ function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src
         }
         _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdbE(self, idx, _curr_entry);
         const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdbE(psl, hash, key, value);
+        self.entries[idx] = entry;
+        self.size = self.size + 1 | 0;
+        return undefined;
+      }
+      _tmp = psl + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key, value, hash) {
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const psl = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      if (self.size >= (self.capacity / 2 | 0)) {
+        _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self);
+        _tmp = 0;
+        _tmp$2 = hash & self.capacity_mask;
+        continue;
+      }
+      const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(psl, hash, key, value);
+      self.entries[idx] = entry;
+      self.size = self.size + 1 | 0;
+      return undefined;
+    } else {
+      const _Some = _bind;
+      const _curr_entry = _Some;
+      let _tmp$3;
+      if (_curr_entry.hash === hash) {
+        const _p = _curr_entry.key;
+        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        _curr_entry.value = value;
+        return undefined;
+      }
+      if (psl > _curr_entry.psl) {
+        if (self.size >= (self.capacity / 2 | 0)) {
+          _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self);
+          _tmp = 0;
+          _tmp$2 = hash & self.capacity_mask;
+          continue;
+        }
+        _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx, _curr_entry);
+        const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(psl, hash, key, value);
+        self.entries[idx] = entry;
+        self.size = self.size + 1 | 0;
+        return undefined;
+      }
+      _tmp = psl + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap15set__with__hashGUsiEdE(self, key, value, hash) {
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const psl = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      if (self.size >= (self.capacity / 2 | 0)) {
+        _M0MPC17hashmap7HashMap4growGUsiEdE(self);
+        _tmp = 0;
+        _tmp$2 = hash & self.capacity_mask;
+        continue;
+      }
+      const entry = new _M0TPC17hashmap5EntryGUsiEdE(psl, hash, key, value);
+      self.entries[idx] = entry;
+      self.size = self.size + 1 | 0;
+      return undefined;
+    } else {
+      const _Some = _bind;
+      const _curr_entry = _Some;
+      let _tmp$3;
+      if (_curr_entry.hash === hash) {
+        const _p = _curr_entry.key;
+        _tmp$3 = _p._0 === key._0 && _p._1 === key._1;
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        _curr_entry.value = value;
+        return undefined;
+      }
+      if (psl > _curr_entry.psl) {
+        if (self.size >= (self.capacity / 2 | 0)) {
+          _M0MPC17hashmap7HashMap4growGUsiEdE(self);
+          _tmp = 0;
+          _tmp$2 = hash & self.capacity_mask;
+          continue;
+        }
+        _M0MPC17hashmap7HashMap10push__awayGUsiEdE(self, idx, _curr_entry);
+        const entry = new _M0TPC17hashmap5EntryGUsiEdE(psl, hash, key, value);
         self.entries[idx] = entry;
         self.size = self.size + 1 | 0;
         return undefined;
@@ -3198,58 +3551,133 @@ function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src
     }
   }
 }
-function _M0MPC17hashmap7HashMap3setGUsiEdE(self, key, value) {
-  _M0MPC17hashmap7HashMap15set__with__hashGUsiEdE(self, key, value, _M0IP016_24default__implPB4Hash4hashGUsiEE(key));
+function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, value, hash) {
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const psl = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      if (self.size >= (self.capacity / 2 | 0)) {
+        _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self);
+        _tmp = 0;
+        _tmp$2 = hash & self.capacity_mask;
+        continue;
+      }
+      const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(psl, hash, key, value);
+      self.entries[idx] = entry;
+      self.size = self.size + 1 | 0;
+      return undefined;
+    } else {
+      const _Some = _bind;
+      const _curr_entry = _Some;
+      let _tmp$3;
+      if (_curr_entry.hash === hash) {
+        const _p = _curr_entry.key;
+        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        _curr_entry.value = value;
+        return undefined;
+      }
+      if (psl > _curr_entry.psl) {
+        if (self.size >= (self.capacity / 2 | 0)) {
+          _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self);
+          _tmp = 0;
+          _tmp$2 = hash & self.capacity_mask;
+          continue;
+        }
+        _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx, _curr_entry);
+        const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(psl, hash, key, value);
+        self.entries[idx] = entry;
+        self.size = self.size + 1 | 0;
+        return undefined;
+      }
+      _tmp = psl + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdiE(self, key, value, hash) {
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const psl = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      if (self.size >= (self.capacity / 2 | 0)) {
+        _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdiE(self);
+        _tmp = 0;
+        _tmp$2 = hash & self.capacity_mask;
+        continue;
+      }
+      const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdiE(psl, hash, key, value);
+      self.entries[idx] = entry;
+      self.size = self.size + 1 | 0;
+      return undefined;
+    } else {
+      const _Some = _bind;
+      const _curr_entry = _Some;
+      let _tmp$3;
+      if (_curr_entry.hash === hash) {
+        const _p = _curr_entry.key;
+        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        _curr_entry.value = value;
+        return undefined;
+      }
+      if (psl > _curr_entry.psl) {
+        if (self.size >= (self.capacity / 2 | 0)) {
+          _M0MPC17hashmap7HashMap4growGRP49LING7167111moon_2degui3src4core2IdiE(self);
+          _tmp = 0;
+          _tmp$2 = hash & self.capacity_mask;
+          continue;
+        }
+        _M0MPC17hashmap7HashMap10push__awayGRP49LING7167111moon_2degui3src4core2IdiE(self, idx, _curr_entry);
+        const entry = new _M0TPC17hashmap5EntryGRP49LING7167111moon_2degui3src4core2IdiE(psl, hash, key, value);
+        self.entries[idx] = entry;
+        self.size = self.size + 1 | 0;
+        return undefined;
+      }
+      _tmp = psl + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
 }
 function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key, value) {
   _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
-function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdiE(self, key, value) {
-  _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdiE(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
-}
-function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key, value) {
-  _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
-}
 function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IddE(self, key, value) {
   _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IddE(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
-}
-function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, value) {
-  _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
 function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdbE(self, key, value) {
   _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdbE(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
+function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key, value) {
+  _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
+}
+function _M0MPC17hashmap7HashMap3setGUsiEdE(self, key, value) {
+  _M0MPC17hashmap7HashMap15set__with__hashGUsiEdE(self, key, value, _M0IP016_24default__implPB4Hash4hashGUsiEE(key));
+}
 function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdsE(self, key, value) {
   _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdsE(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
-function _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, idx) {
-  let _tmp = idx;
-  while (true) {
-    const cur = _tmp;
-    const next = cur + 1 & self.capacity_mask;
-    _L: {
-      const _bind = self.entries[next];
-      if (_bind === undefined) {
-        break _L;
-      } else {
-        const _Some = _bind;
-        const _x = _Some;
-        const _x$2 = _x.psl;
-        if (_x$2 === 0) {
-          break _L;
-        } else {
-          _x.psl = _x.psl - 1 | 0;
-          self.entries[cur] = _x;
-          _tmp = next;
-          continue;
-        }
-      }
-    }
-    self.entries[cur] = undefined;
-    return;
-  }
+function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, value) {
+  _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
-function _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdiE(self, idx) {
+function _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdiE(self, key, value) {
+  _M0MPC17hashmap7HashMap15set__with__hashGRP49LING7167111moon_2degui3src4core2IdiE(self, key, value, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
+}
+function _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx) {
   let _tmp = idx;
   while (true) {
     const cur = _tmp;
@@ -3330,7 +3758,7 @@ function _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4cor
     return;
   }
 }
-function _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, idx) {
+function _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdiE(self, idx) {
   let _tmp = idx;
   while (true) {
     const cur = _tmp;
@@ -3358,9 +3786,9 @@ function _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4cor
   }
 }
 function _M0FPC17hashmap21capacity__for__length(length) {
-  return _M0MPC13int3Int20next__power__of__two(Math.imul(length, 2) | 0);
+  return length <= 536870912 ? _M0MPC13int3Int20next__power__of__two(Math.imul(length, 2) | 0) : $panic("HashMap capacity overflow");
 }
-function _M0MPC17hashmap7HashMap7HashMapGUsiEdE(arr, capacity) {
+function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(arr, capacity) {
   const length = arr.end - arr.start | 0;
   let capacity$2;
   if (capacity === undefined) {
@@ -3368,71 +3796,16 @@ function _M0MPC17hashmap7HashMap7HashMapGUsiEdE(arr, capacity) {
   } else {
     const _Some = capacity;
     const _capacity = _Some;
-    const _p = _M0FPC17hashmap21capacity__for__length(length);
-    capacity$2 = _capacity > _p ? _capacity : _p;
+    capacity$2 = _capacity >= 0 ? _M0FPC17hashmap21capacity__for__length(_capacity > length ? _capacity : length) : $panic("capacity must be non-negative");
   }
-  const m = _M0FPC17hashmap12new__hashmapGUsiEdE(capacity$2);
+  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(capacity$2);
   const _p = arr.end - arr.start | 0;
   let _tmp = 0;
   while (true) {
     const _p$2 = _tmp;
     if (_p$2 < _p) {
       const _p$3 = arr.buf[arr.start + _p$2 | 0];
-      _M0MPC17hashmap7HashMap3setGUsiEdE(m, _p$3._0, _p$3._1);
-      _tmp = _p$2 + 1 | 0;
-      continue;
-    } else {
-      break;
-    }
-  }
-  return m;
-}
-function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(arr, capacity) {
-  const length = arr.end - arr.start | 0;
-  let capacity$2;
-  if (capacity === undefined) {
-    capacity$2 = length === 0 ? 8 : _M0FPC17hashmap21capacity__for__length(length);
-  } else {
-    const _Some = capacity;
-    const _capacity = _Some;
-    const _p = _M0FPC17hashmap21capacity__for__length(length);
-    capacity$2 = _capacity > _p ? _capacity : _p;
-  }
-  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(capacity$2);
-  const _p = arr.end - arr.start | 0;
-  let _tmp = 0;
-  while (true) {
-    const _p$2 = _tmp;
-    if (_p$2 < _p) {
-      const _p$3 = arr.buf[arr.start + _p$2 | 0];
-      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(m, _p$3._0, _p$3._1);
-      _tmp = _p$2 + 1 | 0;
-      continue;
-    } else {
-      break;
-    }
-  }
-  return m;
-}
-function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(arr, capacity) {
-  const length = arr.end - arr.start | 0;
-  let capacity$2;
-  if (capacity === undefined) {
-    capacity$2 = length === 0 ? 8 : _M0FPC17hashmap21capacity__for__length(length);
-  } else {
-    const _Some = capacity;
-    const _capacity = _Some;
-    const _p = _M0FPC17hashmap21capacity__for__length(length);
-    capacity$2 = _capacity > _p ? _capacity : _p;
-  }
-  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdiE(capacity$2);
-  const _p = arr.end - arr.start | 0;
-  let _tmp = 0;
-  while (true) {
-    const _p$2 = _tmp;
-    if (_p$2 < _p) {
-      const _p$3 = arr.buf[arr.start + _p$2 | 0];
-      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdiE(m, _p$3._0, _p$3._1);
+      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(m, _p$3._0, _p$3._1);
       _tmp = _p$2 + 1 | 0;
       continue;
     } else {
@@ -3449,8 +3822,7 @@ function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2Idd
   } else {
     const _Some = capacity;
     const _capacity = _Some;
-    const _p = _M0FPC17hashmap21capacity__for__length(length);
-    capacity$2 = _capacity > _p ? _capacity : _p;
+    capacity$2 = _capacity >= 0 ? _M0FPC17hashmap21capacity__for__length(_capacity > length ? _capacity : length) : $panic("capacity must be non-negative");
   }
   const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IddE(capacity$2);
   const _p = arr.end - arr.start | 0;
@@ -3476,8 +3848,7 @@ function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2Idb
   } else {
     const _Some = capacity;
     const _capacity = _Some;
-    const _p = _M0FPC17hashmap21capacity__for__length(length);
-    capacity$2 = _capacity > _p ? _capacity : _p;
+    capacity$2 = _capacity >= 0 ? _M0FPC17hashmap21capacity__for__length(_capacity > length ? _capacity : length) : $panic("capacity must be non-negative");
   }
   const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdbE(capacity$2);
   const _p = arr.end - arr.start | 0;
@@ -3495,60 +3866,6 @@ function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2Idb
   }
   return m;
 }
-function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdsE(arr, capacity) {
-  const length = arr.end - arr.start | 0;
-  let capacity$2;
-  if (capacity === undefined) {
-    capacity$2 = length === 0 ? 8 : _M0FPC17hashmap21capacity__for__length(length);
-  } else {
-    const _Some = capacity;
-    const _capacity = _Some;
-    const _p = _M0FPC17hashmap21capacity__for__length(length);
-    capacity$2 = _capacity > _p ? _capacity : _p;
-  }
-  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(capacity$2);
-  const _p = arr.end - arr.start | 0;
-  let _tmp = 0;
-  while (true) {
-    const _p$2 = _tmp;
-    if (_p$2 < _p) {
-      const _p$3 = arr.buf[arr.start + _p$2 | 0];
-      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdsE(m, _p$3._0, _p$3._1);
-      _tmp = _p$2 + 1 | 0;
-      continue;
-    } else {
-      break;
-    }
-  }
-  return m;
-}
-function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(arr, capacity) {
-  const length = arr.end - arr.start | 0;
-  let capacity$2;
-  if (capacity === undefined) {
-    capacity$2 = length === 0 ? 8 : _M0FPC17hashmap21capacity__for__length(length);
-  } else {
-    const _Some = capacity;
-    const _capacity = _Some;
-    const _p = _M0FPC17hashmap21capacity__for__length(length);
-    capacity$2 = _capacity > _p ? _capacity : _p;
-  }
-  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(capacity$2);
-  const _p = arr.end - arr.start | 0;
-  let _tmp = 0;
-  while (true) {
-    const _p$2 = _tmp;
-    if (_p$2 < _p) {
-      const _p$3 = arr.buf[arr.start + _p$2 | 0];
-      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(m, _p$3._0, _p$3._1);
-      _tmp = _p$2 + 1 | 0;
-      continue;
-    } else {
-      break;
-    }
-  }
-  return m;
-}
 function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(arr, capacity) {
   const length = arr.end - arr.start | 0;
   let capacity$2;
@@ -3557,10 +3874,9 @@ function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdR
   } else {
     const _Some = capacity;
     const _capacity = _Some;
-    const _p = _M0FPC17hashmap21capacity__for__length(length);
-    capacity$2 = _capacity > _p ? _capacity : _p;
+    capacity$2 = _capacity >= 0 ? _M0FPC17hashmap21capacity__for__length(_capacity > length ? _capacity : length) : $panic("capacity must be non-negative");
   }
-  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(capacity$2);
+  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(capacity$2);
   const _p = arr.end - arr.start | 0;
   let _tmp = 0;
   while (true) {
@@ -3576,39 +3892,111 @@ function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdR
   }
   return m;
 }
-function _M0MPC17hashmap7HashMap3getGUsiEdE(self, key) {
-  const hash = _M0IP016_24default__implPB4Hash4hashGUsiEE(key);
+function _M0MPC17hashmap7HashMap7HashMapGUsiEdE(arr, capacity) {
+  const length = arr.end - arr.start | 0;
+  let capacity$2;
+  if (capacity === undefined) {
+    capacity$2 = length === 0 ? 8 : _M0FPC17hashmap21capacity__for__length(length);
+  } else {
+    const _Some = capacity;
+    const _capacity = _Some;
+    capacity$2 = _capacity >= 0 ? _M0FPC17hashmap21capacity__for__length(_capacity > length ? _capacity : length) : $panic("capacity must be non-negative");
+  }
+  const m = _M0FPC17hashmap12new__hashmapGUsiEdE(capacity$2);
+  const _p = arr.end - arr.start | 0;
   let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
   while (true) {
-    const i = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      return _M0DTPC16option6OptionGdE4None__;
-    } else {
-      const _Some = _bind;
-      const _entry = _Some;
-      let _tmp$3;
-      if (_entry.hash === hash) {
-        const _p = _entry.key;
-        _tmp$3 = _p._0 === key._0 && _p._1 === key._1;
-      } else {
-        _tmp$3 = false;
-      }
-      if (_tmp$3) {
-        return new _M0DTPC16option6OptionGdE4Some(_entry.value);
-      }
-      if (i > _entry.psl) {
-        return _M0DTPC16option6OptionGdE4None__;
-      }
-      _tmp = i + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
+    const _p$2 = _tmp;
+    if (_p$2 < _p) {
+      const _p$3 = arr.buf[arr.start + _p$2 | 0];
+      _M0MPC17hashmap7HashMap3setGUsiEdE(m, _p$3._0, _p$3._1);
+      _tmp = _p$2 + 1 | 0;
       continue;
+    } else {
+      break;
     }
   }
+  return m;
 }
-function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key) {
+function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdsE(arr, capacity) {
+  const length = arr.end - arr.start | 0;
+  let capacity$2;
+  if (capacity === undefined) {
+    capacity$2 = length === 0 ? 8 : _M0FPC17hashmap21capacity__for__length(length);
+  } else {
+    const _Some = capacity;
+    const _capacity = _Some;
+    capacity$2 = _capacity >= 0 ? _M0FPC17hashmap21capacity__for__length(_capacity > length ? _capacity : length) : $panic("capacity must be non-negative");
+  }
+  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(capacity$2);
+  const _p = arr.end - arr.start | 0;
+  let _tmp = 0;
+  while (true) {
+    const _p$2 = _tmp;
+    if (_p$2 < _p) {
+      const _p$3 = arr.buf[arr.start + _p$2 | 0];
+      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdsE(m, _p$3._0, _p$3._1);
+      _tmp = _p$2 + 1 | 0;
+      continue;
+    } else {
+      break;
+    }
+  }
+  return m;
+}
+function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(arr, capacity) {
+  const length = arr.end - arr.start | 0;
+  let capacity$2;
+  if (capacity === undefined) {
+    capacity$2 = length === 0 ? 8 : _M0FPC17hashmap21capacity__for__length(length);
+  } else {
+    const _Some = capacity;
+    const _capacity = _Some;
+    capacity$2 = _capacity >= 0 ? _M0FPC17hashmap21capacity__for__length(_capacity > length ? _capacity : length) : $panic("capacity must be non-negative");
+  }
+  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdiE(capacity$2);
+  const _p = arr.end - arr.start | 0;
+  let _tmp = 0;
+  while (true) {
+    const _p$2 = _tmp;
+    if (_p$2 < _p) {
+      const _p$3 = arr.buf[arr.start + _p$2 | 0];
+      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdiE(m, _p$3._0, _p$3._1);
+      _tmp = _p$2 + 1 | 0;
+      continue;
+    } else {
+      break;
+    }
+  }
+  return m;
+}
+function _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(arr, capacity) {
+  const length = arr.end - arr.start | 0;
+  let capacity$2;
+  if (capacity === undefined) {
+    capacity$2 = length === 0 ? 8 : _M0FPC17hashmap21capacity__for__length(length);
+  } else {
+    const _Some = capacity;
+    const _capacity = _Some;
+    capacity$2 = _capacity >= 0 ? _M0FPC17hashmap21capacity__for__length(_capacity > length ? _capacity : length) : $panic("capacity must be non-negative");
+  }
+  const m = _M0FPC17hashmap12new__hashmapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(capacity$2);
+  const _p = arr.end - arr.start | 0;
+  let _tmp = 0;
+  while (true) {
+    const _p$2 = _tmp;
+    if (_p$2 < _p) {
+      const _p$3 = arr.buf[arr.start + _p$2 | 0];
+      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(m, _p$3._0, _p$3._1);
+      _tmp = _p$2 + 1 | 0;
+      continue;
+    } else {
+      break;
+    }
+  }
+  return m;
+}
+function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key) {
   const hash = _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key);
   let _tmp = 0;
   let _tmp$2 = hash & self.capacity_mask;
@@ -3617,7 +4005,7 @@ function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRPB5A
     const idx = _tmp$2;
     const _bind = self.entries[idx];
     if (_bind === undefined) {
-      return _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE4None__;
+      return undefined;
     } else {
       const _Some = _bind;
       const _entry = _Some;
@@ -3629,10 +4017,10 @@ function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRPB5A
         _tmp$3 = false;
       }
       if (_tmp$3) {
-        return new _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE4Some(_entry.value);
+        return _entry.value;
       }
       if (i > _entry.psl) {
-        return _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE4None__;
+        return undefined;
       }
       _tmp = i + 1 | 0;
       _tmp$2 = idx + 1 & self.capacity_mask;
@@ -3672,7 +4060,103 @@ function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IddE(se
     }
   }
 }
-function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdiE(self, key) {
+function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdbE(self, key) {
+  const hash = _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key);
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const i = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      return -1;
+    } else {
+      const _Some = _bind;
+      const _entry = _Some;
+      let _tmp$3;
+      if (_entry.hash === hash) {
+        const _p = _entry.key;
+        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        return _entry.value;
+      }
+      if (i > _entry.psl) {
+        return -1;
+      }
+      _tmp = i + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key) {
+  const hash = _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key);
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const i = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      return undefined;
+    } else {
+      const _Some = _bind;
+      const _entry = _Some;
+      let _tmp$3;
+      if (_entry.hash === hash) {
+        const _p = _entry.key;
+        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        return _entry.value;
+      }
+      if (i > _entry.psl) {
+        return undefined;
+      }
+      _tmp = i + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap3getGUsiEdE(self, key) {
+  const hash = _M0IP016_24default__implPB4Hash4hashGUsiEE(key);
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const i = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      return _M0DTPC16option6OptionGdE4None__;
+    } else {
+      const _Some = _bind;
+      const _entry = _Some;
+      let _tmp$3;
+      if (_entry.hash === hash) {
+        const _p = _entry.key;
+        _tmp$3 = _p._0 === key._0 && _p._1 === key._1;
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        return new _M0DTPC16option6OptionGdE4Some(_entry.value);
+      }
+      if (i > _entry.psl) {
+        return _M0DTPC16option6OptionGdE4None__;
+      }
+      _tmp = i + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdsE(self, key) {
   const hash = _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key);
   let _tmp = 0;
   let _tmp$2 = hash & self.capacity_mask;
@@ -3736,7 +4220,7 @@ function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRP49L
     }
   }
 }
-function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key) {
+function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdiE(self, key) {
   const hash = _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key);
   let _tmp = 0;
   let _tmp$2 = hash & self.capacity_mask;
@@ -3768,71 +4252,7 @@ function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRP49L
     }
   }
 }
-function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdbE(self, key) {
-  const hash = _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key);
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const i = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      return -1;
-    } else {
-      const _Some = _bind;
-      const _entry = _Some;
-      let _tmp$3;
-      if (_entry.hash === hash) {
-        const _p = _entry.key;
-        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
-      } else {
-        _tmp$3 = false;
-      }
-      if (_tmp$3) {
-        return _entry.value;
-      }
-      if (i > _entry.psl) {
-        return -1;
-      }
-      _tmp = i + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
-      continue;
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdsE(self, key) {
-  const hash = _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key);
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const i = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      return undefined;
-    } else {
-      const _Some = _bind;
-      const _entry = _Some;
-      let _tmp$3;
-      if (_entry.hash === hash) {
-        const _p = _entry.key;
-        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
-      } else {
-        _tmp$3 = false;
-      }
-      if (_tmp$3) {
-        return _entry.value;
-      }
-      if (i > _entry.psl) {
-        return undefined;
-      }
-      _tmp = i + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
-      continue;
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, hash) {
+function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key, hash) {
   let _tmp = 0;
   let _tmp$2 = hash & self.capacity_mask;
   while (true) {
@@ -3852,40 +4272,7 @@ function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3
         _tmp$3 = false;
       }
       if (_tmp$3) {
-        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, idx);
-        self.size = self.size - 1 | 0;
-        return;
-      }
-      if (i > _entry.psl) {
-        return;
-      }
-      _tmp = i + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
-      continue;
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdiE(self, key, hash) {
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const i = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      return;
-    } else {
-      const _Some = _bind;
-      const _entry = _Some;
-      let _tmp$3;
-      if (_entry.hash === hash) {
-        const _p = _entry.key;
-        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
-      } else {
-        _tmp$3 = false;
-      }
-      if (_tmp$3) {
-        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdiE(self, idx);
+        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx);
         self.size = self.size - 1 | 0;
         return;
       }
@@ -3964,72 +4351,6 @@ function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3
     }
   }
 }
-function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdsE(self, key, hash) {
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const i = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      return;
-    } else {
-      const _Some = _bind;
-      const _entry = _Some;
-      let _tmp$3;
-      if (_entry.hash === hash) {
-        const _p = _entry.key;
-        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
-      } else {
-        _tmp$3 = false;
-      }
-      if (_tmp$3) {
-        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, idx);
-        self.size = self.size - 1 | 0;
-        return;
-      }
-      if (i > _entry.psl) {
-        return;
-      }
-      _tmp = i + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
-      continue;
-    }
-  }
-}
-function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key, hash) {
-  let _tmp = 0;
-  let _tmp$2 = hash & self.capacity_mask;
-  while (true) {
-    const i = _tmp;
-    const idx = _tmp$2;
-    const _bind = self.entries[idx];
-    if (_bind === undefined) {
-      return;
-    } else {
-      const _Some = _bind;
-      const _entry = _Some;
-      let _tmp$3;
-      if (_entry.hash === hash) {
-        const _p = _entry.key;
-        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
-      } else {
-        _tmp$3 = false;
-      }
-      if (_tmp$3) {
-        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, idx);
-        self.size = self.size - 1 | 0;
-        return;
-      }
-      if (i > _entry.psl) {
-        return;
-      }
-      _tmp = i + 1 | 0;
-      _tmp$2 = idx + 1 & self.capacity_mask;
-      continue;
-    }
-  }
-}
 function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key, hash) {
   let _tmp = 0;
   let _tmp$2 = hash & self.capacity_mask;
@@ -4050,7 +4371,7 @@ function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3
         _tmp$3 = false;
       }
       if (_tmp$3) {
-        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, idx);
+        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx);
         self.size = self.size - 1 | 0;
         return;
       }
@@ -4063,11 +4384,107 @@ function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3
     }
   }
 }
-function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key) {
-  _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
+function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdsE(self, key, hash) {
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const i = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      return;
+    } else {
+      const _Some = _bind;
+      const _entry = _Some;
+      let _tmp$3;
+      if (_entry.hash === hash) {
+        const _p = _entry.key;
+        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx);
+        self.size = self.size - 1 | 0;
+        return;
+      }
+      if (i > _entry.psl) {
+        return;
+      }
+      _tmp = i + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
 }
-function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdiE(self, key) {
-  _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdiE(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
+function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdiE(self, key, hash) {
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const i = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      return;
+    } else {
+      const _Some = _bind;
+      const _entry = _Some;
+      let _tmp$3;
+      if (_entry.hash === hash) {
+        const _p = _entry.key;
+        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdiE(self, idx);
+        self.size = self.size - 1 | 0;
+        return;
+      }
+      if (i > _entry.psl) {
+        return;
+      }
+      _tmp = i + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, hash) {
+  let _tmp = 0;
+  let _tmp$2 = hash & self.capacity_mask;
+  while (true) {
+    const i = _tmp;
+    const idx = _tmp$2;
+    const _bind = self.entries[idx];
+    if (_bind === undefined) {
+      return;
+    } else {
+      const _Some = _bind;
+      const _entry = _Some;
+      let _tmp$3;
+      if (_entry.hash === hash) {
+        const _p = _entry.key;
+        _tmp$3 = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, key.val);
+      } else {
+        _tmp$3 = false;
+      }
+      if (_tmp$3) {
+        _M0MPC17hashmap7HashMap11shift__backGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, idx);
+        self.size = self.size - 1 | 0;
+        return;
+      }
+      if (i > _entry.psl) {
+        return;
+      }
+      _tmp = i + 1 | 0;
+      _tmp$2 = idx + 1 & self.capacity_mask;
+      continue;
+    }
+  }
+}
+function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key) {
+  _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
 function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IddE(self, key) {
   _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IddE(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
@@ -4075,14 +4492,17 @@ function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IddE
 function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdbE(self, key) {
   _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdbE(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
+function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key) {
+  _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
+}
 function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdsE(self, key) {
   _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdsE(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
-function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key) {
-  _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
+function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdiE(self, key) {
+  _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdiE(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
-function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key) {
-  _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
+function _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key) {
+  _M0MPC17hashmap7HashMap18remove__with__hashGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self, key, _M0IP016_24default__implPB4Hash4hashGRP49LING7167111moon_2degui3src4core2IdE(key));
 }
 function _M0MP49LING7167111moon_2degui3src5color5Color3rgb(r, g, b) {
   return new _M0TP49LING7167111moon_2degui3src5color5Color(r, g, b, 255);
@@ -4210,14 +4630,6 @@ function _M0MP49LING7167111moon_2degui3src5color5Color15plot__crosshair() {
 function _M0MP49LING7167111moon_2degui3src4math6Spring11new_2einner(initial_val, config) {
   return new _M0TP49LING7167111moon_2degui3src4math6Spring(config, initial_val, initial_val, 0);
 }
-function _M0MP49LING7167111moon_2degui3src4math6Spring11set__target(self, target) {
-  self.target = target;
-}
-function _M0MP49LING7167111moon_2degui3src4math6Spring5reset(self, value) {
-  self.current = value;
-  self.target = value;
-  self.velocity = 0;
-}
 function _M0MP49LING7167111moon_2degui3src4math6Spring19is__settled_2einner(self, tolerance, velocity_tolerance) {
   const diff = self.current - self.target;
   const abs_diff = diff < 0 ? -diff : diff;
@@ -4267,7 +4679,7 @@ function _M0MP49LING7167111moon_2degui3src4math8Spring2D11new_2einner(initial_po
 function _M0MP49LING7167111moon_2degui3src4math8Spring2D3new(initial_pos, config$46$opt) {
   let config;
   if (config$46$opt === undefined) {
-    config = _M0MP49LING7167111moon_2degui3src4math12SpringConfig15default__springN6recordS193;
+    config = _M0MP49LING7167111moon_2degui3src4math12SpringConfig15default__springN6recordS2321;
   } else {
     const _Some = config$46$opt;
     config = _Some;
@@ -4275,8 +4687,12 @@ function _M0MP49LING7167111moon_2degui3src4math8Spring2D3new(initial_pos, config
   return _M0MP49LING7167111moon_2degui3src4math8Spring2D11new_2einner(initial_pos, config);
 }
 function _M0MP49LING7167111moon_2degui3src4math8Spring2D11set__target(self, target) {
-  _M0MP49LING7167111moon_2degui3src4math6Spring11set__target(self.x, target.x);
-  _M0MP49LING7167111moon_2degui3src4math6Spring11set__target(self.y, target.y);
+  const _p = self.x;
+  const _p$2 = target.x;
+  _p.target = _p$2;
+  const _p$3 = self.y;
+  const _p$4 = target.y;
+  _p$3.target = _p$4;
 }
 function _M0MP49LING7167111moon_2degui3src4math4Vec23new(x, y) {
   return new _M0TP49LING7167111moon_2degui3src4math4Vec2(x, y);
@@ -4288,8 +4704,16 @@ function _M0MP49LING7167111moon_2degui3src4math8Spring2D5value(self) {
   return _M0MP49LING7167111moon_2degui3src4math4Vec23new(_tmp, _p$2.current);
 }
 function _M0MP49LING7167111moon_2degui3src4math8Spring2D5reset(self, pos) {
-  _M0MP49LING7167111moon_2degui3src4math6Spring5reset(self.x, pos.x);
-  _M0MP49LING7167111moon_2degui3src4math6Spring5reset(self.y, pos.y);
+  const _p = self.x;
+  const _p$2 = pos.x;
+  _p.current = _p$2;
+  _p.target = _p$2;
+  _p.velocity = 0;
+  const _p$3 = self.y;
+  const _p$4 = pos.y;
+  _p$3.current = _p$4;
+  _p$3.target = _p$4;
+  _p$3.velocity = 0;
 }
 function _M0MP49LING7167111moon_2degui3src4math8Spring2D19is__settled_2einner(self, tolerance, velocity_tolerance) {
   return _M0MP49LING7167111moon_2degui3src4math6Spring19is__settled_2einner(self.x, tolerance, velocity_tolerance) && _M0MP49LING7167111moon_2degui3src4math6Spring19is__settled_2einner(self.y, tolerance, velocity_tolerance);
@@ -4309,6 +4733,9 @@ function _M0MP49LING7167111moon_2degui3src4math4Rect3new(x, y, w, h) {
 }
 function _M0MP49LING7167111moon_2degui3src4math4Rect3min(self) {
   return new _M0TP49LING7167111moon_2degui3src4math4Vec2(self.x, self.y);
+}
+function _M0MP49LING7167111moon_2degui3src4math4Rect3max(self) {
+  return new _M0TP49LING7167111moon_2degui3src4math4Vec2(self.x + self.w, self.y + self.h);
 }
 function _M0MP49LING7167111moon_2degui3src4math4Rect6center(self) {
   return new _M0TP49LING7167111moon_2degui3src4math4Vec2(self.x + self.w * 0.5, self.y + self.h * 0.5);
@@ -4389,7 +4816,7 @@ function _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(c) {
   }
 }
 function _M0FP49LING7167111moon_2degui3src4draw11escape__xml(s) {
-  const buf = _M0MPB13StringBuilder21StringBuilder_2einner(0);
+  const buf = _M0MPB13StringBuilder21StringBuilder_2einner(8);
   const _bind = s.length;
   let _tmp = 0;
   while (true) {
@@ -4424,23 +4851,28 @@ function _M0FP49LING7167111moon_2degui3src4draw11escape__xml(s) {
       }
       switch (_decoded_char) {
         case 38: {
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "&amp;");
+          const _p = "&amp;";
+          buf.val = `${buf.val}${_p}`;
           break;
         }
         case 60: {
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "&lt;");
+          const _p$2 = "&lt;";
+          buf.val = `${buf.val}${_p$2}`;
           break;
         }
         case 62: {
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "&gt;");
+          const _p$3 = "&gt;";
+          buf.val = `${buf.val}${_p$3}`;
           break;
         }
         case 34: {
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "&quot;");
+          const _p$4 = "&quot;";
+          buf.val = `${buf.val}${_p$4}`;
           break;
         }
         case 39: {
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "&apos;");
+          const _p$5 = "&apos;";
+          buf.val = `${buf.val}${_p$5}`;
           break;
         }
         default: {
@@ -4459,68 +4891,107 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter3new(width, height, 
   return new _M0TP49LING7167111moon_2degui3src4draw11SvgExporter(width, height, background);
 }
 function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string(self, draw_list) {
-  const buf = _M0MPB13StringBuilder21StringBuilder_2einner(0);
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, "<svg xmlns=\"http://www.w3.org/2000/svg\" ");
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, "viewBox=\"0 0 ");
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, String(self.width));
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, " ");
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, String(self.height));
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" width=\"");
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, String(self.width));
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" height=\"");
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, String(self.height));
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, "\">\n");
+  const buf = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+  const _p = "<svg xmlns=\"http://www.w3.org/2000/svg\" ";
+  buf.val = `${buf.val}${_p}`;
+  const _p$2 = "viewBox=\"0 0 ";
+  buf.val = `${buf.val}${_p$2}`;
+  const _p$3 = String(self.width);
+  buf.val = `${buf.val}${_p$3}`;
+  const _p$4 = " ";
+  buf.val = `${buf.val}${_p$4}`;
+  const _p$5 = String(self.height);
+  buf.val = `${buf.val}${_p$5}`;
+  const _p$6 = "\" width=\"";
+  buf.val = `${buf.val}${_p$6}`;
+  const _p$7 = String(self.width);
+  buf.val = `${buf.val}${_p$7}`;
+  const _p$8 = "\" height=\"";
+  buf.val = `${buf.val}${_p$8}`;
+  const _p$9 = String(self.height);
+  buf.val = `${buf.val}${_p$9}`;
+  const _p$10 = "\">\n";
+  buf.val = `${buf.val}${_p$10}`;
   const _bind = self.background;
   if (_bind === undefined) {
   } else {
     const _Some = _bind;
     const _bg = _Some;
-    _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <rect width=\"");
-    _M0IPB13StringBuilderPB6Logger13write__string(buf, String(self.width));
-    _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" height=\"");
-    _M0IPB13StringBuilderPB6Logger13write__string(buf, String(self.height));
-    _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" fill=\"");
-    _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_bg));
-    _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" fill-opacity=\"");
-    _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_bg));
-    _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/>\n");
+    const _p$11 = "  <rect width=\"";
+    buf.val = `${buf.val}${_p$11}`;
+    const _p$12 = String(self.width);
+    buf.val = `${buf.val}${_p$12}`;
+    const _p$13 = "\" height=\"";
+    buf.val = `${buf.val}${_p$13}`;
+    const _p$14 = String(self.height);
+    buf.val = `${buf.val}${_p$14}`;
+    const _p$15 = "\" fill=\"";
+    buf.val = `${buf.val}${_p$15}`;
+    const _p$16 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_bg);
+    buf.val = `${buf.val}${_p$16}`;
+    const _p$17 = "\" fill-opacity=\"";
+    buf.val = `${buf.val}${_p$17}`;
+    const _p$18 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_bg);
+    buf.val = `${buf.val}${_p$18}`;
+    const _p$19 = "\"/>\n";
+    buf.val = `${buf.val}${_p$19}`;
   }
   let clip_depth = 0;
   let id_counter = 0;
   const _bind$2 = draw_list.commands;
-  const _bind$3 = _bind$2.length;
+  const _bind$3 = _bind$2.len;
+  const _bind$4 = _bind$2.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$3) {
-      const cmd = _bind$2[_];
+      const cmd = _bind$4[_];
       switch (cmd.$tag) {
         case 0: {
           const _Rect = cmd;
           const _rect = _Rect._0;
           const _color = _Rect._1;
           const _radius = _Rect._2;
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <rect x=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" y=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" width=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect.w));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" height=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect.h));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"");
+          const _p$11 = "  <rect x=\"";
+          buf.val = `${buf.val}${_p$11}`;
+          const _p$12 = String(_rect.x);
+          buf.val = `${buf.val}${_p$12}`;
+          const _p$13 = "\" y=\"";
+          buf.val = `${buf.val}${_p$13}`;
+          const _p$14 = String(_rect.y);
+          buf.val = `${buf.val}${_p$14}`;
+          const _p$15 = "\" width=\"";
+          buf.val = `${buf.val}${_p$15}`;
+          const _p$16 = String(_rect.w);
+          buf.val = `${buf.val}${_p$16}`;
+          const _p$17 = "\" height=\"";
+          buf.val = `${buf.val}${_p$17}`;
+          const _p$18 = String(_rect.h);
+          buf.val = `${buf.val}${_p$18}`;
+          const _p$19 = "\"";
+          buf.val = `${buf.val}${_p$19}`;
           if (_radius > 0) {
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, " rx=\"");
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_radius));
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" ry=\"");
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_radius));
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"");
+            const _p$20 = " rx=\"";
+            buf.val = `${buf.val}${_p$20}`;
+            const _p$21 = String(_radius);
+            buf.val = `${buf.val}${_p$21}`;
+            const _p$22 = "\" ry=\"";
+            buf.val = `${buf.val}${_p$22}`;
+            const _p$23 = String(_radius);
+            buf.val = `${buf.val}${_p$23}`;
+            const _p$24 = "\"";
+            buf.val = `${buf.val}${_p$24}`;
           }
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, " fill=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" fill-opacity=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/>\n");
+          const _p$20 = " fill=\"";
+          buf.val = `${buf.val}${_p$20}`;
+          const _p$21 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color);
+          buf.val = `${buf.val}${_p$21}`;
+          const _p$22 = "\" fill-opacity=\"";
+          buf.val = `${buf.val}${_p$22}`;
+          const _p$23 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color);
+          buf.val = `${buf.val}${_p$23}`;
+          const _p$24 = "\"/>\n";
+          buf.val = `${buf.val}${_p$24}`;
           break;
         }
         case 1: {
@@ -4529,29 +5000,50 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string
           const _color$2 = _RectStroke._1;
           const _stroke_width = _RectStroke._2;
           const _radius$2 = _RectStroke._3;
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <rect x=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$2.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" y=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$2.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" width=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$2.w));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" height=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$2.h));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"");
+          const _p$25 = "  <rect x=\"";
+          buf.val = `${buf.val}${_p$25}`;
+          const _p$26 = String(_rect$2.x);
+          buf.val = `${buf.val}${_p$26}`;
+          const _p$27 = "\" y=\"";
+          buf.val = `${buf.val}${_p$27}`;
+          const _p$28 = String(_rect$2.y);
+          buf.val = `${buf.val}${_p$28}`;
+          const _p$29 = "\" width=\"";
+          buf.val = `${buf.val}${_p$29}`;
+          const _p$30 = String(_rect$2.w);
+          buf.val = `${buf.val}${_p$30}`;
+          const _p$31 = "\" height=\"";
+          buf.val = `${buf.val}${_p$31}`;
+          const _p$32 = String(_rect$2.h);
+          buf.val = `${buf.val}${_p$32}`;
+          const _p$33 = "\"";
+          buf.val = `${buf.val}${_p$33}`;
           if (_radius$2 > 0) {
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, " rx=\"");
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_radius$2));
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" ry=\"");
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_radius$2));
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"");
+            const _p$34 = " rx=\"";
+            buf.val = `${buf.val}${_p$34}`;
+            const _p$35 = String(_radius$2);
+            buf.val = `${buf.val}${_p$35}`;
+            const _p$36 = "\" ry=\"";
+            buf.val = `${buf.val}${_p$36}`;
+            const _p$37 = String(_radius$2);
+            buf.val = `${buf.val}${_p$37}`;
+            const _p$38 = "\"";
+            buf.val = `${buf.val}${_p$38}`;
           }
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, " fill=\"none\" stroke=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$2));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stroke-width=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_stroke_width));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stroke-opacity=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$2));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/>\n");
+          const _p$34 = " fill=\"none\" stroke=\"";
+          buf.val = `${buf.val}${_p$34}`;
+          const _p$35 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$2);
+          buf.val = `${buf.val}${_p$35}`;
+          const _p$36 = "\" stroke-width=\"";
+          buf.val = `${buf.val}${_p$36}`;
+          const _p$37 = String(_stroke_width);
+          buf.val = `${buf.val}${_p$37}`;
+          const _p$38 = "\" stroke-opacity=\"";
+          buf.val = `${buf.val}${_p$38}`;
+          const _p$39 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$2);
+          buf.val = `${buf.val}${_p$39}`;
+          const _p$40 = "\"/>\n";
+          buf.val = `${buf.val}${_p$40}`;
           break;
         }
         case 2: {
@@ -4559,17 +5051,28 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string
           const _center = _Circle._0;
           const _radius$3 = _Circle._1;
           const _color$3 = _Circle._2;
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <circle cx=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_center.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" cy=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_center.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" r=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_radius$3));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" fill=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$3));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" fill-opacity=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$3));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/>\n");
+          const _p$41 = "  <circle cx=\"";
+          buf.val = `${buf.val}${_p$41}`;
+          const _p$42 = String(_center.x);
+          buf.val = `${buf.val}${_p$42}`;
+          const _p$43 = "\" cy=\"";
+          buf.val = `${buf.val}${_p$43}`;
+          const _p$44 = String(_center.y);
+          buf.val = `${buf.val}${_p$44}`;
+          const _p$45 = "\" r=\"";
+          buf.val = `${buf.val}${_p$45}`;
+          const _p$46 = String(_radius$3);
+          buf.val = `${buf.val}${_p$46}`;
+          const _p$47 = "\" fill=\"";
+          buf.val = `${buf.val}${_p$47}`;
+          const _p$48 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$3);
+          buf.val = `${buf.val}${_p$48}`;
+          const _p$49 = "\" fill-opacity=\"";
+          buf.val = `${buf.val}${_p$49}`;
+          const _p$50 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$3);
+          buf.val = `${buf.val}${_p$50}`;
+          const _p$51 = "\"/>\n";
+          buf.val = `${buf.val}${_p$51}`;
           break;
         }
         case 3: {
@@ -4578,19 +5081,32 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string
           const _radius$4 = _CircleStroke._1;
           const _color$4 = _CircleStroke._2;
           const _stroke_width$2 = _CircleStroke._3;
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <circle cx=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_center$2.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" cy=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_center$2.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" r=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_radius$4));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" fill=\"none\" stroke=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$4));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stroke-width=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_stroke_width$2));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stroke-opacity=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$4));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/>\n");
+          const _p$52 = "  <circle cx=\"";
+          buf.val = `${buf.val}${_p$52}`;
+          const _p$53 = String(_center$2.x);
+          buf.val = `${buf.val}${_p$53}`;
+          const _p$54 = "\" cy=\"";
+          buf.val = `${buf.val}${_p$54}`;
+          const _p$55 = String(_center$2.y);
+          buf.val = `${buf.val}${_p$55}`;
+          const _p$56 = "\" r=\"";
+          buf.val = `${buf.val}${_p$56}`;
+          const _p$57 = String(_radius$4);
+          buf.val = `${buf.val}${_p$57}`;
+          const _p$58 = "\" fill=\"none\" stroke=\"";
+          buf.val = `${buf.val}${_p$58}`;
+          const _p$59 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$4);
+          buf.val = `${buf.val}${_p$59}`;
+          const _p$60 = "\" stroke-width=\"";
+          buf.val = `${buf.val}${_p$60}`;
+          const _p$61 = String(_stroke_width$2);
+          buf.val = `${buf.val}${_p$61}`;
+          const _p$62 = "\" stroke-opacity=\"";
+          buf.val = `${buf.val}${_p$62}`;
+          const _p$63 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$4);
+          buf.val = `${buf.val}${_p$63}`;
+          const _p$64 = "\"/>\n";
+          buf.val = `${buf.val}${_p$64}`;
           break;
         }
         case 4: {
@@ -4599,21 +5115,36 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string
           const _end = _Line._1;
           const _color$5 = _Line._2;
           const _stroke_width$3 = _Line._3;
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <line x1=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_start.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" y1=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_start.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" x2=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_end.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" y2=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_end.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stroke=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$5));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stroke-width=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_stroke_width$3));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stroke-opacity=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$5));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/>\n");
+          const _p$65 = "  <line x1=\"";
+          buf.val = `${buf.val}${_p$65}`;
+          const _p$66 = String(_start.x);
+          buf.val = `${buf.val}${_p$66}`;
+          const _p$67 = "\" y1=\"";
+          buf.val = `${buf.val}${_p$67}`;
+          const _p$68 = String(_start.y);
+          buf.val = `${buf.val}${_p$68}`;
+          const _p$69 = "\" x2=\"";
+          buf.val = `${buf.val}${_p$69}`;
+          const _p$70 = String(_end.x);
+          buf.val = `${buf.val}${_p$70}`;
+          const _p$71 = "\" y2=\"";
+          buf.val = `${buf.val}${_p$71}`;
+          const _p$72 = String(_end.y);
+          buf.val = `${buf.val}${_p$72}`;
+          const _p$73 = "\" stroke=\"";
+          buf.val = `${buf.val}${_p$73}`;
+          const _p$74 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$5);
+          buf.val = `${buf.val}${_p$74}`;
+          const _p$75 = "\" stroke-width=\"";
+          buf.val = `${buf.val}${_p$75}`;
+          const _p$76 = String(_stroke_width$3);
+          buf.val = `${buf.val}${_p$76}`;
+          const _p$77 = "\" stroke-opacity=\"";
+          buf.val = `${buf.val}${_p$77}`;
+          const _p$78 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$5);
+          buf.val = `${buf.val}${_p$78}`;
+          const _p$79 = "\"/>\n";
+          buf.val = `${buf.val}${_p$79}`;
           break;
         }
         case 5: {
@@ -4624,31 +5155,51 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string
           const _color$6 = _Text._3;
           const _font_family = _Text._4;
           const _font_weight = _Text._5;
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <text x=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_pos.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" y=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_pos.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" font-size=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_font_size));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" fill=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$6));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" fill-opacity=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$6));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" dominant-baseline=\"hanging\"");
-          const _p = "";
-          if (!(_font_family === _p)) {
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, " font-family=\"");
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw11escape__xml(_font_family));
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"");
+          const _p$80 = "  <text x=\"";
+          buf.val = `${buf.val}${_p$80}`;
+          const _p$81 = String(_pos.x);
+          buf.val = `${buf.val}${_p$81}`;
+          const _p$82 = "\" y=\"";
+          buf.val = `${buf.val}${_p$82}`;
+          const _p$83 = String(_pos.y);
+          buf.val = `${buf.val}${_p$83}`;
+          const _p$84 = "\" font-size=\"";
+          buf.val = `${buf.val}${_p$84}`;
+          const _p$85 = String(_font_size);
+          buf.val = `${buf.val}${_p$85}`;
+          const _p$86 = "\" fill=\"";
+          buf.val = `${buf.val}${_p$86}`;
+          const _p$87 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_color$6);
+          buf.val = `${buf.val}${_p$87}`;
+          const _p$88 = "\" fill-opacity=\"";
+          buf.val = `${buf.val}${_p$88}`;
+          const _p$89 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_color$6);
+          buf.val = `${buf.val}${_p$89}`;
+          const _p$90 = "\" dominant-baseline=\"hanging\"";
+          buf.val = `${buf.val}${_p$90}`;
+          const _p$91 = "";
+          if (!(_font_family === _p$91)) {
+            const _p$92 = " font-family=\"";
+            buf.val = `${buf.val}${_p$92}`;
+            const _p$93 = _M0FP49LING7167111moon_2degui3src4draw11escape__xml(_font_family);
+            buf.val = `${buf.val}${_p$93}`;
+            const _p$94 = "\"";
+            buf.val = `${buf.val}${_p$94}`;
           }
           if (_font_weight > 0) {
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, " font-weight=\"");
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0MPC13int3Int18to__string_2einner(_font_weight, 10));
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"");
+            const _p$92 = " font-weight=\"";
+            buf.val = `${buf.val}${_p$92}`;
+            const _p$93 = _M0MPC13int3Int18to__string_2einner(_font_weight, 10);
+            buf.val = `${buf.val}${_p$93}`;
+            const _p$94 = "\"";
+            buf.val = `${buf.val}${_p$94}`;
           }
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, ">");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw11escape__xml(_text));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "</text>\n");
+          const _p$92 = ">";
+          buf.val = `${buf.val}${_p$92}`;
+          const _p$93 = _M0FP49LING7167111moon_2degui3src4draw11escape__xml(_text);
+          buf.val = `${buf.val}${_p$93}`;
+          const _p$94 = "</text>\n";
+          buf.val = `${buf.val}${_p$94}`;
           break;
         }
         case 6: {
@@ -4656,26 +5207,39 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string
           const _rect$3 = _Clip._0;
           id_counter = id_counter + 1 | 0;
           const clip_id = `clip_${_M0MPC13int3Int18to__string_2einner(id_counter, 10)}`;
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <defs><clipPath id=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, clip_id);
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"><rect x=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$3.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" y=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$3.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" width=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$3.w));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" height=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$3.h));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/></clipPath></defs>\n");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <g clip-path=\"url(#");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, clip_id);
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, ")\">\n");
+          const _p$95 = "  <defs><clipPath id=\"";
+          buf.val = `${buf.val}${_p$95}`;
+          buf.val = `${buf.val}${clip_id}`;
+          const _p$96 = "\"><rect x=\"";
+          buf.val = `${buf.val}${_p$96}`;
+          const _p$97 = String(_rect$3.x);
+          buf.val = `${buf.val}${_p$97}`;
+          const _p$98 = "\" y=\"";
+          buf.val = `${buf.val}${_p$98}`;
+          const _p$99 = String(_rect$3.y);
+          buf.val = `${buf.val}${_p$99}`;
+          const _p$100 = "\" width=\"";
+          buf.val = `${buf.val}${_p$100}`;
+          const _p$101 = String(_rect$3.w);
+          buf.val = `${buf.val}${_p$101}`;
+          const _p$102 = "\" height=\"";
+          buf.val = `${buf.val}${_p$102}`;
+          const _p$103 = String(_rect$3.h);
+          buf.val = `${buf.val}${_p$103}`;
+          const _p$104 = "\"/></clipPath></defs>\n";
+          buf.val = `${buf.val}${_p$104}`;
+          const _p$105 = "  <g clip-path=\"url(#";
+          buf.val = `${buf.val}${_p$105}`;
+          buf.val = `${buf.val}${clip_id}`;
+          const _p$106 = ")\">\n";
+          buf.val = `${buf.val}${_p$106}`;
           clip_depth = clip_depth + 1 | 0;
           break;
         }
         case 7: {
           if (clip_depth > 0) {
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, "  </g>\n");
+            const _p$107 = "  </g>\n";
+            buf.val = `${buf.val}${_p$107}`;
             clip_depth = clip_depth - 1 | 0;
           }
           break;
@@ -4690,47 +5254,84 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string
           const _radius$5 = _LinearGradient._5;
           id_counter = id_counter + 1 | 0;
           const grad_id = `grad_${_M0MPC13int3Int18to__string_2einner(id_counter, 10)}`;
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <defs><linearGradient id=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, grad_id);
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" x1=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p0.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" y1=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p0.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" x2=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p1.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" y2=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p1.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" gradientUnits=\"userSpaceOnUse\">\n");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "    <stop offset=\"0%\" stop-color=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_start_col));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stop-opacity=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_start_col));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/>\n");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "    <stop offset=\"100%\" stop-color=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_end_col));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stop-opacity=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_end_col));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/>\n");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  </linearGradient></defs>\n");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <rect x=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$4.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" y=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$4.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" width=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$4.w));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" height=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_rect$4.h));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"");
+          const _p$107 = "  <defs><linearGradient id=\"";
+          buf.val = `${buf.val}${_p$107}`;
+          buf.val = `${buf.val}${grad_id}`;
+          const _p$108 = "\" x1=\"";
+          buf.val = `${buf.val}${_p$108}`;
+          const _p$109 = String(_p0.x);
+          buf.val = `${buf.val}${_p$109}`;
+          const _p$110 = "\" y1=\"";
+          buf.val = `${buf.val}${_p$110}`;
+          const _p$111 = String(_p0.y);
+          buf.val = `${buf.val}${_p$111}`;
+          const _p$112 = "\" x2=\"";
+          buf.val = `${buf.val}${_p$112}`;
+          const _p$113 = String(_p1.x);
+          buf.val = `${buf.val}${_p$113}`;
+          const _p$114 = "\" y2=\"";
+          buf.val = `${buf.val}${_p$114}`;
+          const _p$115 = String(_p1.y);
+          buf.val = `${buf.val}${_p$115}`;
+          const _p$116 = "\" gradientUnits=\"userSpaceOnUse\">\n";
+          buf.val = `${buf.val}${_p$116}`;
+          const _p$117 = "    <stop offset=\"0%\" stop-color=\"";
+          buf.val = `${buf.val}${_p$117}`;
+          const _p$118 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_start_col);
+          buf.val = `${buf.val}${_p$118}`;
+          const _p$119 = "\" stop-opacity=\"";
+          buf.val = `${buf.val}${_p$119}`;
+          const _p$120 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_start_col);
+          buf.val = `${buf.val}${_p$120}`;
+          const _p$121 = "\"/>\n";
+          buf.val = `${buf.val}${_p$121}`;
+          const _p$122 = "    <stop offset=\"100%\" stop-color=\"";
+          buf.val = `${buf.val}${_p$122}`;
+          const _p$123 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_end_col);
+          buf.val = `${buf.val}${_p$123}`;
+          const _p$124 = "\" stop-opacity=\"";
+          buf.val = `${buf.val}${_p$124}`;
+          const _p$125 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_end_col);
+          buf.val = `${buf.val}${_p$125}`;
+          const _p$126 = "\"/>\n";
+          buf.val = `${buf.val}${_p$126}`;
+          const _p$127 = "  </linearGradient></defs>\n";
+          buf.val = `${buf.val}${_p$127}`;
+          const _p$128 = "  <rect x=\"";
+          buf.val = `${buf.val}${_p$128}`;
+          const _p$129 = String(_rect$4.x);
+          buf.val = `${buf.val}${_p$129}`;
+          const _p$130 = "\" y=\"";
+          buf.val = `${buf.val}${_p$130}`;
+          const _p$131 = String(_rect$4.y);
+          buf.val = `${buf.val}${_p$131}`;
+          const _p$132 = "\" width=\"";
+          buf.val = `${buf.val}${_p$132}`;
+          const _p$133 = String(_rect$4.w);
+          buf.val = `${buf.val}${_p$133}`;
+          const _p$134 = "\" height=\"";
+          buf.val = `${buf.val}${_p$134}`;
+          const _p$135 = String(_rect$4.h);
+          buf.val = `${buf.val}${_p$135}`;
+          const _p$136 = "\"";
+          buf.val = `${buf.val}${_p$136}`;
           if (_radius$5 > 0) {
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, " rx=\"");
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_radius$5));
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" ry=\"");
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_radius$5));
-            _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"");
+            const _p$137 = " rx=\"";
+            buf.val = `${buf.val}${_p$137}`;
+            const _p$138 = String(_radius$5);
+            buf.val = `${buf.val}${_p$138}`;
+            const _p$139 = "\" ry=\"";
+            buf.val = `${buf.val}${_p$139}`;
+            const _p$140 = String(_radius$5);
+            buf.val = `${buf.val}${_p$140}`;
+            const _p$141 = "\"";
+            buf.val = `${buf.val}${_p$141}`;
           }
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, " fill=\"url(#");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, grad_id);
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, ")\"/>\n");
+          const _p$137 = " fill=\"url(#";
+          buf.val = `${buf.val}${_p$137}`;
+          buf.val = `${buf.val}${grad_id}`;
+          const _p$138 = ")\"/>\n";
+          buf.val = `${buf.val}${_p$138}`;
           break;
         }
         default: {
@@ -4741,29 +5342,52 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string
           const _p3 = _BezierCurve._3;
           const _col = _BezierCurve._4;
           const _stroke_w = _BezierCurve._5;
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "  <path d=\"M ");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p0$2.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, " ");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p0$2.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, " C ");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p1$2.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, " ");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p1$2.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, ", ");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p2.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, " ");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p2.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, ", ");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p3.x));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, " ");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_p3.y));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" fill=\"none\" stroke=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_col));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stroke-width=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, String(_stroke_w));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\" stroke-opacity=\"");
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_col));
-          _M0IPB13StringBuilderPB6Logger13write__string(buf, "\"/>\n");
+          const _p$139 = "  <path d=\"M ";
+          buf.val = `${buf.val}${_p$139}`;
+          const _p$140 = String(_p0$2.x);
+          buf.val = `${buf.val}${_p$140}`;
+          const _p$141 = " ";
+          buf.val = `${buf.val}${_p$141}`;
+          const _p$142 = String(_p0$2.y);
+          buf.val = `${buf.val}${_p$142}`;
+          const _p$143 = " C ";
+          buf.val = `${buf.val}${_p$143}`;
+          const _p$144 = String(_p1$2.x);
+          buf.val = `${buf.val}${_p$144}`;
+          const _p$145 = " ";
+          buf.val = `${buf.val}${_p$145}`;
+          const _p$146 = String(_p1$2.y);
+          buf.val = `${buf.val}${_p$146}`;
+          const _p$147 = ", ";
+          buf.val = `${buf.val}${_p$147}`;
+          const _p$148 = String(_p2.x);
+          buf.val = `${buf.val}${_p$148}`;
+          const _p$149 = " ";
+          buf.val = `${buf.val}${_p$149}`;
+          const _p$150 = String(_p2.y);
+          buf.val = `${buf.val}${_p$150}`;
+          const _p$151 = ", ";
+          buf.val = `${buf.val}${_p$151}`;
+          const _p$152 = String(_p3.x);
+          buf.val = `${buf.val}${_p$152}`;
+          const _p$153 = " ";
+          buf.val = `${buf.val}${_p$153}`;
+          const _p$154 = String(_p3.y);
+          buf.val = `${buf.val}${_p$154}`;
+          const _p$155 = "\" fill=\"none\" stroke=\"";
+          buf.val = `${buf.val}${_p$155}`;
+          const _p$156 = _M0FP49LING7167111moon_2degui3src4draw14color__to__rgb(_col);
+          buf.val = `${buf.val}${_p$156}`;
+          const _p$157 = "\" stroke-width=\"";
+          buf.val = `${buf.val}${_p$157}`;
+          const _p$158 = String(_stroke_w);
+          buf.val = `${buf.val}${_p$158}`;
+          const _p$159 = "\" stroke-opacity=\"";
+          buf.val = `${buf.val}${_p$159}`;
+          const _p$160 = _M0FP49LING7167111moon_2degui3src4draw18color__to__opacity(_col);
+          buf.val = `${buf.val}${_p$160}`;
+          const _p$161 = "\"/>\n";
+          buf.val = `${buf.val}${_p$161}`;
         }
       }
       _tmp = _ + 1 | 0;
@@ -4774,14 +5398,16 @@ function _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string
   }
   while (true) {
     if (clip_depth > 0) {
-      _M0IPB13StringBuilderPB6Logger13write__string(buf, "  </g>\n");
+      const _p$11 = "  </g>\n";
+      buf.val = `${buf.val}${_p$11}`;
       clip_depth = clip_depth - 1 | 0;
       continue;
     } else {
       break;
     }
   }
-  _M0IPB13StringBuilderPB6Logger13write__string(buf, "</svg>\n");
+  const _p$11 = "</svg>\n";
+  buf.val = `${buf.val}${_p$11}`;
   return buf.val;
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList7to__svg(self, width, height, background) {
@@ -4789,48 +5415,53 @@ function _M0MP49LING7167111moon_2degui3src4draw8DrawList7to__svg(self, width, he
   return _M0MP49LING7167111moon_2degui3src4draw11SvgExporter18render__to__string(exporter, self);
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList3new() {
-  return new _M0TP49LING7167111moon_2degui3src4draw8DrawList([]);
+  return new _M0TP49LING7167111moon_2degui3src4draw8DrawList(new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4draw7DrawCmdE([], 0));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList5clear(self) {
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.commands);
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList9add__rect(self, rect, color, corner_radius) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Rect(rect, color, corner_radius));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Rect(rect, color, corner_radius));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList17add__rect__stroke(self, rect, color, stroke_width, corner_radius) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd10RectStroke(rect, color, stroke_width, corner_radius));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd10RectStroke(rect, color, stroke_width, corner_radius));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList11add__circle(self, center, radius, color) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd6Circle(center, radius, color));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd6Circle(center, radius, color));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList19add__circle__stroke(self, center, radius, color, stroke_width) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd12CircleStroke(center, radius, color, stroke_width));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd12CircleStroke(center, radius, color, stroke_width));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList9add__line(self, start, end, color, stroke_width) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Line(start, end, color, stroke_width));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Line(start, end, color, stroke_width));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList17add__text_2einner(self, pos, text, font_size, color, font_family, font_weight) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Text(pos, text, font_size, color, font_family, font_weight));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Text(pos, text, font_size, color, font_family, font_weight));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList21add__linear__gradient(self, rect, start_pt, end_pt, start_color, end_color, corner_radius) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd14LinearGradient(rect, start_pt, end_pt, start_color, end_color, corner_radius));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd14LinearGradient(rect, start_pt, end_pt, start_color, end_color, corner_radius));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList18add__bezier__curve(self, p0, p1, p2, p3, color, stroke_width) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd11BezierCurve(p0, p1, p2, p3, color, stroke_width));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd11BezierCurve(p0, p1, p2, p3, color, stroke_width));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList10push__clip(self, rect) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Clip(rect));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, new _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd4Clip(rect));
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList9pop__clip(self) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd9ResetClip__);
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.commands, _M0DTP49LING7167111moon_2degui3src4draw7DrawCmd9ResetClip__);
 }
 function _M0MP49LING7167111moon_2degui3src4draw8DrawList6append(self, other) {
-  const count = other.commands.length;
+  const count = other.commands.len;
   let _tmp = 0;
   while (true) {
     const i = _tmp;
     if (i < count) {
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.commands, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(other.commands, i));
+      const _tmp$2 = self.commands;
+      const _bind = other.commands;
+      if (i < 0 || i >= _bind.len) {
+        $panic();
+      }
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_tmp$2, _bind.buf[i]);
       _tmp = i + 1 | 0;
       continue;
     } else {
@@ -5222,44 +5853,47 @@ function _M0IP49LING7167111moon_2degui3src4core2IdPB4Hash13hash__combine(_x_729,
 }
 function _M0MP49LING7167111moon_2degui3src4core13WindowManager3new() {
   const _bind = [];
-  return new _M0TP49LING7167111moon_2degui3src4core13WindowManager(_M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2EE(_bind, 0, 0), _M0MP49LING7167111moon_2degui3src4core13WindowManager3newN6constrS1578), [], [], [], -1, [], []);
+  return new _M0TP49LING7167111moon_2degui3src4core13WindowManager(_M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2EE(_bind, 0, 0), _M0MP49LING7167111moon_2degui3src4core13WindowManager3newN6constrS2561), new _M0TPB5ArrayGURP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4draw8DrawListEE([], 0), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core2IdE([], 0), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core2IdE([], 0), -1, new _M0TPB5ArrayGURP49LING7167111moon_2degui3src4math4RectiEE([], 0), new _M0TPB5ArrayGURP49LING7167111moon_2degui3src4math4RectiEE([], 0));
 }
 function _M0MP49LING7167111moon_2degui3src4core13WindowManager12begin__frame(self) {
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.drawn);
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.prev_rects);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.drawn);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.prev_rects);
   const _bind = self.rects;
-  const _bind$2 = _bind.length;
+  const _bind$2 = _bind.len;
+  const _bind$3 = _bind.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const item = _bind[_];
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.prev_rects, item);
+      const item = _bind$3[_];
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.prev_rects, item);
       _tmp = _ + 1 | 0;
       continue;
     } else {
       break;
     }
   }
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.rects);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.rects);
   self.active_z = -1;
 }
 function _M0MP49LING7167111moon_2degui3src4core13WindowManager9flush__to(self, target) {
   const _bind = self.focus;
-  const _bind$2 = _bind.length;
+  const _bind$2 = _bind.len;
+  const _bind$3 = _bind.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const id = _bind[_];
+      const id = _bind$3[_];
       if (_M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core2IdE(self.drawn, id)) {
-        const _bind$3 = self.batches;
-        const _bind$4 = _bind$3.length;
+        const _bind$4 = self.batches;
+        const _bind$5 = _bind$4.len;
+        const _bind$6 = _bind$4.buf;
         let _tmp$2 = 0;
         while (true) {
           const _$2 = _tmp$2;
-          if (_$2 < _bind$4) {
-            const batch = _bind$3[_$2];
+          if (_$2 < _bind$5) {
+            const batch = _bind$6[_$2];
             const _p = batch._0;
             if (BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, id.val)) {
               _M0MP49LING7167111moon_2degui3src4draw8DrawList6append(target, batch._1);
@@ -5295,8 +5929,12 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager9window__z(self, i
   let _tmp = 0;
   while (true) {
     const i = _tmp;
-    if (i < self.focus.length) {
-      const _p = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.focus, i);
+    if (i < self.focus.len) {
+      const _bind = self.focus;
+      if (i < 0 || i >= _bind.len) {
+        $panic();
+      }
+      const _p = _bind.buf[i];
       if (BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, id.val)) {
         rank = i;
       }
@@ -5307,22 +5945,23 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager9window__z(self, i
     }
   }
   if (rank < 0) {
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.focus, id);
-    rank = self.focus.length - 1 | 0;
+    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.focus, id);
+    rank = self.focus.len - 1 | 0;
   }
   return rank;
 }
 function _M0MP49LING7167111moon_2degui3src4core13WindowManager13raise__window(self, id) {
-  const kept = [];
+  const kept = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core2IdE([], 0);
   const _bind = self.focus;
-  const _bind$2 = _bind.length;
+  const _bind$2 = _bind.len;
+  const _bind$3 = _bind.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const other = _bind[_];
+      const other = _bind$3[_];
       if (_M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(other, id)) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(kept, other);
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(kept, other);
       }
       _tmp = _ + 1 | 0;
       continue;
@@ -5330,30 +5969,32 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager13raise__window(se
       break;
     }
   }
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.focus);
-  const _bind$3 = kept.length;
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.focus);
+  const _bind$4 = kept.len;
+  const _bind$5 = kept.buf;
   let _tmp$2 = 0;
   while (true) {
     const _ = _tmp$2;
-    if (_ < _bind$3) {
-      const other = kept[_];
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.focus, other);
+    if (_ < _bind$4) {
+      const other = _bind$5[_];
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.focus, other);
       _tmp$2 = _ + 1 | 0;
       continue;
     } else {
       break;
     }
   }
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.focus, id);
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.focus, id);
 }
 function _M0MP49LING7167111moon_2degui3src4core13WindowManager5batch(self, id) {
   const _bind = self.batches;
-  const _bind$2 = _bind.length;
+  const _bind$2 = _bind.len;
+  const _bind$3 = _bind.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const b = _bind[_];
+      const b = _bind$3[_];
       const _p = b._0;
       if (BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, id.val)) {
         return b._1;
@@ -5365,18 +6006,19 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager5batch(self, id) {
     }
   }
   const list = _M0MP49LING7167111moon_2degui3src4draw8DrawList3new();
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.batches, { _0: id, _1: list });
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.batches, { _0: id, _1: list });
   return list;
 }
 function _M0MP49LING7167111moon_2degui3src4core13WindowManager12is__occluded(self, pt) {
   let occluded = false;
   const _bind = self.prev_rects;
-  const _bind$2 = _bind.length;
+  const _bind$2 = _bind.len;
+  const _bind$3 = _bind.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const item = _bind[_];
+      const item = _bind$3[_];
       if (item._1 > self.active_z && _M0MP49LING7167111moon_2degui3src4math4Rect8contains(item._0, pt)) {
         occluded = true;
       }
@@ -5389,13 +6031,13 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager12is__occluded(sel
   return occluded;
 }
 function _M0MP49LING7167111moon_2degui3src4core13WindowManager12record__rect(self, rect, z) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.rects, { _0: rect, _1: z });
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.rects, { _0: rect, _1: z });
 }
 function _M0MP49LING7167111moon_2degui3src4core13WindowManager11mark__drawn(self, id) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.drawn, id);
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.drawn, id);
 }
 function _M0MP49LING7167111moon_2degui3src4core13WindowManager12prune__stale(self) {
-  const stale_ids = [];
+  const stale_ids = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core2IdE([], 0);
   const _p = self.positions;
   const _p$2 = _p.capacity;
   let _tmp = 0;
@@ -5410,7 +6052,7 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager12prune__stale(sel
         const _p$6 = _p$5;
         const _p$7 = _p$6.key;
         if (!_M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core2IdE(self.drawn, _p$7)) {
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(stale_ids, _p$7);
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(stale_ids, _p$7);
         }
       }
       _tmp = _p$3 + 1 | 0;
@@ -5419,12 +6061,13 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager12prune__stale(sel
       break;
     }
   }
-  const _bind = stale_ids.length;
+  const _bind = stale_ids.len;
+  const _bind$2 = stale_ids.buf;
   let _tmp$2 = 0;
   while (true) {
     const _ = _tmp$2;
     if (_ < _bind) {
-      const id = stale_ids[_];
+      const id = _bind$2[_];
       _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4math4Vec2E(self.positions, id);
       _tmp$2 = _ + 1 | 0;
       continue;
@@ -5432,16 +6075,17 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager12prune__stale(sel
       break;
     }
   }
-  const kept_batches = [];
-  const _bind$2 = self.batches;
-  const _bind$3 = _bind$2.length;
+  const kept_batches = new _M0TPB5ArrayGURP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4draw8DrawListEE([], 0);
+  const _bind$3 = self.batches;
+  const _bind$4 = _bind$3.len;
+  const _bind$5 = _bind$3.buf;
   let _tmp$3 = 0;
   while (true) {
     const _ = _tmp$3;
-    if (_ < _bind$3) {
-      const batch = _bind$2[_];
+    if (_ < _bind$4) {
+      const batch = _bind$5[_];
       if (_M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core2IdE(self.drawn, batch._0)) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(kept_batches, batch);
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(kept_batches, batch);
       }
       _tmp$3 = _ + 1 | 0;
       continue;
@@ -5449,30 +6093,32 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager12prune__stale(sel
       break;
     }
   }
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.batches);
-  const _bind$4 = kept_batches.length;
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.batches);
+  const _bind$6 = kept_batches.len;
+  const _bind$7 = kept_batches.buf;
   let _tmp$4 = 0;
   while (true) {
     const _ = _tmp$4;
-    if (_ < _bind$4) {
-      const b = kept_batches[_];
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.batches, b);
+    if (_ < _bind$6) {
+      const b = _bind$7[_];
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.batches, b);
       _tmp$4 = _ + 1 | 0;
       continue;
     } else {
       break;
     }
   }
-  const kept_focus = [];
-  const _bind$5 = self.focus;
-  const _bind$6 = _bind$5.length;
+  const kept_focus = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core2IdE([], 0);
+  const _bind$8 = self.focus;
+  const _bind$9 = _bind$8.len;
+  const _bind$10 = _bind$8.buf;
   let _tmp$5 = 0;
   while (true) {
     const _ = _tmp$5;
-    if (_ < _bind$6) {
-      const id = _bind$5[_];
+    if (_ < _bind$9) {
+      const id = _bind$10[_];
       if (_M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core2IdE(self.drawn, id)) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(kept_focus, id);
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(kept_focus, id);
       }
       _tmp$5 = _ + 1 | 0;
       continue;
@@ -5480,23 +6126,21 @@ function _M0MP49LING7167111moon_2degui3src4core13WindowManager12prune__stale(sel
       break;
     }
   }
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.focus);
-  const _bind$7 = kept_focus.length;
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.focus);
+  const _bind$11 = kept_focus.len;
+  const _bind$12 = kept_focus.buf;
   let _tmp$6 = 0;
   while (true) {
     const _ = _tmp$6;
-    if (_ < _bind$7) {
-      const id = kept_focus[_];
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.focus, id);
+    if (_ < _bind$11) {
+      const id = _bind$12[_];
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.focus, id);
       _tmp$6 = _ + 1 | 0;
       continue;
     } else {
       return;
     }
   }
-}
-function _M0MP49LING7167111moon_2degui3src4core13WindowManager14set__active__z(self, z) {
-  self.active_z = z;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext3addGRP49LING7167111moon_2degui3src7widgets13PaginationRefE(self, widget) {
   return _M0IP49LING7167111moon_2degui3src7widgets13PaginationRefP49LING7167111moon_2degui3src4core6Widget2ui(widget, self);
@@ -5508,7 +6152,10 @@ function _M0FP49LING7167111moon_2degui3src4core13string__slice(s, start, end) {
   const len = s.length;
   const safe_start = start < 0 ? 0 : start > len ? len : start;
   const safe_end = end < safe_start ? safe_start : end > len ? len : end;
-  return _M0MPC16string10StringView9to__owned(_M0MPC16string6String11sub_2einner(s, safe_start, safe_end));
+  const _bind = s.length;
+  const _bind$2 = _M0MPC16string6String28unsafe__clamp__start__offset(s, 0, _bind, safe_start);
+  const _bind$3 = _M0MPC16string6String26unsafe__clamp__end__offset(s, 0, _bind$2, _bind, safe_end);
+  return _M0MPC16string10StringView9to__owned(new _M0TPC16string10StringView(s, _bind$2, _bind$3));
 }
 function _M0FP49LING7167111moon_2degui3src4core20prev__char__boundary(text, pos) {
   if (pos <= 0) {
@@ -5677,15 +6324,6 @@ function _M0MP49LING7167111moon_2degui3src4core12FocusManager11lost__focus(self,
     return _tmp;
   }
 }
-function _M0MP49LING7167111moon_2degui3src4core12FocusManager15set__active__id(self, id) {
-  self.active_id = id;
-}
-function _M0MP49LING7167111moon_2degui3src4core12FocusManager12set__hot__id(self, id) {
-  self.hot_id = id;
-}
-function _M0MP49LING7167111moon_2degui3src4core12FocusManager26set__wants__capture__mouse(self, val) {
-  self.wants_capture_mouse = val;
-}
 function _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(self, key) {
   if (!_M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core3KeyE(self.consumed_keys, key)) {
     _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core3KeyE(self.consumed_keys, key);
@@ -5702,10 +6340,15 @@ function _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(self, 
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine14current__scope(self) {
   const _p = self.layout_stack;
-  if (_p.length === 0) {
+  if (_p.len === 0) {
     return undefined;
   } else {
-    return _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.layout_stack, self.layout_stack.length - 1 | 0);
+    const _bind = self.layout_stack;
+    const _bind$2 = self.layout_stack.len - 1 | 0;
+    if (_bind$2 < 0 || _bind$2 >= _bind.len) {
+      $panic();
+    }
+    return _bind.buf[_bind$2];
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine14allocate__rect(self, size) {
@@ -5769,21 +6412,27 @@ function _M0MP49LING7167111moon_2degui3src4core8Response19with__focus_2einner(id
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayerManager13current__clip(self) {
   const _p = self.clip_stack;
-  if (_p.length === 0) {
+  if (_p.len === 0) {
     return undefined;
   } else {
-    return _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.clip_stack, self.clip_stack.length - 1 | 0);
+    const _bind = self.clip_stack;
+    const _bind$2 = self.clip_stack.len - 1 | 0;
+    if (_bind$2 < 0 || _bind$2 >= _bind.len) {
+      $panic();
+    }
+    return _bind.buf[_bind$2];
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayerManager27is__blocked__by__foreground(self, pt) {
   let blocked = false;
   const _bind = self.prev_blocking_rects;
-  const _bind$2 = _bind.length;
+  const _bind$2 = _bind.len;
+  const _bind$3 = _bind.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const rect = _bind[_];
+      const rect = _bind$3[_];
       if (_M0MP49LING7167111moon_2degui3src4math4Rect8contains(rect, pt)) {
         blocked = true;
       }
@@ -5827,7 +6476,7 @@ function _M0MP49LING7167111moon_2degui3src4core2Id9with__int(seed, index) {
     const _ = _tmp;
     if (_ < 8) {
       const byte_val = BigInt.asUintN(64, u & 255n);
-      hash = BigInt.asUintN(64, BigInt.asUintN(64, hash ^ byte_val) * _M0MP49LING7167111moon_2degui3src4core2Id9with__intN5primeS273);
+      hash = BigInt.asUintN(64, BigInt.asUintN(64, hash ^ byte_val) * _M0MP49LING7167111moon_2degui3src4core2Id9with__intN5primeS2777);
       u = BigInt.asUintN(64, BigInt.asUintN(64, u) >> BigInt(8 & 63));
       _tmp = _ + 1 | 0;
       continue;
@@ -5839,25 +6488,29 @@ function _M0MP49LING7167111moon_2degui3src4core2Id9with__int(seed, index) {
 }
 function _M0MP49LING7167111moon_2degui3src4core7IdStack13current__seed(self) {
   const _p = self.stack;
-  if (_p.length === 0) {
+  if (_p.len === 0) {
     return 14695981039346656037n;
   } else {
-    return _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.stack, self.stack.length - 1 | 0);
+    const _bind = self.stack;
+    const _bind$2 = self.stack.len - 1 | 0;
+    if (_bind$2 < 0 || _bind$2 >= _bind.len) {
+      $panic();
+    }
+    return _bind.buf[_bind$2];
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core7IdStack11derive__int(self, index) {
   return _M0MP49LING7167111moon_2degui3src4core2Id9with__int(_M0MP49LING7167111moon_2degui3src4core7IdStack13current__seed(self), index);
 }
-function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine23next__auto__id__counter(self) {
-  self.auto_id_counter = self.auto_id_counter + 1 | 0;
-  return self.auto_id_counter;
-}
 function _M0MP49LING7167111moon_2degui3src4core9UIContext14next__auto__id(self) {
-  return _M0MP49LING7167111moon_2degui3src4core7IdStack11derive__int(self.id_stack, _M0MP49LING7167111moon_2degui3src4core12LayoutEngine23next__auto__id__counter(self.layout));
+  const _tmp = self.id_stack;
+  const _p = self.layout;
+  _p.auto_id_counter = _p.auto_id_counter + 1 | 0;
+  return _M0MP49LING7167111moon_2degui3src4core7IdStack11derive__int(_tmp, _p.auto_id_counter);
 }
 function _M0MP49LING7167111moon_2degui3src4core12FocusManager14request__focus(self, id) {
   if (_M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(self.focused_id, id)) {
-    if (_M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(self.focused_id, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579)) {
+    if (_M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(self.focused_id, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723)) {
       self.pending_lost_focus_id = self.focused_id;
     }
     self.focused_id = id;
@@ -5866,12 +6519,9 @@ function _M0MP49LING7167111moon_2degui3src4core12FocusManager14request__focus(se
     return false;
   }
 }
-function _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(self) {
-  self.last_caret_activity = self.time;
-}
 function _M0MP49LING7167111moon_2degui3src4core9UIContext14request__focus(self, id) {
   if (_M0MP49LING7167111moon_2degui3src4core12FocusManager14request__focus(self.focus, id)) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(self);
+    self.last_caret_activity = self.time;
     return;
   } else {
     return;
@@ -5882,17 +6532,21 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(self,
   const rect = _M0MP49LING7167111moon_2degui3src4core12LayoutEngine14allocate__rect(self.layout, size);
   const hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(self, rect);
   if (hovered) {
-    _M0MP49LING7167111moon_2degui3src4core12FocusManager12set__hot__id(self.focus, id);
-    _M0MP49LING7167111moon_2degui3src4core12FocusManager26set__wants__capture__mouse(self.focus, true);
+    const _p = self.focus;
+    _p.hot_id = id;
+    const _p$2 = self.focus;
+    _p$2.wants_capture_mouse = true;
   }
   if (hovered && self.input.mouse_pressed) {
-    _M0MP49LING7167111moon_2degui3src4core12FocusManager15set__active__id(self.focus, id);
+    const _p = self.focus;
+    _p.active_id = id;
   }
   const _p = self.focus;
   const _p$2 = _p.active_id;
   const is_active = BigInt.asUintN(64, _p$2.val) === BigInt.asUintN(64, id.val);
   if (is_active) {
-    _M0MP49LING7167111moon_2degui3src4core12FocusManager26set__wants__capture__mouse(self.focus, true);
+    const _p$3 = self.focus;
+    _p$3.wants_capture_mouse = true;
   }
   const pressed = is_active && self.input.mouse_down;
   const mouse_clicked = is_active && (self.input.mouse_released && hovered);
@@ -5910,7 +6564,8 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(self,
     dragged = false;
   }
   if (self.input.mouse_released && is_active) {
-    _M0MP49LING7167111moon_2degui3src4core12FocusManager15set__active__id(self.focus, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+    const _p$3 = self.focus;
+    _p$3.active_id = _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723;
   }
   const _p$3 = self.focus;
   const _p$4 = _p$3.focused_id;
@@ -6403,7 +7058,7 @@ function _M0MP49LING7167111moon_2degui3src4core7Painter3new(draw_list, clip_rect
   }
   let offset;
   if (offset$46$opt === undefined) {
-    offset = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197;
+    offset = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365;
   } else {
     const _Some = offset$46$opt;
     offset = _Some;
@@ -6467,13 +7122,11 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(self) {
     return;
   }
 }
-function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine11set__cursor(self, pos) {
-  self.cursor = pos;
-}
 function _M0MP49LING7167111moon_2degui3src4core9UIContext15advance__cursor(self, offset) {
-  const _tmp = self.layout;
   const _p = self.layout;
-  _M0MP49LING7167111moon_2degui3src4core12LayoutEngine11set__cursor(_tmp, _M0MP49LING7167111moon_2degui3src4math4Vec23add(_p.cursor, offset));
+  const _p$2 = self.layout;
+  const _p$3 = _M0MP49LING7167111moon_2degui3src4math4Vec23add(_p$2.cursor, offset);
+  _p.cursor = _p$3;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(self, amount) {
   const _bind = _M0MP49LING7167111moon_2degui3src4core12LayoutEngine14current__scope(self.layout);
@@ -6573,19 +7226,19 @@ function _M0MP49LING7167111moon_2degui3src4core7Painter6append(self, other) {
 }
 function _M0MP49LING7167111moon_2degui3src4core6Memory3new() {
   const _bind = [];
-  const _tmp = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdiEE(_bind, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1580);
+  const _tmp = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdiEE(_bind, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2973);
   const _bind$2 = [];
-  const _tmp$2 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IddE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IddEE(_bind$2, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1581);
+  const _tmp$2 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IddE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IddEE(_bind$2, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2974);
   const _bind$3 = [];
-  const _tmp$3 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdbE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdbEE(_bind$3, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1582);
+  const _tmp$3 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdbE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdbEE(_bind$3, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2975);
   const _bind$4 = [];
-  const _tmp$4 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdsE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdsEE(_bind$4, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1583);
+  const _tmp$4 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdsE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdsEE(_bind$4, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2976);
   const _bind$5 = [];
-  const _tmp$5 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdEE(_bind$5, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1584);
+  const _tmp$5 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdEE(_bind$5, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2977);
   const _bind$6 = [];
-  const _tmp$6 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdiEE(_bind$6, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1585);
+  const _tmp$6 = _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdiE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdiEE(_bind$6, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2978);
   const _bind$7 = [];
-  return new _M0TP49LING7167111moon_2degui3src4core6Memory(_tmp, _tmp$2, _tmp$3, _tmp$4, _tmp$5, _tmp$6, _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEEE(_bind$7, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS1586));
+  return new _M0TP49LING7167111moon_2degui3src4core6Memory(_tmp, _tmp$2, _tmp$3, _tmp$4, _tmp$5, _tmp$6, _M0MPC17hashmap7HashMap7HashMapGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(new _M0TPB9ArrayViewGURP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEEE(_bind$7, 0, 0), _M0MP49LING7167111moon_2degui3src4core6Memory3newN6constrS2979));
 }
 function _M0MP49LING7167111moon_2degui3src4core2Id10with__seed(seed, str) {
   let hash = seed;
@@ -6595,7 +7248,7 @@ function _M0MP49LING7167111moon_2degui3src4core2Id10with__seed(seed, str) {
     if (i < str.length) {
       const _p = i >>> 0 < str.length ? str.charCodeAt(i) : $oob();
       const char_code = BigInt.asUintN(64, BigInt(_p));
-      hash = BigInt.asUintN(64, BigInt.asUintN(64, hash ^ char_code) * _M0MP49LING7167111moon_2degui3src4core2Id10with__seedN5primeS294);
+      hash = BigInt.asUintN(64, BigInt.asUintN(64, hash ^ char_code) * _M0MP49LING7167111moon_2degui3src4core2Id10with__seedN5primeS2987);
       _tmp = i + 1 | 0;
       continue;
     } else {
@@ -6617,18 +7270,18 @@ function _M0MP49LING7167111moon_2degui3src4core6Memory13track__access(self, id, 
   const _p = "";
   if (!(tag === _p)) {
     const _bind = _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self.sub_keys, id);
-    if (_bind.$tag === 1) {
+    if (_bind === undefined) {
+      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self.sub_keys, id, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core2IdE([effective_key], 1));
+      return;
+    } else {
       const _Some = _bind;
-      const _arr = _Some._0;
+      const _arr = _Some;
       if (!_M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core2IdE(_arr, effective_key)) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_arr, effective_key);
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_arr, effective_key);
         return;
       } else {
         return;
       }
-    } else {
-      _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self.sub_keys, id, [effective_key]);
-      return;
     }
   } else {
     return;
@@ -6637,10 +7290,10 @@ function _M0MP49LING7167111moon_2degui3src4core6Memory13track__access(self, id, 
 function _M0MP49LING7167111moon_2degui3src4core6Memory16get__int_2einner(self, id, tag) {
   return _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdiE(self.integers, _M0MP49LING7167111moon_2degui3src4core6Memory12resolve__key(id, tag));
 }
-function _M0MP49LING7167111moon_2degui3src4core6Memory29get__int__or__default_2einner(self, id, default_, tag) {
+function _M0MP49LING7167111moon_2degui3src4core6Memory29get__int__or__default_2einner(self, id, default$$, tag) {
   const _bind = _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdiE(self.integers, _M0MP49LING7167111moon_2degui3src4core6Memory12resolve__key(id, tag));
   if (_bind === undefined) {
-    return default_;
+    return default$$;
   } else {
     const _Some = _bind;
     return _Some;
@@ -6651,13 +7304,13 @@ function _M0MP49LING7167111moon_2degui3src4core6Memory16set__int_2einner(self, i
   _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdiE(self.integers, key, value);
   _M0MP49LING7167111moon_2degui3src4core6Memory13track__access(self, id, key, tag, frame);
 }
-function _M0MP49LING7167111moon_2degui3src4core6Memory32get__double__or__default_2einner(self, id, default_, tag) {
+function _M0MP49LING7167111moon_2degui3src4core6Memory32get__double__or__default_2einner(self, id, default$$, tag) {
   const _bind = _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IddE(self.doubles, _M0MP49LING7167111moon_2degui3src4core6Memory12resolve__key(id, tag));
   if (_bind.$tag === 1) {
     const _Some = _bind;
     return _Some._0;
   } else {
-    return default_;
+    return default$$;
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core6Memory19set__double_2einner(self, id, value, tag, frame) {
@@ -6665,19 +7318,19 @@ function _M0MP49LING7167111moon_2degui3src4core6Memory19set__double_2einner(self
   _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IddE(self.doubles, key, value);
   _M0MP49LING7167111moon_2degui3src4core6Memory13track__access(self, id, key, tag, frame);
 }
-function _M0MP49LING7167111moon_2degui3src4core6Memory30get__bool__or__default_2einner(self, id, default_, tag) {
+function _M0MP49LING7167111moon_2degui3src4core6Memory30get__bool__or__default_2einner(self, id, default$$, tag) {
   const _bind = _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdbE(self.booleans, _M0MP49LING7167111moon_2degui3src4core6Memory12resolve__key(id, tag));
-  return _bind === -1 ? default_ : _bind;
+  return _bind === -1 ? default$$ : _bind;
 }
 function _M0MP49LING7167111moon_2degui3src4core6Memory17set__bool_2einner(self, id, value, tag, frame) {
   const key = _M0MP49LING7167111moon_2degui3src4core6Memory12resolve__key(id, tag);
   _M0MPC17hashmap7HashMap3setGRP49LING7167111moon_2degui3src4core2IdbE(self.booleans, key, value);
   _M0MP49LING7167111moon_2degui3src4core6Memory13track__access(self, id, key, tag, frame);
 }
-function _M0MP49LING7167111moon_2degui3src4core6Memory32get__string__or__default_2einner(self, id, default_, tag) {
+function _M0MP49LING7167111moon_2degui3src4core6Memory32get__string__or__default_2einner(self, id, default$$, tag) {
   const _bind = _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdsE(self.strings, _M0MP49LING7167111moon_2degui3src4core6Memory12resolve__key(id, tag));
   if (_bind === undefined) {
-    return default_;
+    return default$$;
   } else {
     const _Some = _bind;
     return _Some;
@@ -6715,15 +7368,18 @@ function _M0MP49LING7167111moon_2degui3src4core6Memory6remove(self, id) {
   _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdRP49LING7167111moon_2degui3src4core2IdE(self.ids, id);
   _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdiE(self.last_accessed, id);
   const _bind = _M0MPC17hashmap7HashMap3getGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self.sub_keys, id);
-  if (_bind.$tag === 1) {
+  if (_bind === undefined) {
+    return;
+  } else {
     const _Some = _bind;
-    const _sub_list = _Some._0;
-    const _bind$2 = _sub_list.length;
+    const _sub_list = _Some;
+    const _bind$2 = _sub_list.len;
+    const _bind$3 = _sub_list.buf;
     let _tmp = 0;
     while (true) {
       const _ = _tmp;
       if (_ < _bind$2) {
-        const sub_id = _sub_list[_];
+        const sub_id = _bind$3[_];
         _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdiE(self.integers, sub_id);
         _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IddE(self.doubles, sub_id);
         _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdbE(self.booleans, sub_id);
@@ -6737,15 +7393,13 @@ function _M0MP49LING7167111moon_2degui3src4core6Memory6remove(self, id) {
     }
     _M0MPC17hashmap7HashMap6removeGRP49LING7167111moon_2degui3src4core2IdRPB5ArrayGRP49LING7167111moon_2degui3src4core2IdEE(self.sub_keys, id);
     return;
-  } else {
-    return;
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core6Memory12prune__stale(self, current_frame, ttl_frames) {
   if (ttl_frames <= 0) {
     return undefined;
   }
-  const stale_ids = [];
+  const stale_ids = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core2IdE([], 0);
   const _p = self.last_accessed;
   const _p$2 = _p.capacity;
   let _tmp = 0;
@@ -6761,7 +7415,7 @@ function _M0MP49LING7167111moon_2degui3src4core6Memory12prune__stale(self, curre
         const _p$7 = _p$6.key;
         const _p$8 = _p$6.value;
         if ((current_frame - _p$8 | 0) > ttl_frames) {
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(stale_ids, _p$7);
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(stale_ids, _p$7);
         }
       }
       _tmp = _p$3 + 1 | 0;
@@ -6770,12 +7424,13 @@ function _M0MP49LING7167111moon_2degui3src4core6Memory12prune__stale(self, curre
       break;
     }
   }
-  const _bind = stale_ids.length;
+  const _bind = stale_ids.len;
+  const _bind$2 = stale_ids.buf;
   let _tmp$2 = 0;
   while (true) {
     const _ = _tmp$2;
     if (_ < _bind) {
-      const id = stale_ids[_];
+      const id = _bind$2[_];
       _M0MP49LING7167111moon_2degui3src4core6Memory6remove(self, id);
       _tmp$2 = _ + 1 | 0;
       continue;
@@ -6785,73 +7440,73 @@ function _M0MP49LING7167111moon_2degui3src4core6Memory12prune__stale(self, curre
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine3new() {
-  return new _M0TP49LING7167111moon_2degui3src4core12LayoutEngine([new _M0TP49LING7167111moon_2degui3src4core11LayoutScope(0, 0, 0, 0, 0, 0)], _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197, 800, _M0MP49LING7167111moon_2degui3src4math4Vec23new(8, 8), 0);
+  return new _M0TP49LING7167111moon_2degui3src4core12LayoutEngine(new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core11LayoutScopeE([new _M0TP49LING7167111moon_2degui3src4core11LayoutScope(0, 0, 0, 0, 0, 0)], 1), _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365, 800, _M0MP49LING7167111moon_2degui3src4math4Vec23new(8, 8), 0);
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine12begin__frame(self, screen_w) {
-  self.cursor = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197;
+  self.cursor = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365;
   self.available_width = screen_w > 0 ? screen_w : 800;
   self.auto_id_counter = 0;
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.layout_stack);
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.layout_stack, new _M0TP49LING7167111moon_2degui3src4core11LayoutScope(0, 0, 0, 0, 0, 0));
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.layout_stack);
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.layout_stack, new _M0TP49LING7167111moon_2degui3src4core11LayoutScope(0, 0, 0, 0, 0, 0));
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine11push__scope(self, scope) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.layout_stack, scope);
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.layout_stack, scope);
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine10pop__scope(self) {
   const _p = self.layout_stack;
-  if (_p.length === 0) {
+  if (_p.len === 0) {
     return undefined;
   } else {
-    return _M0MPC15array5Array3popGRP49LING7167111moon_2degui3src4core11LayoutScopeE(self.layout_stack);
+    return _M0MPC15array5Array3popGRP49LING7167111moon_2degui3src4math4RectE(self.layout_stack);
   }
 }
-function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine21set__available__width(self, w) {
-  self.available_width = w;
-}
-function _M0MP49LING7167111moon_2degui3src4core12LayoutEngine18set__item__spacing(self, spacing) {
-  self.item_spacing = spacing;
-}
 function _M0MP49LING7167111moon_2degui3src4core12LayerManager3new() {
-  return new _M0TP49LING7167111moon_2degui3src4core12LayerManager(_M0MP49LING7167111moon_2degui3src4draw8DrawList3new(), _M0MP49LING7167111moon_2degui3src4draw8DrawList3new(), _M0MP49LING7167111moon_2degui3src4draw8DrawList3new(), [], [], 0, [], []);
+  return new _M0TP49LING7167111moon_2degui3src4core12LayerManager(_M0MP49LING7167111moon_2degui3src4draw8DrawList3new(), _M0MP49LING7167111moon_2degui3src4draw8DrawList3new(), _M0MP49LING7167111moon_2degui3src4draw8DrawList3new(), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4RectE([], 0), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4RectE([], 0), 0, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4RectE([], 0), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4RectE([], 0));
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayerManager12begin__frame(self) {
   _M0MP49LING7167111moon_2degui3src4draw8DrawList5clear(self.draw_list);
   _M0MP49LING7167111moon_2degui3src4draw8DrawList5clear(self.fg_draw_list);
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.clip_stack);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.clip_stack);
   self.foreground_depth = 0;
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.prev_blocking_rects);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.prev_blocking_rects);
   const _bind = self.blocking_rects;
-  const _bind$2 = _bind.length;
+  const _bind$2 = _bind.len;
+  const _bind$3 = _bind.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const rect = _bind[_];
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.prev_blocking_rects, rect);
+      const rect = _bind$3[_];
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.prev_blocking_rects, rect);
       _tmp = _ + 1 | 0;
       continue;
     } else {
       break;
     }
   }
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.blocking_rects);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.blocking_rects);
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayerManager10push__clip(self, rect) {
   let effective_rect;
   const _p = self.clip_stack;
-  if (_p.length === 0) {
+  if (_p.len === 0) {
     effective_rect = rect;
   } else {
-    const parent_clip = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.clip_stack, self.clip_stack.length - 1 | 0);
+    const _bind = self.clip_stack;
+    const _bind$2 = self.clip_stack.len - 1 | 0;
+    if (_bind$2 < 0 || _bind$2 >= _bind.len) {
+      $panic();
+    }
+    const parent_clip = _bind.buf[_bind$2];
     effective_rect = _M0MP49LING7167111moon_2degui3src4math4Rect9intersect(parent_clip, rect);
   }
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.clip_stack, effective_rect);
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.clip_stack, effective_rect);
   _M0MP49LING7167111moon_2degui3src4draw8DrawList10push__clip(self.draw_list, effective_rect);
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayerManager9pop__clip(self) {
   const _p = self.clip_stack;
-  if (!(_p.length === 0)) {
-    _M0MPC15array5Array3popGRP49LING7167111moon_2degui3src4core11LayoutScopeE(self.clip_stack);
+  if (!(_p.len === 0)) {
+    _M0MPC15array5Array3popGRP49LING7167111moon_2degui3src4math4RectE(self.clip_stack);
     _M0MP49LING7167111moon_2degui3src4draw8DrawList9pop__clip(self.draw_list);
     return;
   } else {
@@ -6861,22 +7516,23 @@ function _M0MP49LING7167111moon_2degui3src4core12LayerManager9pop__clip(self) {
 function _M0MP49LING7167111moon_2degui3src4core12LayerManager17begin__foreground(self) {
   if (self.foreground_depth === 0) {
     self.fg_saved_draw_list = self.draw_list;
-    _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.fg_saved_clip_stack);
+    _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.fg_saved_clip_stack);
     const _bind = self.clip_stack;
-    const _bind$2 = _bind.length;
+    const _bind$2 = _bind.len;
+    const _bind$3 = _bind.buf;
     let _tmp = 0;
     while (true) {
       const _ = _tmp;
       if (_ < _bind$2) {
-        const rect = _bind[_];
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.fg_saved_clip_stack, rect);
+        const rect = _bind$3[_];
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.fg_saved_clip_stack, rect);
         _tmp = _ + 1 | 0;
         continue;
       } else {
         break;
       }
     }
-    _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.clip_stack);
+    _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.clip_stack);
     self.draw_list = self.fg_draw_list;
   }
   self.foreground_depth = self.foreground_depth + 1 | 0;
@@ -6888,50 +7544,48 @@ function _M0MP49LING7167111moon_2degui3src4core12LayerManager15end__foreground(s
   self.foreground_depth = self.foreground_depth - 1 | 0;
   if (self.foreground_depth === 0) {
     self.draw_list = self.fg_saved_draw_list;
-    _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.clip_stack);
+    _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.clip_stack);
     const _bind = self.fg_saved_clip_stack;
-    const _bind$2 = _bind.length;
+    const _bind$2 = _bind.len;
+    const _bind$3 = _bind.buf;
     let _tmp = 0;
     while (true) {
       const _ = _tmp;
       if (_ < _bind$2) {
-        const rect = _bind[_];
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.clip_stack, rect);
+        const rect = _bind$3[_];
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.clip_stack, rect);
         _tmp = _ + 1 | 0;
         continue;
       } else {
         break;
       }
     }
-    _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.fg_saved_clip_stack);
+    _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.fg_saved_clip_stack);
     return;
   } else {
     return;
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core12LayerManager12block__hover(self, rect) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.blocking_rects, rect);
-}
-function _M0MP49LING7167111moon_2degui3src4core12LayerManager15set__draw__list(self, list) {
-  self.draw_list = list;
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.blocking_rects, rect);
 }
 function _M0MP49LING7167111moon_2degui3src4core9Modifiers3new(ctrl, shift, alt, meta) {
   return new _M0TP49LING7167111moon_2degui3src4core9Modifiers(ctrl, shift, alt, meta);
 }
 function _M0MP49LING7167111moon_2degui3src4core8RawInput19from__mouse_2einner(mouse_pos, mouse_down, mouse_secondary_down, dt) {
-  return new _M0TP49LING7167111moon_2degui3src4core8RawInput(mouse_pos, mouse_down, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197, dt, [], "", _M0MP49LING7167111moon_2degui3src4core9Modifiers4noneN6recordS1587, mouse_secondary_down);
+  return new _M0TP49LING7167111moon_2degui3src4core8RawInput(mouse_pos, mouse_down, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365, dt, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core5EventE([], 0), "", _M0MP49LING7167111moon_2degui3src4core9Modifiers4noneN6recordS3138, mouse_secondary_down);
 }
 function _M0MP49LING7167111moon_2degui3src4core8RawInput20with__events_2einner(mouse_pos, mouse_down, scroll_delta, events, text_input, modifiers, mouse_secondary_down, dt) {
   return new _M0TP49LING7167111moon_2degui3src4core8RawInput(mouse_pos, mouse_down, scroll_delta, dt, events, text_input, modifiers, mouse_secondary_down);
 }
 function _M0MP49LING7167111moon_2degui3src4core10InputState3new() {
-  return new _M0TP49LING7167111moon_2degui3src4core10InputState(_M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197, false, false, false, false, false, false, false, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197, 0.0166, [], [], [], [], "", _M0MP49LING7167111moon_2degui3src4core9Modifiers4noneN6recordS1587, []);
+  return new _M0TP49LING7167111moon_2degui3src4core10InputState(_M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365, false, false, false, false, false, false, false, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365, 0.0166, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core3KeyE([], 0), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core3KeyE([], 0), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core3KeyE([], 0), new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core3KeyE([], 0), "", _M0MP49LING7167111moon_2degui3src4core9Modifiers4noneN6recordS3138, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core5EventE([], 0));
 }
 function _M0MP49LING7167111moon_2degui3src4core10InputState6update(self, raw) {
   if (!self.mouse_initialized) {
     self.mouse_prev_pos = raw.mouse_pos;
     self.mouse_pos = raw.mouse_pos;
-    self.mouse_delta = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197;
+    self.mouse_delta = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365;
     self.mouse_initialized = true;
   } else {
     self.mouse_prev_pos = self.mouse_pos;
@@ -6953,16 +7607,17 @@ function _M0MP49LING7167111moon_2degui3src4core10InputState6update(self, raw) {
   _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core3KeyE(self.consumed_keys);
   self.text_input = "";
   self.modifiers = raw.modifiers;
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.events);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.events);
   let has_event_text = false;
   const _bind = raw.events;
-  const _bind$2 = _bind.length;
+  const _bind$2 = _bind.len;
+  const _bind$3 = _bind.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const ev = _bind[_];
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.events, ev);
+      const ev = _bind$3[_];
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.events, ev);
       switch (ev.$tag) {
         case 0: {
           const _Key = ev;
@@ -6978,8 +7633,12 @@ function _M0MP49LING7167111moon_2degui3src4core10InputState6update(self, raw) {
             let _tmp$2 = 0;
             while (true) {
               const i = _tmp$2;
-              if (i < self.keys_down.length) {
-                if (_M0IP49LING7167111moon_2degui3src4core3KeyPB2Eq5equal(_M0MPC15array5Array2atGRP49LING7167111moon_2degui3src4core3KeyE(self.keys_down, i), _k)) {
+              if (i < self.keys_down.len) {
+                const _bind$4 = self.keys_down;
+                if (i < 0 || i >= _bind$4.len) {
+                  $panic();
+                }
+                if (_M0IP49LING7167111moon_2degui3src4core3KeyPB2Eq5equal(_bind$4.buf[i], _k)) {
                   found_idx = i;
                   break;
                 }
@@ -7030,16 +7689,16 @@ function _M0MP49LING7167111moon_2degui3src4core10InputState6update(self, raw) {
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core7IdStack3new() {
-  return new _M0TP49LING7167111moon_2degui3src4core7IdStack([14695981039346656037n]);
+  return new _M0TP49LING7167111moon_2degui3src4core7IdStack(new _M0TPB5ArrayGmE([14695981039346656037n], 1));
 }
 function _M0MP49LING7167111moon_2degui3src4core7IdStack4push(self, str) {
   const parent = _M0MP49LING7167111moon_2degui3src4core7IdStack13current__seed(self);
   const next_id = _M0MP49LING7167111moon_2degui3src4core2Id10with__seed(parent, str).val;
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.stack, next_id);
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.stack, next_id);
 }
 function _M0MP49LING7167111moon_2degui3src4core7IdStack3pop(self) {
-  if (self.stack.length > 1) {
-    _M0MPC15array5Array3popGRP49LING7167111moon_2degui3src4core11LayoutScopeE(self.stack);
+  if (self.stack.len > 1) {
+    _M0MPC15array5Array3popGRP49LING7167111moon_2degui3src4math4RectE(self.stack);
     return;
   } else {
     return;
@@ -7049,17 +7708,14 @@ function _M0MP49LING7167111moon_2degui3src4core7IdStack10derive__id(self, str) {
   return _M0MP49LING7167111moon_2degui3src4core2Id10with__seed(_M0MP49LING7167111moon_2degui3src4core7IdStack13current__seed(self), str);
 }
 function _M0MP49LING7167111moon_2degui3src4core12FocusManager3new() {
-  return new _M0TP49LING7167111moon_2degui3src4core12FocusManager(_M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, [], false, false);
+  return new _M0TP49LING7167111moon_2degui3src4core12FocusManager(_M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core2IdE([], 0), false, false);
 }
 function _M0MP49LING7167111moon_2degui3src4core12FocusManager12begin__frame(self) {
   self.prev_focused_id = self.focused_id;
   self.lost_focus_id = self.pending_lost_focus_id;
-  self.pending_lost_focus_id = _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579;
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.focusable_ids);
+  self.pending_lost_focus_id = _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723;
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.focusable_ids);
   self.wants_capture_mouse = false;
-}
-function _M0MP49LING7167111moon_2degui3src4core12FocusManager10end__frame(self) {
-  self.prev_wants_capture_mouse = self.wants_capture_mouse;
 }
 function _M0MP49LING7167111moon_2degui3src4core12FocusManager10has__focus(self, id) {
   const _p = self.focused_id;
@@ -7067,27 +7723,31 @@ function _M0MP49LING7167111moon_2degui3src4core12FocusManager10has__focus(self, 
 }
 function _M0MP49LING7167111moon_2degui3src4core12FocusManager19register__focusable(self, id) {
   if (!_M0MPC15array5Array8containsGRP49LING7167111moon_2degui3src4core2IdE(self.focusable_ids, id)) {
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.focusable_ids, id);
+    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.focusable_ids, id);
     return;
   } else {
     return;
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core12FocusManager16clear__focusable(self) {
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.focusable_ids);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(self.focusable_ids);
 }
 function _M0MP49LING7167111moon_2degui3src4core12FocusManager23process__tab__traversal(self, shift) {
   const _p = self.focusable_ids;
-  if (_p.length === 0) {
+  if (_p.len === 0) {
     return false;
   }
-  const count = self.focusable_ids.length;
+  const count = self.focusable_ids.len;
   let current_idx = -1;
   let _tmp = 0;
   while (true) {
     const i = _tmp;
     if (i < count) {
-      const _p$2 = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.focusable_ids, i);
+      const _bind = self.focusable_ids;
+      if (i < 0 || i >= _bind.len) {
+        $panic();
+      }
+      const _p$2 = _bind.buf[i];
       const _p$3 = self.focused_id;
       if (BigInt.asUintN(64, _p$2.val) === BigInt.asUintN(64, _p$3.val)) {
         current_idx = i;
@@ -7100,7 +7760,11 @@ function _M0MP49LING7167111moon_2degui3src4core12FocusManager23process__tab__tra
     }
   }
   const next_idx = shift ? (current_idx <= 0 ? count - 1 | 0 : current_idx - 1 | 0) : current_idx < 0 || current_idx >= (count - 1 | 0) ? 0 : current_idx + 1 | 0;
-  return _M0MP49LING7167111moon_2degui3src4core12FocusManager14request__focus(self, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.focusable_ids, next_idx));
+  const _bind = self.focusable_ids;
+  if (next_idx < 0 || next_idx >= _bind.len) {
+    $panic();
+  }
+  return _M0MP49LING7167111moon_2degui3src4core12FocusManager14request__focus(self, _bind.buf[next_idx]);
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext3new() {
   const layers = _M0MP49LING7167111moon_2degui3src4core12LayerManager3new();
@@ -7113,7 +7777,7 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext3new() {
   const _tmp$7 = _M0MP49LING7167111moon_2degui3src4core11WidgetStyle7default();
   const _tmp$8 = _M0MP49LING7167111moon_2degui3src4core5Theme13studio__light();
   const _bind = [];
-  return new _M0TP49LING7167111moon_2degui3src4core9UIContext(_tmp, _tmp$2, _tmp$3, _tmp$4, layers, _tmp$5, _tmp$6, _tmp$7, _tmp$8, "default", 0, 0, 0, _M0MPC17hashmap7HashMap7HashMapGUsiEdE(new _M0TPB9ArrayViewGUUsiEdEE(_bind, 0, 0), _M0MP49LING7167111moon_2degui3src4core9UIContext3newN6constrS1590));
+  return new _M0TP49LING7167111moon_2degui3src4core9UIContext(_tmp, _tmp$2, _tmp$3, _tmp$4, layers, _tmp$5, _tmp$6, _tmp$7, _tmp$8, "default", 0, 0, 0, _M0MPC17hashmap7HashMap7HashMapGUsiEdE(new _M0TPB9ArrayViewGUUsiEdEE(_bind, 0, 0), _M0MP49LING7167111moon_2degui3src4core9UIContext3newN6constrS3207));
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext12begin__frame(self, raw_input) {
   self.cursor_icon = "default";
@@ -7132,13 +7796,14 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext19prune__stale__state(s
 function _M0MP49LING7167111moon_2degui3src4core9UIContext10end__frame(self) {
   if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(self.input, 4) && !_M0MP49LING7167111moon_2degui3src4core10InputState17is__key__consumed(self.input, 4)) {
     if (_M0MP49LING7167111moon_2degui3src4core12FocusManager23process__tab__traversal(self.focus, self.input.modifiers.shift)) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(self);
+      self.last_caret_activity = self.time;
     }
   }
-  _M0MP49LING7167111moon_2degui3src4core12FocusManager10end__frame(self.focus);
+  const _p = self.focus;
+  _p.prev_wants_capture_mouse = _p.wants_capture_mouse;
   while (true) {
-    const _p = self.layers;
-    if (_p.foreground_depth > 0) {
+    const _p$2 = self.layers;
+    if (_p$2.foreground_depth > 0) {
       _M0MP49LING7167111moon_2degui3src4core12LayerManager15end__foreground(self.layers);
       continue;
     } else {
@@ -7146,17 +7811,17 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext10end__frame(self) {
     }
   }
   const _tmp = self.windows;
-  const _p = self.layers;
-  _M0MP49LING7167111moon_2degui3src4core13WindowManager9flush__to(_tmp, _p.draw_list);
   const _p$2 = self.layers;
-  const _tmp$2 = _p$2.draw_list;
+  _M0MP49LING7167111moon_2degui3src4core13WindowManager9flush__to(_tmp, _p$2.draw_list);
   const _p$3 = self.layers;
-  _M0MP49LING7167111moon_2degui3src4draw8DrawList6append(_tmp$2, _p$3.fg_draw_list);
+  const _tmp$2 = _p$3.draw_list;
+  const _p$4 = self.layers;
+  _M0MP49LING7167111moon_2degui3src4draw8DrawList6append(_tmp$2, _p$4.fg_draw_list);
   if ((self.frame_counter % 300 | 0) === 0) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext19prune__stale__state(self, 600);
   }
-  const _p$4 = self.layers;
-  return _p$4.draw_list;
+  const _p$5 = self.layers;
+  return _p$5.draw_list;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext8push__id(self, salt) {
   _M0MP49LING7167111moon_2degui3src4core7IdStack4push(self.id_stack, salt);
@@ -7169,17 +7834,16 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext6cursor(self) {
   return _p.cursor;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(self, pos) {
-  _M0MP49LING7167111moon_2degui3src4core12LayoutEngine11set__cursor(self.layout, pos);
+  const _p = self.layout;
+  _p.cursor = pos;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext13item__spacing(self) {
   const _p = self.layout;
   return _p.item_spacing;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext18set__item__spacing(self, spacing) {
-  _M0MP49LING7167111moon_2degui3src4core12LayoutEngine18set__item__spacing(self.layout, spacing);
-}
-function _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(self, icon) {
-  self.cursor_icon = icon;
+  const _p = self.layout;
+  _p.item_spacing = spacing;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext10draw__list(self) {
   const _p = self.layers;
@@ -7190,7 +7854,8 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(self) {
   return _p.active_id;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(self, id) {
-  _M0MP49LING7167111moon_2degui3src4core12FocusManager15set__active__id(self.focus, id);
+  const _p = self.focus;
+  _p.active_id = id;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext11focused__id(self) {
   const _p = self.focus;
@@ -7201,7 +7866,8 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext17prev__focused__id(sel
   return _p.prev_focused_id;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext21set__available__width(self, width) {
-  _M0MP49LING7167111moon_2degui3src4core12LayoutEngine21set__available__width(self.layout, width);
+  const _p = self.layout;
+  _p.available_width = width;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext21wants__capture__mouse(self) {
   const _p = self.focus;
@@ -7213,7 +7879,8 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext21wants__capture__mouse
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext26set__wants__capture__mouse(self, capture) {
-  _M0MP49LING7167111moon_2degui3src4core12FocusManager26set__wants__capture__mouse(self.focus, capture);
+  const _p = self.focus;
+  _p.wants_capture_mouse = capture;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(self, content) {
   const _p = self.layout;
@@ -7232,10 +7899,50 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(self, cont
     const _s = _Some;
     max_h = _s.max_cross_size;
   }
-  const _tmp = self.layout;
-  const _tmp$2 = start_y + max_h;
   const _p$3 = self.layout;
-  _M0MP49LING7167111moon_2degui3src4core12LayoutEngine11set__cursor(_tmp, _M0MP49LING7167111moon_2degui3src4math4Vec23new(start_x, _tmp$2 + _p$3.item_spacing.y));
+  const _tmp = start_y + max_h;
+  const _p$4 = self.layout;
+  const _p$5 = _M0MP49LING7167111moon_2degui3src4math4Vec23new(start_x, _tmp + _p$4.item_spacing.y);
+  _p$3.cursor = _p$5;
+}
+function _M0MP49LING7167111moon_2degui3src4core9UIContext19horizontal__wrapped(self, content, wrap_width) {
+  const _p = self.layout;
+  const start_x = _p.cursor.x;
+  const _p$2 = self.layout;
+  const start_y = _p$2.cursor.y;
+  let w;
+  if (wrap_width.$tag === 1) {
+    const _Some = wrap_width;
+    w = _Some._0;
+  } else {
+    const _p$3 = self.layout;
+    w = _p$3.available_width;
+  }
+  const scope = new _M0TP49LING7167111moon_2degui3src4core11LayoutScope(2, start_x, start_y, 0, 0, w);
+  _M0MP49LING7167111moon_2degui3src4core12LayoutEngine11push__scope(self.layout, scope);
+  content(self);
+  const popped = _M0MP49LING7167111moon_2degui3src4core12LayoutEngine10pop__scope(self.layout);
+  let total_cross;
+  let last_row_h;
+  _L: {
+    if (popped === undefined) {
+      total_cross = 0;
+      last_row_h = 0;
+      break _L;
+    } else {
+      const _Some = popped;
+      const _s = _Some;
+      total_cross = _s.max_cross_size;
+      last_row_h = _s.current_row_h;
+      break _L;
+    }
+  }
+  const total_h = total_cross + last_row_h;
+  const _p$3 = self.layout;
+  const _tmp = start_y + total_h;
+  const _p$4 = self.layout;
+  const _p$5 = _M0MP49LING7167111moon_2degui3src4math4Vec23new(start_x, _tmp + _p$4.item_spacing.y);
+  _p$3.cursor = _p$5;
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext8vertical(self, content) {
   const _p = self.layout;
@@ -7330,10 +8037,10 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext21set__collapsing__open
   _M0MP49LING7167111moon_2degui3src4core6Memory17set__bool_2einner(self.memory, id, is_open, "collapsing", self.frame_counter);
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext19active__submenu__id(self) {
-  return _M0MP49LING7167111moon_2degui3src4core6Memory32get__string__or__default_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, "", "core::active_submenu_id");
+  return _M0MP49LING7167111moon_2degui3src4core6Memory32get__string__or__default_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, "", "core::active_submenu_id");
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext24set__active__submenu__id(self, id) {
-  _M0MP49LING7167111moon_2degui3src4core6Memory19set__string_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, id, "core::active_submenu_id", 0);
+  _M0MP49LING7167111moon_2degui3src4core6Memory19set__string_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, id, "core::active_submenu_id", 0);
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext28get__text__selection__anchor(self, id) {
   _M0MP49LING7167111moon_2degui3src4core6Memory5touch(self.memory, id, self.frame_counter);
@@ -7351,28 +8058,28 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext28set__text__selection_
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext15open__combo__id(self) {
-  const _bind = _M0MP49LING7167111moon_2degui3src4core6Memory15get__id_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, "core::open_combo_id");
+  const _bind = _M0MP49LING7167111moon_2degui3src4core6Memory15get__id_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, "core::open_combo_id");
   if (_bind === undefined) {
-    return _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579;
+    return _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723;
   } else {
     const _Some = _bind;
     return _Some;
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(self, id) {
-  _M0MP49LING7167111moon_2degui3src4core6Memory15set__id_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, id, "core::open_combo_id", 0);
+  _M0MP49LING7167111moon_2degui3src4core6Memory15set__id_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, id, "core::open_combo_id", 0);
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext14open__menu__id(self) {
-  const _bind = _M0MP49LING7167111moon_2degui3src4core6Memory15get__id_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, "core::open_menu_id");
+  const _bind = _M0MP49LING7167111moon_2degui3src4core6Memory15get__id_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, "core::open_menu_id");
   if (_bind === undefined) {
-    return _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579;
+    return _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723;
   } else {
     const _Some = _bind;
     return _Some;
   }
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(self, id) {
-  _M0MP49LING7167111moon_2degui3src4core6Memory15set__id_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579, id, "core::open_menu_id", 0);
+  _M0MP49LING7167111moon_2degui3src4core6Memory15set__id_2einner(self.memory, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723, id, "core::open_menu_id", 0);
 }
 function _M0MP49LING7167111moon_2degui3src4core9UIContext18is__caret__visible(self) {
   const elapsed = self.time - self.last_caret_activity;
@@ -7383,9 +8090,6 @@ function _M0MP49LING7167111moon_2degui3src4core9UIContext18is__caret__visible(se
     const half_cycles = _M0MPC16double6Double7to__int((elapsed - interval) / interval);
     return (half_cycles % 2 | 0) === 1;
   }
-}
-function _M0MP49LING7167111moon_2degui3src4core9UIContext10set__theme(self, theme) {
-  self.theme = theme;
 }
 function _M0FP49LING7167111moon_2degui3src7widgets18clamp__window__pos(pos, size, bounds) {
   const max_x = bounds.x + bounds.w - size.x;
@@ -7401,16 +8105,17 @@ function _M0FP49LING7167111moon_2degui3src7widgets6window(ctx, title, pos, size,
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, id);
   const _p = ctx.layers;
   const saved_draw_list = _p.draw_list;
-  const saved_clip = [];
+  const saved_clip = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4RectE([], 0);
   const _p$2 = ctx.layers;
   const _bind = _p$2.clip_stack;
-  const _bind$2 = _bind.length;
+  const _bind$2 = _bind.len;
+  const _bind$3 = _bind.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const clip = _bind[_];
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(saved_clip, clip);
+      const clip = _bind$3[_];
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(saved_clip, clip);
       _tmp = _ + 1 | 0;
       continue;
     } else {
@@ -7418,27 +8123,32 @@ function _M0FP49LING7167111moon_2degui3src7widgets6window(ctx, title, pos, size,
     }
   }
   const _p$3 = ctx.layers;
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_p$3.clip_stack);
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(_p$3.clip_stack);
   let win_pos = _M0MP49LING7167111moon_2degui3src4core9UIContext16get__window__pos(ctx, id, pos);
   let window_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(win_pos.x, win_pos.y, size.x, size.y);
   let title_bar_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(win_pos.x, win_pos.y, size.x, title_bar_h);
-  _M0MP49LING7167111moon_2degui3src4core13WindowManager14set__active__z(ctx.windows, _M0MP49LING7167111moon_2degui3src4core9UIContext9window__z(ctx, id));
+  const _p$4 = ctx.windows;
+  const _p$5 = _M0MP49LING7167111moon_2degui3src4core9UIContext9window__z(ctx, id);
+  _p$4.active_z = _p$5;
   const window_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, window_rect);
   const bar_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, title_bar_rect);
   if (window_hovered && ctx.input.mouse_pressed) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext13raise__window(ctx, id);
-    _M0MP49LING7167111moon_2degui3src4core13WindowManager14set__active__z(ctx.windows, _M0MP49LING7167111moon_2degui3src4core9UIContext9window__z(ctx, id));
+    const _p$6 = ctx.windows;
+    const _p$7 = _M0MP49LING7167111moon_2degui3src4core9UIContext9window__z(ctx, id);
+    _p$6.active_z = _p$7;
   }
   if (bar_hovered && ctx.input.mouse_pressed) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, id);
     _M0MP49LING7167111moon_2degui3src4core9UIContext14request__focus(ctx, id);
   }
-  const _p$4 = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
-  const is_active = BigInt.asUintN(64, _p$4.val) === BigInt.asUintN(64, id.val);
+  const _p$6 = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
+  const is_active = BigInt.asUintN(64, _p$6.val) === BigInt.asUintN(64, id.val);
   const is_dragging = is_active && (ctx.input.mouse_down && !ctx.input.mouse_pressed);
   const clicked = is_active && (ctx.input.mouse_released && bar_hovered);
   if (bar_hovered || is_active) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "move");
+    const _p$7 = "move";
+    ctx.cursor_icon = _p$7;
   }
   if (is_dragging) {
     win_pos = _M0MP49LING7167111moon_2degui3src4math4Vec23add(win_pos, ctx.input.mouse_delta);
@@ -7486,19 +8196,20 @@ function _M0FP49LING7167111moon_2degui3src7widgets6window(ctx, title, pos, size,
     }
   }
   if (is_active && ctx.input.mouse_released) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
   }
   if (window_hovered) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext26set__wants__capture__mouse(ctx, true);
   }
   const _tmp$2 = ctx.windows;
   const _tmp$3 = window_rect;
-  const _p$5 = ctx.windows;
-  _M0MP49LING7167111moon_2degui3src4core13WindowManager12record__rect(_tmp$2, _tmp$3, _p$5.active_z);
+  const _p$7 = ctx.windows;
+  _M0MP49LING7167111moon_2degui3src4core13WindowManager12record__rect(_tmp$2, _tmp$3, _p$7.active_z);
   const batch = _M0MP49LING7167111moon_2degui3src4core9UIContext13window__batch(ctx, id);
   _M0MP49LING7167111moon_2degui3src4draw8DrawList5clear(batch);
   _M0MP49LING7167111moon_2degui3src4core13WindowManager11mark__drawn(ctx.windows, id);
-  _M0MP49LING7167111moon_2degui3src4core12LayerManager15set__draw__list(ctx.layers, batch);
+  const _p$8 = ctx.layers;
+  _p$8.draw_list = batch;
   const x = win_pos.x;
   const y = win_pos.y;
   const theme = ctx.theme;
@@ -7534,33 +8245,31 @@ function _M0FP49LING7167111moon_2degui3src7widgets6window(ctx, title, pos, size,
   _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(ctx, prev_cursor);
   _M0MP49LING7167111moon_2degui3src4core9UIContext21set__available__width(ctx, prev_avail_w);
   _M0MP49LING7167111moon_2degui3src4core9UIContext9pop__clip(ctx);
-  _M0MP49LING7167111moon_2degui3src4core12LayerManager15set__draw__list(ctx.layers, saved_draw_list);
-  const _p$6 = ctx.layers;
-  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_p$6.clip_stack);
-  const _bind$3 = saved_clip.length;
+  const _p$9 = ctx.layers;
+  _p$9.draw_list = saved_draw_list;
+  const _p$10 = ctx.layers;
+  _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(_p$10.clip_stack);
+  const _bind$4 = saved_clip.len;
+  const _bind$5 = saved_clip.buf;
   let _tmp$4 = 0;
   while (true) {
     const _ = _tmp$4;
-    if (_ < _bind$3) {
-      const clip = saved_clip[_];
-      const _p$7 = ctx.layers;
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_p$7.clip_stack, clip);
+    if (_ < _bind$4) {
+      const clip = _bind$5[_];
+      const _p$11 = ctx.layers;
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_p$11.clip_stack, clip);
       _tmp$4 = _ + 1 | 0;
       continue;
     } else {
       break;
     }
   }
-  _M0MP49LING7167111moon_2degui3src4core13WindowManager14set__active__z(ctx.windows, -1);
+  const _p$11 = ctx.windows;
+  _p$11.active_z = -1;
   return _M0MP49LING7167111moon_2degui3src4core8Response19with__focus_2einner(id, window_rect, window_hovered, clicked, is_dragging, is_dragging, false, false, false, false);
 }
 function _M0MP49LING7167111moon_2degui3src7widgets11VirtualList3new(id_salt, total_items, height) {
   return new _M0TP49LING7167111moon_2degui3src7widgets11VirtualList(id_salt, total_items, height, _M0DTPC16option6OptionGdE4None__, 28, 2);
-}
-function _M0MP49LING7167111moon_2degui3src7widgets11VirtualList12item__height(self, h) {
-  const valid_h = h < 4 ? 4 : h;
-  self.item_height_val = valid_h;
-  return self;
 }
 function _M0MP49LING7167111moon_2degui3src7widgets11VirtualList6render(self, ctx, item_renderer) {
   const scale = ctx.style.scale;
@@ -7657,7 +8366,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets11VirtualList6render(self, ctx
       _tmp = _tmp$2;
     }
     if (_tmp) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p = "pointer";
+      ctx.cursor_icon = _p;
     }
     if ((is_thumb_hovered || is_track_hovered) && ctx.input.mouse_pressed) {
       _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, thumb_id);
@@ -7677,7 +8387,7 @@ function _M0MP49LING7167111moon_2degui3src7widgets11VirtualList6render(self, ctx
         scroll_y = new_pct * max_scroll;
       }
       if (ctx.input.mouse_released) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       }
     }
   }
@@ -7772,7 +8482,10 @@ function _M0MP49LING7167111moon_2degui3src7widgets11VirtualList6render(self, ctx
   return new _M0TP49LING7167111moon_2degui3src7widgets19VirtualListResponse(_container_rect, scroll_y, first_idx, last_idx, is_hovered);
 }
 function _M0FP49LING7167111moon_2degui3src7widgets21virtual__list_2einner(ctx, id_salt, total_items, height, item_height, item_renderer) {
-  const list = _M0MP49LING7167111moon_2degui3src7widgets11VirtualList12item__height(_M0MP49LING7167111moon_2degui3src7widgets11VirtualList3new(id_salt, total_items, height), item_height);
+  const _p = _M0MP49LING7167111moon_2degui3src7widgets11VirtualList3new(id_salt, total_items, height);
+  const _p$2 = item_height < 4 ? 4 : item_height;
+  _p.item_height_val = _p$2;
+  const list = _p;
   return _M0MP49LING7167111moon_2degui3src7widgets11VirtualList6render(list, ctx, item_renderer);
 }
 function _M0MP49LING7167111moon_2degui3src7widgets12TooltipStyle12default__for(style) {
@@ -7781,14 +8494,6 @@ function _M0MP49LING7167111moon_2degui3src7widgets12TooltipStyle12default__for(s
 }
 function _M0MP49LING7167111moon_2degui3src7widgets7Tooltip3new(text) {
   return new _M0TP49LING7167111moon_2degui3src7widgets7Tooltip(text, 0, undefined, 6);
-}
-function _M0MP49LING7167111moon_2degui3src7widgets7Tooltip9placement(self, p) {
-  self.placement_val = p;
-  return self;
-}
-function _M0MP49LING7167111moon_2degui3src7widgets7Tooltip5delay(self, frames) {
-  self.delay_frames_val = frames;
-  return self;
 }
 function _M0FP49LING7167111moon_2degui3src7widgets20render__tooltip__box(ctx, rect, text, style) {
   _M0MP49LING7167111moon_2degui3src4core9UIContext17begin__foreground(ctx);
@@ -7968,11 +8673,17 @@ function _M0MP49LING7167111moon_2degui3src7widgets7Tooltip9show__for(self, ctx, 
   return true;
 }
 function _M0FP49LING7167111moon_2degui3src7widgets7tooltip(ctx, text) {
-  const tip = _M0MP49LING7167111moon_2degui3src7widgets7Tooltip5delay(_M0MP49LING7167111moon_2degui3src7widgets7Tooltip3new(text), 0);
+  const _p = _M0MP49LING7167111moon_2degui3src7widgets7Tooltip3new(text);
+  _p.delay_frames_val = 0;
+  const tip = _p;
   _M0MP49LING7167111moon_2degui3src7widgets7Tooltip4show(tip, ctx);
 }
 function _M0FP49LING7167111moon_2degui3src7widgets23on__hover__text_2einner(resp, ctx, text, placement, delay_frames) {
-  const tip = _M0MP49LING7167111moon_2degui3src7widgets7Tooltip5delay(_M0MP49LING7167111moon_2degui3src7widgets7Tooltip9placement(_M0MP49LING7167111moon_2degui3src7widgets7Tooltip3new(text), placement), delay_frames);
+  const _p = _M0MP49LING7167111moon_2degui3src7widgets7Tooltip3new(text);
+  _p.placement_val = placement;
+  const _p$2 = _p;
+  _p$2.delay_frames_val = delay_frames;
+  const tip = _p$2;
   _M0MP49LING7167111moon_2degui3src7widgets7Tooltip9show__for(tip, ctx, resp.id, resp.rect, resp.hovered);
   return resp;
 }
@@ -7993,7 +8704,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets8Checkbox4show(self, ctx) {
   const _resp = _bind._2;
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
   if (_resp.hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   const is_focused = _resp.has_focus || _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id);
   const key_toggle = is_focused && (!_M0MP49LING7167111moon_2degui3src4core10InputState17is__key__consumed(ctx.input, 5) && (!_M0MP49LING7167111moon_2degui3src4core10InputState17is__key__consumed(ctx.input, 2) && (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 5) || _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 2))));
@@ -8047,7 +8759,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets5Radio4show(self, ctx) {
   const _rect = _bind._1;
   const _resp = _bind._2;
   if (_resp.hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
   const is_focused = _resp.has_focus || _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id);
@@ -8096,7 +8809,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets6Toggle4show(self, ctx) {
   const _resp = _bind._2;
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
   if (_resp.hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   const is_focused = _resp.has_focus || _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id);
   const key_toggle = is_focused && (!_M0MP49LING7167111moon_2degui3src4core10InputState17is__key__consumed(ctx.input, 5) && (!_M0MP49LING7167111moon_2degui3src4core10InputState17is__key__consumed(ctx.input, 2) && (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 5) || _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 2))));
@@ -8144,17 +8858,18 @@ function _M0MP49LING7167111moon_2degui3src7widgets5Toast14danger_2einner(title, 
 function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, toasts, anchor, viewport_size) {
   const _p = ctx.input;
   const dt = _p.dt;
-  const next_active = [];
+  const next_active = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets5ToastE([], 0);
   let dismissed_id = undefined;
-  const _bind = toasts.length;
+  const _bind = toasts.len;
+  const _bind$2 = toasts.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const toast = toasts[_];
+      const toast = _bind$2[_];
       toast.elapsed = toast.elapsed + dt;
       if (toast.elapsed < toast.duration) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(next_active, toast);
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(next_active, toast);
       }
       _tmp = _ + 1 | 0;
       continue;
@@ -8162,8 +8877,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
       break;
     }
   }
-  if (next_active.length === 0) {
-    return new _M0TP49LING7167111moon_2degui3src7widgets13ToastResponse([], undefined);
+  if (next_active.len === 0) {
+    return new _M0TP49LING7167111moon_2degui3src7widgets13ToastResponse(new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets5ToastE([], 0), undefined);
   }
   const scale = ctx.style.scale;
   const clip_opt = _M0MP49LING7167111moon_2degui3src4core9UIContext13current__clip(ctx);
@@ -8202,17 +8917,18 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
   const toast_w = 280 * scale;
   const spacing = 8 * scale;
   const margin = 20 * scale;
-  const placed_rects = [];
+  const placed_rects = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4RectE([], 0);
   switch (anchor) {
     case 1: {
       const x = vw - toast_w - margin;
       let cur_bottom = vh - margin;
-      const _bind$2 = next_active.length;
+      const _bind$3 = next_active.len;
+      const _bind$4 = next_active.buf;
       let _tmp$2 = 0;
       while (true) {
         const _ = _tmp$2;
-        if (_ < _bind$2) {
-          const toast = next_active[_];
+        if (_ < _bind$3) {
+          const toast = _bind$4[_];
           let h;
           const _p$2 = toast.message;
           if (_p$2 === "") {
@@ -8221,7 +8937,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
             h = 54 * scale;
           }
           const y = cur_bottom - h;
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(placed_rects, _M0MP49LING7167111moon_2degui3src4math4Rect3new(x, y, toast_w, h));
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(placed_rects, _M0MP49LING7167111moon_2degui3src4math4Rect3new(x, y, toast_w, h));
           cur_bottom = cur_bottom - h - spacing;
           _tmp$2 = _ + 1 | 0;
           continue;
@@ -8234,12 +8950,13 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
     case 0: {
       const x$2 = vw - toast_w - margin;
       let cur_top = margin;
-      const _bind$3 = next_active.length;
+      const _bind$5 = next_active.len;
+      const _bind$6 = next_active.buf;
       let _tmp$3 = 0;
       while (true) {
         const _ = _tmp$3;
-        if (_ < _bind$3) {
-          const toast = next_active[_];
+        if (_ < _bind$5) {
+          const toast = _bind$6[_];
           let h;
           const _p$2 = toast.message;
           if (_p$2 === "") {
@@ -8248,7 +8965,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
             h = 54 * scale;
           }
           const y = cur_top;
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(placed_rects, _M0MP49LING7167111moon_2degui3src4math4Rect3new(x$2, y, toast_w, h));
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(placed_rects, _M0MP49LING7167111moon_2degui3src4math4Rect3new(x$2, y, toast_w, h));
           cur_top = cur_top + h + spacing;
           _tmp$3 = _ + 1 | 0;
           continue;
@@ -8261,12 +8978,13 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
     default: {
       const x$3 = (vw - toast_w) * 0.5;
       let cur_bottom$2 = vh - margin;
-      const _bind$4 = next_active.length;
+      const _bind$7 = next_active.len;
+      const _bind$8 = next_active.buf;
       let _tmp$4 = 0;
       while (true) {
         const _ = _tmp$4;
-        if (_ < _bind$4) {
-          const toast = next_active[_];
+        if (_ < _bind$7) {
+          const toast = _bind$8[_];
           let h;
           const _p$2 = toast.message;
           if (_p$2 === "") {
@@ -8275,7 +8993,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
             h = 54 * scale;
           }
           const y = cur_bottom$2 - h;
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(placed_rects, _M0MP49LING7167111moon_2degui3src4math4Rect3new(x$3, y, toast_w, h));
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(placed_rects, _M0MP49LING7167111moon_2degui3src4math4Rect3new(x$3, y, toast_w, h));
           cur_bottom$2 = cur_bottom$2 - h - spacing;
           _tmp$4 = _ + 1 | 0;
           continue;
@@ -8285,12 +9003,13 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
       }
     }
   }
-  const _bind$5 = placed_rects.length;
+  const _bind$9 = placed_rects.len;
+  const _bind$10 = placed_rects.buf;
   let _tmp$5 = 0;
   while (true) {
     const _ = _tmp$5;
-    if (_ < _bind$5) {
-      const rect = placed_rects[_];
+    if (_ < _bind$9) {
+      const rect = _bind$10[_];
       _M0MP49LING7167111moon_2degui3src4core9UIContext12block__hover(ctx, rect);
       _tmp$5 = _ + 1 | 0;
       continue;
@@ -8302,14 +9021,21 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
   let _tmp$6 = 0;
   while (true) {
     const i = _tmp$6;
-    if (i < next_active.length) {
-      const rect = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(placed_rects, i);
+    if (i < next_active.len) {
+      if (i < 0 || i >= placed_rects.len) {
+        $panic();
+      }
+      const rect = placed_rects.buf[i];
       const close_size = 20 * scale;
       const close_btn_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(rect.x + toast_w - 26 * scale, rect.y + 6 * scale, close_size, close_size);
       if (_M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, close_btn_rect)) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+        const _p$2 = "pointer";
+        ctx.cursor_icon = _p$2;
         if (ctx.input.mouse_pressed) {
-          dismissed_id = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(next_active, i).id;
+          if (i < 0 || i >= next_active.len) {
+            $panic();
+          }
+          dismissed_id = next_active.buf[i].id;
           break;
         }
       }
@@ -8322,16 +9048,22 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
       break;
     }
   }
-  const final_active = [];
-  const final_rects = [];
+  const final_active = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets5ToastE([], 0);
+  const final_rects = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4RectE([], 0);
   let _tmp$7 = 0;
   while (true) {
     const i = _tmp$7;
-    if (i < next_active.length) {
-      const toast = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(next_active, i);
+    if (i < next_active.len) {
+      if (i < 0 || i >= next_active.len) {
+        $panic();
+      }
+      const toast = next_active.buf[i];
       if (_M0IP016_24default__implPB2Eq10not__equalGOsE(toast.id, dismissed_id)) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(final_active, toast);
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(final_rects, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(placed_rects, i));
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(final_active, toast);
+        if (i < 0 || i >= placed_rects.len) {
+          $panic();
+        }
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(final_rects, placed_rects.buf[i]);
       }
       _tmp$7 = i + 1 | 0;
       continue;
@@ -8342,9 +9074,15 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
   let _tmp$8 = 0;
   while (true) {
     const i = _tmp$8;
-    if (i < final_active.length) {
-      const toast = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(final_active, i);
-      const rect = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(final_rects, i);
+    if (i < final_active.len) {
+      if (i < 0 || i >= final_active.len) {
+        $panic();
+      }
+      const toast = final_active.buf[i];
+      if (i < 0 || i >= final_rects.len) {
+        $panic();
+      }
+      const rect = final_rects.buf[i];
       const scale$2 = ctx.style.scale;
       const toast_radius = (ctx.style.radius_md + 1) * scale$2;
       const theme = ctx.theme;
@@ -8352,9 +9090,9 @@ function _M0FP49LING7167111moon_2degui3src7widgets20toast__stack_2einner(ctx, to
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Rect3new(rect.x, rect.y + 1 * scale$2, rect.w, rect.h), theme.shadow, toast_radius);
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), rect, theme.bg_window, toast_radius);
       _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), rect, theme.border_default, 1 * scale$2, toast_radius);
-      const _bind$6 = toast.kind;
+      const _bind$11 = toast.kind;
       let kind_color;
-      switch (_bind$6) {
+      switch (_bind$11) {
         case 0: {
           kind_color = theme.accent_primary;
           break;
@@ -8403,7 +9141,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets17text__edit__sized(ctx, id_sa
   _M0MP49LING7167111moon_2degui3src4core9UIContext7pop__id(ctx);
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
   if (_resp.hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "text");
+    const _p = "text";
+    ctx.cursor_icon = _p;
   }
   const scale = ctx.style.scale;
   const padding_x = (ctx.style.spacing_sm + ctx.style.radius_xs) * scale;
@@ -8415,10 +9154,10 @@ function _M0FP49LING7167111moon_2degui3src7widgets17text__edit__sized(ctx, id_sa
   let scroll_x = _M0MP49LING7167111moon_2degui3src4core6Memory32get__double__or__default_2einner(ctx.memory, _id, 0, "scroll_x");
   if (_resp.pressed || _resp.clicked) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext14request__focus(ctx, _id);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(ctx);
+    ctx.last_caret_activity = ctx.time;
   }
   if (ctx.input.mouse_pressed && (_resp.hovered || _resp.pressed)) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(ctx);
+    ctx.last_caret_activity = ctx.time;
     const click_x = ctx.input.mouse_pos.x - (_rect.x + padding_x) + scroll_x;
     const total_text_w = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, current_text, font_size).x;
     if (click_x <= 0) {
@@ -8493,7 +9232,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets17text__edit__sized(ctx, id_sa
       _tmp = _tmp$2;
     }
     if (_tmp) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(ctx);
+      ctx.last_caret_activity = ctx.time;
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 6)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 6);
@@ -8613,7 +9352,7 @@ function _M0MP49LING7167111moon_2degui3src7widgets5Steps4show(self, ctx) {
   const circle_r = 13 * scale;
   const font_title = ctx.style.font_normal * scale;
   const font_desc = ctx.style.font_small * scale;
-  const n = self.items.length;
+  const n = self.items.len;
   const _p = _M0MPC15array5Array4iterGRP49LING7167111moon_2degui3src7widgets8StepItemE(self.items);
   let has_desc;
   while (true) {
@@ -8692,7 +9431,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets5Steps4show(self, ctx) {
       if (i < n) {
         const item_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(_rect.x + (i + 0) * step_w, _rect.y, step_w, h);
         if (self.clickable && _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, item_rect)) {
-          _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+          const _p$2 = "pointer";
+          ctx.cursor_icon = _p$2;
           if (_resp.clicked) {
             new_current = i;
           }
@@ -8736,13 +9476,17 @@ function _M0MP49LING7167111moon_2degui3src7widgets5Steps4show(self, ctx) {
       if (i < n) {
         const center_x = _rect.x + (i + 0 + 0.5) * step_w;
         const center = _M0MP49LING7167111moon_2degui3src4math4Vec23new(center_x, circle_y);
-        const item = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.items, i);
-        const _bind$3 = item.status;
+        const _bind$3 = self.items;
+        if (i < 0 || i >= _bind$3.len) {
+          $panic();
+        }
+        const item = _bind$3.buf[i];
+        const _bind$4 = item.status;
         let status;
-        if (_bind$3 === undefined) {
+        if (_bind$4 === undefined) {
           status = i < new_current ? 2 : i === new_current ? 1 : 0;
         } else {
-          const _Some = _bind$3;
+          const _Some = _bind$4;
           status = _Some;
         }
         switch (status) {
@@ -8843,10 +9587,11 @@ function _M0FP49LING7167111moon_2degui3src7widgets22format__stepper__value(val, 
       const _p = rounded % 10 | 0;
       const frac = _p < 0 ? -_p | 0 : _p;
       const sign = val < 0 && whole === 0 ? "-" : "";
-      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(1);
+      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
       _M0MPB13StringBuilder13write__objectGsE(_string_builder, sign);
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, whole);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, ".");
+      const _p$2 = ".";
+      _string_builder.val = `${_string_builder.val}${_p$2}`;
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, frac);
       return _string_builder.val;
     } else {
@@ -8877,10 +9622,11 @@ function _M0FP49LING7167111moon_2degui3src7widgets22format__stepper__value(val, 
         }
       }
       const sign = val < 0 && whole === 0 ? "-" : "";
-      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(1);
+      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
       _M0MPB13StringBuilder13write__objectGsE(_string_builder, sign);
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, whole);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, ".");
+      const _p$2 = ".";
+      _string_builder.val = `${_string_builder.val}${_p$2}`;
       _M0MPB13StringBuilder13write__objectGsE(_string_builder, frac_str);
       return _string_builder.val;
     }
@@ -8941,12 +9687,15 @@ function _M0MP49LING7167111moon_2degui3src7widgets7Stepper4show(self, ctx) {
   const val_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, val_rect);
   if (_resp.hovered) {
     if (minus_hovered || plus_hovered) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p = "pointer";
+      ctx.cursor_icon = _p;
     } else {
       if (val_hovered) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "ew-resize");
+        const _p = "ew-resize";
+        ctx.cursor_icon = _p;
       } else {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+        const _p = "pointer";
+        ctx.cursor_icon = _p;
       }
     }
   }
@@ -9130,7 +9879,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets25split__horizontal_2einner(ct
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, bar_id);
   const is_focused = _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, bar_id);
   if (hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "col-resize");
+    const _p = "col-resize";
+    ctx.cursor_icon = _p;
   }
   if (hovered && ctx.input.mouse_pressed) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, bar_id);
@@ -9139,7 +9889,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets25split__horizontal_2einner(ct
   const is_active = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, bar_id.val);
   if (is_active) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext26set__wants__capture__mouse(ctx, true);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "col-resize");
+    const _p$2 = "col-resize";
+    ctx.cursor_icon = _p$2;
     if (ctx.input.mouse_down) {
       const mouse_rel_x = ctx.input.mouse_pos.x - _container_rect.x;
       let clamped_x = mouse_rel_x;
@@ -9158,7 +9909,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets25split__horizontal_2einner(ct
       }
     }
     if (ctx.input.mouse_released) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     }
   }
   if (is_focused) {
@@ -9251,7 +10002,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets23split__vertical_2einner(ctx,
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, bar_id);
   const is_focused = _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, bar_id);
   if (hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "row-resize");
+    const _p = "row-resize";
+    ctx.cursor_icon = _p;
   }
   if (hovered && ctx.input.mouse_pressed) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, bar_id);
@@ -9260,7 +10012,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets23split__vertical_2einner(ctx,
   const is_active = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, bar_id.val);
   if (is_active) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext26set__wants__capture__mouse(ctx, true);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "row-resize");
+    const _p$2 = "row-resize";
+    ctx.cursor_icon = _p$2;
     if (ctx.input.mouse_down) {
       const mouse_rel_y = ctx.input.mouse_pos.y - _container_rect.y;
       let clamped_y = mouse_rel_y;
@@ -9279,7 +10032,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets23split__vertical_2einner(ctx,
       }
     }
     if (ctx.input.mouse_released) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     }
   }
   if (is_focused) {
@@ -9460,7 +10213,7 @@ function _M0MP49LING7167111moon_2degui3src7widgets6Slider3new(label, value, min,
 function _M0MP49LING7167111moon_2degui3src7widgets6Slider4step(self, step) {
   return new _M0TP49LING7167111moon_2degui3src7widgets6Slider(self.label, self.value, self.min, self.max, new _M0DTPC16option6OptionGdE4Some(step));
 }
-function _M0MP49LING7167111moon_2degui3src7widgets6Slider4showN11format__valS837(safe_range, v) {
+function _M0MP49LING7167111moon_2degui3src7widgets6Slider4showN11format__valS4197(safe_range, v) {
   if (safe_range >= 10) {
     return _M0MPC13int3Int18to__string_2einner(_M0MPC16double6Double7to__int(v), 10);
   } else {
@@ -9483,8 +10236,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets6Slider4show(self, ctx) {
   const clamped_max = self.max > self.min ? self.max : self.min;
   const range = clamped_max - clamped_min;
   const safe_range = range > 1e-006 ? range : 1;
-  const min_str = _M0MP49LING7167111moon_2degui3src7widgets6Slider4showN11format__valS837(safe_range, clamped_min);
-  const max_str = _M0MP49LING7167111moon_2degui3src7widgets6Slider4showN11format__valS837(safe_range, clamped_max);
+  const min_str = _M0MP49LING7167111moon_2degui3src7widgets6Slider4showN11format__valS4197(safe_range, clamped_min);
+  const max_str = _M0MP49LING7167111moon_2degui3src7widgets6Slider4showN11format__valS4197(safe_range, clamped_max);
   const min_text_w = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, min_str, font_sm).x;
   const max_text_w = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, max_str, font_sm).x;
   const raw_val_w = min_text_w > max_text_w ? min_text_w : max_text_w;
@@ -9507,7 +10260,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets6Slider4show(self, ctx) {
   const _p = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
   const is_active = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, _id.val);
   if (is_hovered || is_active) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "ew-resize");
+    const _p$2 = "ew-resize";
+    ctx.cursor_icon = _p$2;
   }
   let new_val = self.value;
   if (is_active) {
@@ -9535,7 +10289,7 @@ function _M0MP49LING7167111moon_2degui3src7widgets6Slider4show(self, ctx) {
         }
       }
     } else {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     }
   }
   const is_focused = _resp.has_focus;
@@ -9596,13 +10350,15 @@ function _M0MP49LING7167111moon_2degui3src7widgets6Slider4show(self, ctx) {
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), track_rect, theme.bg_surface, track_radius);
   _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), track_rect, theme.border_muted, 1 * scale, track_radius);
   const tick_col = theme.border_default;
-  const _bind$2 = [0.25, 0.5, 0.75];
-  const _bind$3 = _bind$2.length;
+  let _bind_buf = [0.25, 0.5, 0.75];
+  let _bind_len = 3;
+  const _bind$2 = _bind_len;
+  const _bind$3 = _bind_buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
-    if (_ < _bind$3) {
-      const t = _bind$2[_];
+    if (_ < _bind$2) {
+      const t = _bind$3[_];
       const tick_x = track_rect.x + track_rect.w * t;
       const tick_y = track_rect.y + track_rect.h * 0.5;
       _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(tick_x, tick_y), 1.5 * scale, tick_col);
@@ -9625,7 +10381,7 @@ function _M0MP49LING7167111moon_2degui3src7widgets6Slider4show(self, ctx) {
     const fill_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(track_rect.x, track_rect.y, active_w, track_rect.h);
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), fill_rect, theme.accent_primary, track_radius);
   }
-  const val_text = _M0MP49LING7167111moon_2degui3src7widgets6Slider4showN11format__valS837(safe_range, new_val);
+  const val_text = _M0MP49LING7167111moon_2degui3src7widgets6Slider4showN11format__valS4197(safe_range, new_val);
   const thumb_cx = track_rect.x + active_w;
   const thumb_cy = track_rect.y + track_rect.h * 0.5;
   const radius_sm = ctx.style.radius_sm * scale;
@@ -9684,7 +10440,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets19drag__value_2einner(ctx, lab
   const _p = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
   const is_active = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, _id.val);
   if (is_hovered || is_active) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "ew-resize");
+    const _p$2 = "ew-resize";
+    ctx.cursor_icon = _p$2;
   }
   let new_val = value;
   const base_speed = speed > 0.0001 ? speed : 1;
@@ -9726,7 +10483,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets19drag__value_2einner(ctx, lab
         }
       }
     } else {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     }
   }
   const theme = ctx.theme;
@@ -9762,9 +10519,9 @@ function _M0FP49LING7167111moon_2degui3src7widgets19drag__value_2einner(ctx, lab
   return { _0: new_val, _1: _resp };
 }
 function _M0FP49LING7167111moon_2degui3src7widgets26segmented__control_2einner(ctx, id_salt, options, selected_index, height, width) {
-  const count = options.length;
+  const count = options.len;
   if (count === 0) {
-    const _bind = _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(ctx, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197);
+    const _bind = _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(ctx, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365);
     const _resp = _bind._2;
     return { _0: selected_index, _1: _resp };
   }
@@ -9780,12 +10537,13 @@ function _M0FP49LING7167111moon_2degui3src7widgets26segmented__control_2einner(c
     item_w = (width - pad * 2) / (count + 0);
   } else {
     let max_txt_w = 0;
-    const _bind = options.length;
+    const _bind = options.len;
+    const _bind$2 = options.buf;
     let _tmp = 0;
     while (true) {
       const _ = _tmp;
       if (_ < _bind) {
-        const opt = options[_];
+        const opt = _bind$2[_];
         const sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, opt, font_sz);
         if (sz.x > max_txt_w) {
           max_txt_w = sz.x;
@@ -9854,7 +10612,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets26segmented__control_2einner(c
       const opt_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(opt_x, pill_y, item_w, pill_h);
       const is_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, opt_rect);
       if (is_hovered) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+        const _p = "pointer";
+        ctx.cursor_icon = _p;
         if (i !== current_sel) {
           _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), opt_rect, theme.bg_hover, pill_radius);
         }
@@ -9864,9 +10623,16 @@ function _M0FP49LING7167111moon_2degui3src7widgets26segmented__control_2einner(c
         }
       }
       const text_col = i === current_sel ? theme.text_strong : is_hovered ? theme.text_primary : theme.text_secondary;
-      const text_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(options, i), font_sz);
+      if (i < 0 || i >= options.len) {
+        $panic();
+      }
+      const text_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, options.buf[i], font_sz);
       const text_pos = _M0MP49LING7167111moon_2degui3src4math4Vec23new(opt_x + (item_w - text_sz.x) * 0.5, pill_y + (pill_h - text_sz.y) * 0.5);
-      _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), text_pos, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(options, i), font_sz, text_col, "", 500);
+      const _tmp$2 = _M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx);
+      if (i < 0 || i >= options.len) {
+        $panic();
+      }
+      _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_tmp$2, text_pos, options.buf[i], font_sz, text_col, "", 500);
       _tmp = i + 1 | 0;
       continue;
     } else {
@@ -9981,7 +10747,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets12scroll__area(ctx, id_salt, s
       _tmp = _tmp$2;
     }
     if (_tmp) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p = "pointer";
+      ctx.cursor_icon = _p;
     }
     const grab_id = _M0MP49LING7167111moon_2degui3src4core7IdStack10derive__id(ctx.id_stack, `${id_salt}::grab_offset`);
     if ((is_thumb_hovered || is_track_hovered) && ctx.input.mouse_pressed) {
@@ -10007,7 +10774,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets12scroll__area(ctx, id_salt, s
         current_pct = new_pct;
       }
       if (ctx.input.mouse_released) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       }
     }
     const active_thumb_y = bar_track_y + current_pct * usable_h;
@@ -10081,7 +10848,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets6Rating4show(self, ctx) {
   if (!self.read_only) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
     if (_resp.hovered) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p = "pointer";
+      ctx.cursor_icon = _p;
     }
   }
   const is_focused = !self.read_only && (_resp.has_focus || _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id));
@@ -10139,14 +10907,12 @@ function _M0MP49LING7167111moon_2degui3src7widgets6Rating4show(self, ctx) {
       display_val = new_val;
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 13)) {
-      const coarse_step = 2;
-      new_val = new_val - coarse_step;
+      new_val = new_val - 2;
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 13);
       display_val = new_val;
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 12)) {
-      const coarse_step = 2;
-      new_val = new_val + coarse_step;
+      new_val = new_val + 2;
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 12);
       display_val = new_val;
     }
@@ -10240,12 +11006,12 @@ function _M0FP49LING7167111moon_2degui3src7widgets14rating_2einner(ctx, id_salt,
 }
 function _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__items(current, total) {
   if (total <= 7) {
-    const res = [];
+    const res = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets14PaginationItemE([], 0);
     let _tmp = 1;
     while (true) {
       const p = _tmp;
       if (p <= total) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(res, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(p));
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(res, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(p));
         _tmp = p + 1 | 0;
         continue;
       } else {
@@ -10254,7 +11020,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__items(
     }
     return res;
   } else {
-    return current <= 4 ? [_M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3121, _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3122, _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3123, _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3124, _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3125, _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total)] : current >= (total - 3 | 0) ? [_M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3126, _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total - 4 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total - 3 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total - 2 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total - 1 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total)] : [_M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS3127, _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(current - 1 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(current), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(current + 1 | 0), _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total)];
+    return current <= 4 ? new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets14PaginationItemE([_M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4480, _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4481, _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4482, _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4483, _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4484, _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total)], 7) : current >= (total - 3 | 0) ? new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets14PaginationItemE([_M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4485, _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total - 4 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total - 3 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total - 2 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total - 1 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total)], 7) : new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets14PaginationItemE([_M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__itemsN6constrS4486, _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(current - 1 | 0), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(current), new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(current + 1 | 0), _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem8Ellipsis__, new _M0DTP49LING7167111moon_2degui3src7widgets14PaginationItem4Page(total)], 7);
   }
 }
 function _M0MP49LING7167111moon_2degui3src7widgets10Pagination3new(id_salt, current_page, total_pages) {
@@ -10305,7 +11071,7 @@ function _M0MP49LING7167111moon_2degui3src7widgets10Pagination4show(self, ctx) {
   const total = self.total_pages > 0 ? self.total_pages : 1;
   let new_page = self.current_page < 1 ? 1 : self.current_page > total ? total : self.current_page;
   const items = _M0FP49LING7167111moon_2degui3src7widgets27generate__pagination__items(new_page, total);
-  const total_buttons = items.length + (self.show_prev_next ? 2 : 0) | 0;
+  const total_buttons = items.len + (self.show_prev_next ? 2 : 0) | 0;
   const total_w = (total_buttons + 0) * btn_sz + ((total_buttons - 1 | 0) + 0) * spacing;
   _M0MP49LING7167111moon_2degui3src4core9UIContext8push__id(ctx, self.id_salt);
   const _bind$3 = _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(total_w, btn_sz));
@@ -10357,7 +11123,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets10Pagination4show(self, ctx) {
     const is_prev_enabled = new_page > 1;
     const is_prev_hovered = is_prev_enabled && _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, prev_rect);
     if (is_prev_hovered) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p = "pointer";
+      ctx.cursor_icon = _p;
       if (_resp.clicked) {
         new_page = new_page - 1 | 0;
       }
@@ -10366,18 +11133,19 @@ function _M0MP49LING7167111moon_2degui3src7widgets10Pagination4show(self, ctx) {
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), prev_rect, prev_bg, radius);
     const prev_border = is_prev_enabled ? theme.border_default : theme.border_muted;
     _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), prev_rect, prev_border, 1 * scale, radius);
-    const sym_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS530, font_sz);
+    const sym_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS4510, font_sz);
     const sym_pos = _M0MP49LING7167111moon_2degui3src4math4Vec23new(curr_x + (btn_sz - sym_sz.x) * 0.5, _rect.y + (btn_sz - font_sz) * 0.5);
     const sym_color = is_prev_enabled ? theme.text_primary : theme.text_disabled;
-    _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), sym_pos, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS530, font_sz, sym_color, "", 500);
+    _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), sym_pos, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS4510, font_sz, sym_color, "", 500);
     curr_x = curr_x + btn_sz + spacing;
   }
-  const _bind$4 = items.length;
+  const _bind$4 = items.len;
+  const _bind$5 = items.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$4) {
-      const item = items[_];
+      const item = _bind$5[_];
       const item_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(curr_x, _rect.y, btn_sz, btn_sz);
       if (item.$tag === 0) {
         const _Page = item;
@@ -10385,7 +11153,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets10Pagination4show(self, ctx) {
         const is_active = _p === new_page;
         const is_hovered = !is_active && _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, item_rect);
         if (is_hovered) {
-          _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+          const _p$2 = "pointer";
+          ctx.cursor_icon = _p$2;
           if (_resp.clicked) {
             new_page = _p;
           }
@@ -10406,9 +11175,9 @@ function _M0MP49LING7167111moon_2degui3src7widgets10Pagination4show(self, ctx) {
           _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), p_pos, p_str, font_sz, theme.text_primary, "", 500);
         }
       } else {
-        const sym_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS546, font_sz);
+        const sym_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS4511, font_sz);
         const sym_pos = _M0MP49LING7167111moon_2degui3src4math4Vec23new(curr_x + (btn_sz - sym_sz.x) * 0.5, _rect.y + (btn_sz - font_sz) * 0.5);
-        _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), sym_pos, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS546, font_sz, theme.text_muted, "", 500);
+        _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), sym_pos, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS4511, font_sz, theme.text_muted, "", 500);
       }
       curr_x = curr_x + btn_sz + spacing;
       _tmp = _ + 1 | 0;
@@ -10422,7 +11191,8 @@ function _M0MP49LING7167111moon_2degui3src7widgets10Pagination4show(self, ctx) {
     const is_next_enabled = new_page < total;
     const is_next_hovered = is_next_enabled && _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, next_rect);
     if (is_next_hovered) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p = "pointer";
+      ctx.cursor_icon = _p;
       if (_resp.clicked) {
         new_page = new_page + 1 | 0;
       }
@@ -10431,10 +11201,10 @@ function _M0MP49LING7167111moon_2degui3src7widgets10Pagination4show(self, ctx) {
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), next_rect, next_bg, radius);
     const next_border = is_next_enabled ? theme.border_default : theme.border_muted;
     _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), next_rect, next_border, 1 * scale, radius);
-    const sym_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS554, font_sz);
+    const sym_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS4512, font_sz);
     const sym_pos = _M0MP49LING7167111moon_2degui3src4math4Vec23new(curr_x + (btn_sz - sym_sz.x) * 0.5, _rect.y + (btn_sz - font_sz) * 0.5);
     const sym_color = is_next_enabled ? theme.text_primary : theme.text_disabled;
-    _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), sym_pos, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS554, font_sz, sym_color, "", 500);
+    _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), sym_pos, _M0MP49LING7167111moon_2degui3src7widgets10Pagination4showN3symS4512, font_sz, sym_color, "", 500);
   }
   return { _0: new_page, _1: _resp };
 }
@@ -10488,8 +11258,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets21progress__bar_2einner(ctx, f
   return _resp;
 }
 function _M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__message(ctx, message, max_w, font_size) {
-  const lines = [];
-  const raw_paragraphs = _M0MPC16string6String5split(message, new _M0TPC16string10StringView(_M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__messageN7_2abindS2862, 0, _M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__messageN7_2abindS2862.length));
+  const lines = new _M0TPB5ArrayGsE([], 0);
+  const raw_paragraphs = _M0MPC16string6String5split(message, _M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__messageN6recordS4612);
   while (true) {
     const _bind = _M0MPB4Iter4nextGRPC16string10StringViewE(raw_paragraphs);
     if (_bind === undefined) {
@@ -10499,7 +11269,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__message(ctx, m
       const _p = _Some;
       const p_str = _M0MPC16string10StringView9to__owned(_p);
       if (p_str === "") {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(lines, "");
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(lines, "");
         continue;
       }
       let cur = "";
@@ -10519,7 +11289,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__message(ctx, m
             _tmp = false;
           }
           if (_tmp) {
-            _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(lines, cur);
+            _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(lines, cur);
             cur = ch;
           } else {
             cur = test_str;
@@ -10532,7 +11302,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__message(ctx, m
       }
       const _p$2 = cur;
       if (!(_p$2 === "")) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(lines, cur);
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(lines, cur);
       }
       continue;
     }
@@ -10585,7 +11355,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets14dialog_2einner(ctx, id_salt,
   const msg_font_sz = ctx.style.font_normal * scale;
   const msg_lines = _M0FP49LING7167111moon_2degui3src7widgets21wrap__dialog__message(ctx, message, text_max_w, msg_font_sz);
   const msg_line_h = 20 * scale;
-  const msg_total_h = (msg_lines.length + 0) * msg_line_h;
+  const msg_total_h = (msg_lines.len + 0) * msg_line_h;
   const pad_top = 24 * scale;
   const title_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, title, ctx.style.font_large * scale);
   const title_h = title_sz.y > 0 ? title_sz.y : ctx.style.font_large * scale;
@@ -10655,10 +11425,15 @@ function _M0FP49LING7167111moon_2degui3src7widgets14dialog_2einner(ctx, id_salt,
   let _tmp = 0;
   while (true) {
     const idx = _tmp;
-    if (idx < msg_lines.length) {
+    if (idx < msg_lines.len) {
       const line_y = msg_start_y + (idx + 0) * msg_line_h;
       if (line_y + msg_line_h <= btn_y - 6 * scale) {
-        _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(card_x + 60 * scale, line_y), _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(msg_lines, idx), msg_font_sz, theme.text_secondary, "", 500);
+        const _tmp$2 = _M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx);
+        const _tmp$3 = _M0MP49LING7167111moon_2degui3src4math4Vec23new(card_x + 60 * scale, line_y);
+        if (idx < 0 || idx >= msg_lines.len) {
+          $panic();
+        }
+        _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_tmp$2, _tmp$3, msg_lines.buf[idx], msg_font_sz, theme.text_secondary, "", 500);
       }
       _tmp = idx + 1 | 0;
       continue;
@@ -10671,7 +11446,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets14dialog_2einner(ctx, id_salt,
   const cancel_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, cancel_rect);
   const confirm_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, confirm_rect);
   if (cancel_hovered || confirm_hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   const cancel_bg = cancel_hovered ? theme.bg_hover : theme.bg_subtle;
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), cancel_rect, cancel_bg, btn_radius);
@@ -10767,7 +11543,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets18collapsing__header(ctx, id_s
     _M0MP49LING7167111moon_2degui3src4core9UIContext21set__collapsing__open(ctx, header_id, is_open);
   }
   if (_resp.hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   const theme = ctx.theme;
   const bg_color = _resp.hovered ? theme.bg_surface : theme.bg_subtle;
@@ -10831,7 +11608,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ctx, id_salt, lab
   const box_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(_rect.x + label_size, _rect.y, box_w, h);
   const box_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, box_rect);
   if (box_hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   let current_idx = selected_index;
   const _p = _M0MP49LING7167111moon_2degui3src4core9UIContext15open__combo__id(ctx);
@@ -10857,18 +11635,18 @@ function _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ctx, id_salt, lab
   }
   if (_tmp) {
     if (is_open) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     } else {
       _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, combo_id);
     }
   }
   if (is_open) {
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 3)) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 3);
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 9)) {
-      if (current_idx < (options.length - 1 | 0)) {
+      if (current_idx < (options.len - 1 | 0)) {
         current_idx = current_idx + 1 | 0;
       }
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 9);
@@ -10880,7 +11658,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ctx, id_salt, lab
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 8);
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 2)) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 2);
     }
   }
@@ -10895,7 +11673,16 @@ function _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ctx, id_salt, lab
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), box_rect, bg_color, box_radius);
   const stroke_w = is_focused || is_open ? 1.5 * scale : 1 * scale;
   _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), box_rect, border_color, stroke_w, box_radius);
-  const selected_str = current_idx >= 0 && current_idx < options.length ? _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(options, current_idx) : "";
+  let selected_str;
+  if (current_idx >= 0 && current_idx < options.len) {
+    const _bind$2 = current_idx;
+    if (_bind$2 < 0 || _bind$2 >= options.len) {
+      $panic();
+    }
+    selected_str = options.buf[_bind$2];
+  } else {
+    selected_str = "";
+  }
   const text_y = box_rect.y + (h - combo_font_sz) * 0.5;
   _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(box_rect.x + 8 * scale, text_y), selected_str, combo_font_sz, theme.text_primary, "", 500);
   const chevron_cx = box_rect.x + box_w - 14 * scale;
@@ -10916,7 +11703,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ctx, id_salt, lab
   }
   if (is_open) {
     const item_h = 24 * scale;
-    const total_options_h = item_h * (options.length + 0);
+    const total_options_h = item_h * (options.len + 0);
     const max_menu_h = 240 * scale;
     const menu_h = total_options_h > max_menu_h ? max_menu_h : total_options_h;
     const _bind$2 = _M0MP49LING7167111moon_2degui3src4core9UIContext13current__clip(ctx);
@@ -10956,7 +11743,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ctx, id_salt, lab
       _tmp$3 = false;
     }
     if (_tmp$3) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       _M0MP49LING7167111moon_2degui3src4core9UIContext15end__foreground(ctx);
       return { _0: current_idx, _1: _resp };
     }
@@ -10971,20 +11758,26 @@ function _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ctx, id_salt, lab
     let _tmp$4 = 0;
     while (true) {
       const i = _tmp$4;
-      if (i < options.length) {
+      if (i < options.len) {
         const item_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(menu_rect.x, menu_rect.y + item_h * (i + 0) - combo_scroll_y, box_w, item_h);
         const item_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, item_rect);
         if (item_hovered) {
-          _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+          const _p$3 = "pointer";
+          ctx.cursor_icon = _p$3;
           _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), item_rect, theme.bg_surface, item_radius);
-          const _p$3 = ctx.input;
-          if (_p$3.mouse_pressed) {
+          const _p$4 = ctx.input;
+          if (_p$4.mouse_pressed) {
             current_idx = i;
-            _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+            _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
           }
         }
         const item_text_col = item_hovered ? theme.accent_primary : i === current_idx ? theme.accent_primary : theme.text_body;
-        _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(item_rect.x + 8 * scale, item_rect.y + (item_h - item_font_sz) * 0.5), _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(options, i), item_font_sz, item_text_col, "", 500);
+        const _tmp$5 = _M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx);
+        const _tmp$6 = _M0MP49LING7167111moon_2degui3src4math4Vec23new(item_rect.x + 8 * scale, item_rect.y + (item_h - item_font_sz) * 0.5);
+        if (i < 0 || i >= options.len) {
+          $panic();
+        }
+        _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_tmp$5, _tmp$6, options.buf[i], item_font_sz, item_text_col, "", 500);
         if (i === current_idx) {
           const chk_x = item_rect.x + box_w - 14 * scale;
           const chk_y = item_rect.y + item_h * 0.5;
@@ -11010,12 +11803,13 @@ function _M0FP49LING7167111moon_2degui3src7widgets8tab__bar(ctx, _id_str, tabs, 
   const font_size = ctx.style.font_normal * scale;
   const tab_pad = ctx.style.spacing_md * scale;
   let total_w = 0;
-  const _bind = tabs.length;
+  const _bind = tabs.len;
+  const _bind$2 = tabs.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const tab = tabs[_];
+      const tab = _bind$2[_];
       total_w = total_w + _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, tab, font_size).x + tab_pad * 2;
       _tmp = _ + 1 | 0;
       continue;
@@ -11024,20 +11818,20 @@ function _M0FP49LING7167111moon_2degui3src7widgets8tab__bar(ctx, _id_str, tabs, 
     }
   }
   const h = (ctx.style.control_h_sm + ctx.style.spacing_xs) * scale;
-  const _bind$2 = _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(total_w, h));
-  const _id = _bind$2._0;
-  const _rect = _bind$2._1;
-  const _resp = _bind$2._2;
+  const _bind$3 = _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(total_w, h));
+  const _id = _bind$3._0;
+  const _rect = _bind$3._1;
+  const _resp = _bind$3._2;
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
   let current_selected = selected_idx;
   const is_focused = _resp.has_focus || _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id);
-  if (is_focused && tabs.length > 0) {
+  if (is_focused && tabs.len > 0) {
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 6)) {
-      current_selected = current_selected > 0 ? current_selected - 1 | 0 : tabs.length - 1 | 0;
+      current_selected = current_selected > 0 ? current_selected - 1 | 0 : tabs.len - 1 | 0;
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 6);
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 7)) {
-      current_selected = current_selected < (tabs.length - 1 | 0) ? current_selected + 1 | 0 : 0;
+      current_selected = current_selected < (tabs.len - 1 | 0) ? current_selected + 1 | 0 : 0;
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 7);
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 10)) {
@@ -11045,7 +11839,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets8tab__bar(ctx, _id_str, tabs, 
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 10);
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 11)) {
-      current_selected = tabs.length - 1 | 0;
+      current_selected = tabs.len - 1 | 0;
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 11);
     }
   }
@@ -11061,15 +11855,19 @@ function _M0FP49LING7167111moon_2degui3src7widgets8tab__bar(ctx, _id_str, tabs, 
   let _tmp$2 = 0;
   while (true) {
     const i = _tmp$2;
-    if (i < tabs.length) {
-      const tab_text = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(tabs, i);
+    if (i < tabs.len) {
+      if (i < 0 || i >= tabs.len) {
+        $panic();
+      }
+      const tab_text = tabs.buf[i];
       const text_w = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, tab_text, font_size).x;
       const tab_w = text_w + tab_pad * 2;
       const tab_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(cur_x, _rect.y, tab_w, h);
       const is_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, tab_rect);
       const is_selected = i === current_selected;
       if (is_hovered) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+        const _p = "pointer";
+        ctx.cursor_icon = _p;
       }
       let _tmp$3;
       if (is_hovered) {
@@ -11105,7 +11903,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets8tab__bar(ctx, _id_str, tabs, 
   return { _0: current_selected, _1: _resp };
 }
 function _M0MP49LING7167111moon_2degui3src7widgets6Button3new(text) {
-  return new _M0TP49LING7167111moon_2degui3src7widgets6Button(text, "", false, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197);
+  return new _M0TP49LING7167111moon_2degui3src7widgets6Button(text, "", false, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365);
 }
 function _M0MP49LING7167111moon_2degui3src7widgets6Button8shortcut(self, shortcut) {
   return new _M0TP49LING7167111moon_2degui3src7widgets6Button(self.text, shortcut, self.primary, self.size);
@@ -11136,7 +11934,8 @@ function _M0IP49LING7167111moon_2degui3src7widgets6ButtonP49LING7167111moon_2deg
   const _resp = _bind._2;
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
   if (_resp.hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   const press_offset = _resp.pressed ? 1.5 * scale : 0;
   const draw_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(_rect.x, _rect.y + press_offset, _rect.w, _rect.h - press_offset);
@@ -11194,7 +11993,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets6button(ctx, text, shortcut$46
   const primary = primary$46$opt === -1 ? false : primary$46$opt;
   let size;
   if (size$46$opt === undefined) {
-    size = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197;
+    size = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365;
   } else {
     const _Some = size$46$opt;
     size = _Some;
@@ -11208,7 +12007,7 @@ function _M0FP49LING7167111moon_2degui3src7widgets22button__primary__sized(ctx, 
   return _M0FP49LING7167111moon_2degui3src7widgets14button_2einner(ctx, text, "", true, size);
 }
 function _M0FP49LING7167111moon_2degui3src7widgets15button__primary(ctx, text) {
-  return _M0FP49LING7167111moon_2degui3src7widgets6button(ctx, text, undefined, _M0FP49LING7167111moon_2degui3src7widgets15button__primaryN6constrS3128, undefined);
+  return _M0FP49LING7167111moon_2degui3src7widgets6button(ctx, text, undefined, _M0FP49LING7167111moon_2degui3src7widgets15button__primaryN6constrS4921, undefined);
 }
 function _M0FP49LING7167111moon_2degui3src7widgets22button__with__shortcut(ctx, text, shortcut) {
   return _M0FP49LING7167111moon_2degui3src7widgets6button(ctx, text, shortcut, -1, undefined);
@@ -11222,7 +12021,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets13color__button(ctx, _id_str, 
   const _resp = _bind._2;
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
   if (_resp.hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   const is_focused = _resp.has_focus || _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id);
   const key_toggle = is_focused && (!_M0MP49LING7167111moon_2degui3src4core10InputState17is__key__consumed(ctx.input, 5) && (!_M0MP49LING7167111moon_2degui3src4core10InputState17is__key__consumed(ctx.input, 2) && (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 5) || _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 2))));
@@ -11246,9 +12046,9 @@ function _M0FP49LING7167111moon_2degui3src7widgets13color__button(ctx, _id_str, 
   return { _0: clicked, _1: _resp };
 }
 function _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ctx, id_salt, items, separator, max_visible) {
-  const count = items.length;
+  const count = items.len;
   if (count === 0) {
-    const _bind = _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(ctx, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197);
+    const _bind = _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(ctx, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365);
     const _resp = _bind._2;
     return { _0: undefined, _1: _resp };
   }
@@ -11257,17 +12057,23 @@ function _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ctx, id_s
   const sep_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, separator, font_sz);
   const sep_gap = 6 * scale;
   const pad_x = ctx.style.spacing_sm * scale;
-  const display_items = [];
+  const display_items = new _M0TPB5ArrayGUsiEE([], 0);
   const should_fold = max_visible > 2 && count > max_visible;
   if (should_fold) {
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(display_items, { _0: _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(items, 0), _1: 0 });
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(display_items, _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einnerN5tupleS3129);
+    if (0 >= items.len) {
+      $panic();
+    }
+    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(display_items, { _0: items.buf[0], _1: 0 });
+    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(display_items, _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einnerN5tupleS4946);
     const tail_start = count - (max_visible - 2 | 0) | 0;
     let _tmp = tail_start;
     while (true) {
       const i = _tmp;
       if (i < count) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(display_items, { _0: _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(items, i), _1: i });
+        if (i < 0 || i >= items.len) {
+          $panic();
+        }
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(display_items, { _0: items.buf[i], _1: i });
         _tmp = i + 1 | 0;
         continue;
       } else {
@@ -11279,7 +12085,10 @@ function _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ctx, id_s
     while (true) {
       const i = _tmp;
       if (i < count) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(display_items, { _0: _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(items, i), _1: i });
+        if (i < 0 || i >= items.len) {
+          $panic();
+        }
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(display_items, { _0: items.buf[i], _1: i });
         _tmp = i + 1 | 0;
         continue;
       } else {
@@ -11288,12 +12097,15 @@ function _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ctx, id_s
     }
   }
   let total_w = 0;
-  const num_display = display_items.length;
+  const num_display = display_items.len;
   let _tmp = 0;
   while (true) {
     const i = _tmp;
     if (i < num_display) {
-      const item_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(display_items, i)._0, font_sz);
+      if (i < 0 || i >= display_items.len) {
+        $panic();
+      }
+      const item_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, display_items.buf[i]._0, font_sz);
       total_w = total_w + item_sz.x + pad_x;
       if (i < (num_display - 1 | 0)) {
         total_w = total_w + sep_sz.x + sep_gap * 2;
@@ -11314,12 +12126,15 @@ function _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ctx, id_s
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
   const is_focused = _resp.has_focus || _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id);
   let clicked_idx = undefined;
-  const selectable = [];
+  const selectable = new _M0TPB5ArrayGiE([], 0);
   let _tmp$2 = 0;
   while (true) {
     const i = _tmp$2;
     if (i < num_display) {
-      const _bind$2 = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(display_items, i);
+      if (i < 0 || i >= display_items.len) {
+        $panic();
+      }
+      const _bind$2 = display_items.buf[i];
       const _orig_idx = _bind$2._1;
       if (i !== (num_display - 1 | 0) && _orig_idx >= 0) {
         _M0MPC15array5Array4pushGiE(selectable, i);
@@ -11331,13 +12146,13 @@ function _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ctx, id_s
     }
   }
   let kb_pos = undefined;
-  if (is_focused && selectable.length > 0) {
+  if (is_focused && selectable.len > 0) {
     let cur = _M0MP49LING7167111moon_2degui3src4core6Memory29get__int__or__default_2einner(ctx.memory, _id, 0, "kb");
-    if (cur >= selectable.length) {
-      cur = selectable.length - 1 | 0;
+    if (cur >= selectable.len) {
+      cur = selectable.len - 1 | 0;
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 7)) {
-      cur = (cur + 1 | 0) < selectable.length ? cur + 1 | 0 : cur;
+      cur = (cur + 1 | 0) < selectable.len ? cur + 1 | 0 : cur;
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 7);
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 6)) {
@@ -11349,15 +12164,27 @@ function _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ctx, id_s
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 10);
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 11)) {
-      cur = selectable.length - 1 | 0;
+      cur = selectable.len - 1 | 0;
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 11);
     }
     _M0MP49LING7167111moon_2degui3src4core6Memory16set__int_2einner(ctx.memory, _id, cur, "kb", 0);
-    kb_pos = _M0MPC15array5Array2atGiE(selectable, cur);
+    const _bind$2 = cur;
+    if (_bind$2 < 0 || _bind$2 >= selectable.len) {
+      $panic();
+    }
+    kb_pos = selectable.buf[_bind$2];
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 2) || _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 5)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 2);
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 5);
-      clicked_idx = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(display_items, _M0MPC15array5Array2atGiE(selectable, cur))._1;
+      const _bind$3 = cur;
+      if (_bind$3 < 0 || _bind$3 >= selectable.len) {
+        $panic();
+      }
+      const _bind$4 = selectable.buf[_bind$3];
+      if (_bind$4 < 0 || _bind$4 >= display_items.len) {
+        $panic();
+      }
+      clicked_idx = display_items.buf[_bind$4]._1;
     }
   }
   const theme = ctx.theme;
@@ -11366,7 +12193,10 @@ function _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ctx, id_s
   while (true) {
     const i = _tmp$3;
     if (i < num_display) {
-      const _bind$2 = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(display_items, i);
+      if (i < 0 || i >= display_items.len) {
+        $panic();
+      }
+      const _bind$2 = display_items.buf[i];
       const _label = _bind$2._0;
       const _orig_idx = _bind$2._1;
       const item_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _label, font_sz);
@@ -11379,7 +12209,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ctx, id_s
       if (!is_last && _orig_idx >= 0) {
         if (is_hovered || is_kb) {
           if (is_hovered) {
-            _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+            const _p = "pointer";
+            ctx.cursor_icon = _p;
           }
           _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, item_rect, theme.bg_hover, ctx.style.radius_sm * scale);
           if (is_hovered && ctx.input.mouse_pressed) {
@@ -11490,7 +12321,8 @@ function _M0FP49LING7167111moon_2degui3src7widgets11tag_2einner(ctx, id_salt, te
     const close_box = _M0MP49LING7167111moon_2degui3src4math4Rect3new(_rect.x + w - pad_x - btn_sz, _rect.y + (h - btn_sz) * 0.5, btn_sz, btn_sz);
     const is_close_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, close_box);
     if (is_close_hovered) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p = "pointer";
+      ctx.cursor_icon = _p;
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(p, close_box, ctx.theme.bg_hover, tag_radius);
       if (ctx.input.mouse_pressed) {
         closed = true;
@@ -11569,19 +12401,20 @@ function _M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner(id, l
   return new _M0TP49LING7167111moon_2degui3src9composite8TreeNode(id, label, icon, children);
 }
 function _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner(id, label, icon) {
-  return new _M0TP49LING7167111moon_2degui3src9composite8TreeNode(id, label, icon, []);
+  return new _M0TP49LING7167111moon_2degui3src9composite8TreeNode(id, label, icon, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([], 0));
 }
 function _M0FP49LING7167111moon_2degui3src9composite20flatten__tree__nodes(nodes, expanded_ids, depth, parent_id, out) {
-  const _bind = nodes.length;
+  const _bind = nodes.len;
+  const _bind$2 = nodes.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const node = nodes[_];
+      const node = _bind$2[_];
       const _p = node.children;
-      const has_children = !(_p.length === 0);
+      const has_children = !(_p.len === 0);
       const is_expanded = has_children && _M0MPC15array5Array8containsGsE(expanded_ids, node.id);
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(out, new _M0TP49LING7167111moon_2degui3src9composite12FlatTreeNode(node, depth, is_expanded, has_children, parent_id));
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(out, new _M0TP49LING7167111moon_2degui3src9composite12FlatTreeNode(node, depth, is_expanded, has_children, parent_id));
       if (is_expanded) {
         _M0FP49LING7167111moon_2degui3src9composite20flatten__tree__nodes(node.children, expanded_ids, depth + 1 | 0, node.id, out);
       }
@@ -11596,9 +12429,9 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
   const scale = ctx.style.scale;
   const eff_indent = indent_step * scale;
   const eff_row_h = item_height > 0 ? item_height : (ctx.style.control_h_sm + ctx.style.radius_xs) * scale;
-  const flat_nodes = [];
+  const flat_nodes = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite12FlatTreeNodeE([], 0);
   _M0FP49LING7167111moon_2degui3src9composite20flatten__tree__nodes(nodes, expanded_ids, 0, undefined, flat_nodes);
-  const node_count = flat_nodes.length;
+  const node_count = flat_nodes.len;
   const content_height = node_count > 0 ? (node_count + 0) * eff_row_h + 4 * scale : eff_row_h + 4 * scale;
   let total_w;
   if (size === undefined) {
@@ -11621,7 +12454,8 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
   const _rect = _bind._1;
   const _response = _bind._2;
   if (_response.hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, id);
   if (_response.pressed || _response.clicked) {
@@ -11648,7 +12482,10 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
     while (true) {
       const i = _tmp;
       if (i < node_count) {
-        if (_M0IPC16option6OptionPB2Eq5equalGsE(_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(flat_nodes, i).node.id, cur_selected)) {
+        if (i < 0 || i >= flat_nodes.len) {
+          $panic();
+        }
+        if (_M0IPC16option6OptionPB2Eq5equalGsE(flat_nodes.buf[i].node.id, cur_selected)) {
           sel_idx = i;
           break;
         }
@@ -11661,11 +12498,18 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 8)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 8);
       if (sel_idx > 0) {
-        cur_selected = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(flat_nodes, sel_idx - 1 | 0).node.id;
+        const _bind$2 = sel_idx - 1 | 0;
+        if (_bind$2 < 0 || _bind$2 >= flat_nodes.len) {
+          $panic();
+        }
+        cur_selected = flat_nodes.buf[_bind$2].node.id;
         clicked_id = cur_selected;
       } else {
         if (sel_idx === -1) {
-          cur_selected = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(flat_nodes, 0).node.id;
+          if (0 >= flat_nodes.len) {
+            $panic();
+          }
+          cur_selected = flat_nodes.buf[0].node.id;
           clicked_id = cur_selected;
         }
       }
@@ -11673,11 +12517,18 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 9)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 9);
       if (sel_idx >= 0 && sel_idx < (node_count - 1 | 0)) {
-        cur_selected = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(flat_nodes, sel_idx + 1 | 0).node.id;
+        const _bind$2 = sel_idx + 1 | 0;
+        if (_bind$2 < 0 || _bind$2 >= flat_nodes.len) {
+          $panic();
+        }
+        cur_selected = flat_nodes.buf[_bind$2].node.id;
         clicked_id = cur_selected;
       } else {
         if (sel_idx === -1) {
-          cur_selected = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(flat_nodes, 0).node.id;
+          if (0 >= flat_nodes.len) {
+            $panic();
+          }
+          cur_selected = flat_nodes.buf[0].node.id;
           clicked_id = cur_selected;
         }
       }
@@ -11685,9 +12536,13 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 7)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 7);
       if (sel_idx >= 0) {
-        const flat = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(flat_nodes, sel_idx);
+        const _bind$2 = sel_idx;
+        if (_bind$2 < 0 || _bind$2 >= flat_nodes.len) {
+          $panic();
+        }
+        const flat = flat_nodes.buf[_bind$2];
         if (flat.has_children && !flat.is_expanded) {
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(next_expanded, flat.node.id);
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(next_expanded, flat.node.id);
           toggled_id = flat.node.id;
         }
       }
@@ -11695,14 +12550,21 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 6)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 6);
       if (sel_idx >= 0) {
-        const flat = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(flat_nodes, sel_idx);
+        const _bind$2 = sel_idx;
+        if (_bind$2 < 0 || _bind$2 >= flat_nodes.len) {
+          $panic();
+        }
+        const flat = flat_nodes.buf[_bind$2];
         if (flat.has_children && flat.is_expanded) {
           let idx_to_remove = -1;
           let _tmp$2 = 0;
           while (true) {
             const i = _tmp$2;
-            if (i < next_expanded.length) {
-              if (_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(next_expanded, i) === flat.node.id) {
+            if (i < next_expanded.len) {
+              if (i < 0 || i >= next_expanded.len) {
+                $panic();
+              }
+              if (next_expanded.buf[i] === flat.node.id) {
                 idx_to_remove = i;
                 break;
               }
@@ -11717,10 +12579,10 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
             toggled_id = flat.node.id;
           }
         } else {
-          const _bind$2 = flat.parent_id;
-          if (_bind$2 === undefined) {
+          const _bind$3 = flat.parent_id;
+          if (_bind$3 === undefined) {
           } else {
-            const _Some = _bind$2;
+            const _Some = _bind$3;
             const _p_id = _Some;
             cur_selected = _p_id;
             clicked_id = _p_id;
@@ -11740,7 +12602,10 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
       while (true) {
         const i = _tmp$2;
         if (i < node_count) {
-          if (_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(flat_nodes, i).node.id === _sel_id) {
+          if (i < 0 || i >= flat_nodes.len) {
+            $panic();
+          }
+          if (flat_nodes.buf[i].node.id === _sel_id) {
             idx = i;
             break;
           }
@@ -11779,7 +12644,10 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
   while (true) {
     const i = _tmp;
     if (i < node_count) {
-      const flat = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(flat_nodes, i);
+      if (i < 0 || i >= flat_nodes.len) {
+        $panic();
+      }
+      const flat = flat_nodes.buf[i];
       const node = flat.node;
       const row_y = _rect.y + 2 * scale + (i + 0) * eff_row_h - scroll_y;
       const is_in_view = row_y + eff_row_h >= _rect.y && row_y <= _rect.y + _rect.h;
@@ -11790,7 +12658,8 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
       const chevron_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(chevron_x, row_y, 16 * scale, eff_row_h);
       const is_chevron_hovered = flat.has_children && _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, chevron_rect);
       if (is_row_hovered || is_chevron_hovered) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+        const _p = "pointer";
+        ctx.cursor_icon = _p;
       }
       if (ctx.input.mouse_pressed) {
         if (is_chevron_hovered) {
@@ -11799,8 +12668,11 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
             let _tmp$2 = 0;
             while (true) {
               const j = _tmp$2;
-              if (j < next_expanded.length) {
-                if (_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(next_expanded, j) === node.id) {
+              if (j < next_expanded.len) {
+                if (j < 0 || j >= next_expanded.len) {
+                  $panic();
+                }
+                if (next_expanded.buf[j] === node.id) {
                   found = j;
                   break;
                 }
@@ -11814,7 +12686,7 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
               _M0MPC15array5Array6removeGsE(next_expanded, found);
             }
           } else {
-            _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(next_expanded, node.id);
+            _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(next_expanded, node.id);
           }
           toggled_id = node.id;
         } else {
@@ -11919,7 +12791,8 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
       _tmp$2 = _tmp$3;
     }
     if (_tmp$2) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p = "pointer";
+      ctx.cursor_icon = _p;
     }
     if ((is_tb_hovered || is_tk_hovered) && ctx.input.mouse_pressed) {
       _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, thumb_id);
@@ -11943,7 +12816,7 @@ function _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ctx, id
         _M0MP49LING7167111moon_2degui3src4core9UIContext19set__scroll__offset(ctx, scroll_id, scroll_y);
       }
       if (ctx.input.mouse_released) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       }
     }
     const active_thumb_y = sb_track_y + (max_scroll > 0 ? scroll_y / max_scroll * usable_h : 0);
@@ -11970,7 +12843,7 @@ function _M0MP49LING7167111moon_2degui3src9composite11TableColumn11new_2einner(i
 }
 function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt, size, columns, row_count, render_cell, row_height, header_height, selected_row, sort_column, sort_direction) {
   const scale = ctx.style.scale;
-  const t_style = _M0MP49LING7167111moon_2degui3src9composite10TableStyle7defaultN6recordS3585;
+  const t_style = _M0MP49LING7167111moon_2degui3src9composite10TableStyle7defaultN6recordS5217;
   const eff_row_h = row_height > 0 ? row_height : t_style.row_h * scale;
   const eff_header_h = header_height > 0 ? header_height : t_style.header_h * scale;
   const table_radius = t_style.radius * scale;
@@ -11994,12 +12867,13 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), header_bottom_fill, _M0MP49LING7167111moon_2degui3src5color5Color10bg__subtle(), 0);
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(_table_rect.x, _table_rect.y + eff_header_h), _M0MP49LING7167111moon_2degui3src4math4Vec23new(_table_rect.x + _table_rect.w, _table_rect.y + eff_header_h), _M0MP49LING7167111moon_2degui3src5color5Color15border__default(), 1);
   let total_cols_w = 0;
-  const _bind$2 = columns.length;
+  const _bind$2 = columns.len;
+  const _bind$3 = columns.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const col = columns[_];
+      const col = _bind$3[_];
       total_cols_w = total_cols_w + col.width;
       _tmp = _ + 1 | 0;
       continue;
@@ -12050,12 +12924,15 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext10push__clip(ctx, header_rect);
   let current_x = _table_rect.x - scroll_x;
-  const total_cols = columns.length;
+  const total_cols = columns.len;
   let _tmp$2 = 0;
   while (true) {
     const c = _tmp$2;
     if (c < total_cols) {
-      const col = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(columns, c);
+      if (c < 0 || c >= columns.len) {
+        $panic();
+      }
+      const col = columns.buf[c];
       const col_w = col.width;
       const col_header_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(current_x, _table_rect.y, col_w, eff_header_h);
       const handle_w = 8 * scale;
@@ -12063,14 +12940,16 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
       const handle_id = _M0MP49LING7167111moon_2degui3src4core7IdStack10derive__id(ctx.id_stack, `table_col_handle::${id_salt}::${col.id}`);
       const handle_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, handle_rect);
       if (handle_hovered) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "col-resize");
+        const _p = "col-resize";
+        ctx.cursor_icon = _p;
       }
       if (handle_hovered && ctx.input.mouse_pressed) {
         _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, handle_id);
       }
       const _p = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
       if (BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, handle_id.val)) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "col-resize");
+        const _p$2 = "col-resize";
+        ctx.cursor_icon = _p$2;
         _M0MP49LING7167111moon_2degui3src4core9UIContext26set__wants__capture__mouse(ctx, true);
         if (ctx.input.mouse_down) {
           const mouse_delta = ctx.input.mouse_pos.x - current_x;
@@ -12078,7 +12957,7 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
           col.width = clamped_w;
         }
         if (ctx.input.mouse_released) {
-          _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+          _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
         }
       }
       let is_header_hovered;
@@ -12087,7 +12966,7 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
         if (!handle_hovered) {
           let _tmp$4;
           const _p$2 = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
-          if (BigInt.asUintN(64, _p$2.val) === BigInt.asUintN(64, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579.val)) {
+          if (BigInt.asUintN(64, _p$2.val) === BigInt.asUintN(64, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723.val)) {
             _tmp$4 = true;
           } else {
             const _p$3 = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
@@ -12102,12 +12981,13 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
         is_header_hovered = false;
       }
       if (is_header_hovered && col.sortable) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+        const _p$2 = "pointer";
+        ctx.cursor_icon = _p$2;
         if (ctx.input.mouse_pressed) {
           if (active_sort_col === col.id) {
-            const _bind$3 = active_sort_dir;
+            const _bind$4 = active_sort_dir;
             let _tmp$3;
-            switch (_bind$3) {
+            switch (_bind$4) {
               case 0: {
                 _tmp$3 = 1;
                 break;
@@ -12133,9 +13013,9 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
       const title_color = active_sort_col === col.id ? _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary() : is_header_hovered ? _M0MP49LING7167111moon_2degui3src5color5Color12text__strong() : _M0MP49LING7167111moon_2degui3src5color5Color15text__secondary();
       _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), title_pos, col.title, font_sz, title_color, "", 500);
       if (active_sort_col === col.id) {
-        const _bind$3 = active_sort_dir;
+        const _bind$4 = active_sort_dir;
         let arrow_str;
-        switch (_bind$3) {
+        switch (_bind$4) {
           case 0: {
             arrow_str = "^";
             break;
@@ -12245,7 +13125,7 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
         if (ctx.input.mouse_pressed) {
           let _tmp$5;
           const _p = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
-          if (BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579.val)) {
+          if (BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723.val)) {
             _tmp$5 = true;
           } else {
             const _p$2 = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
@@ -12280,7 +13160,10 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
       while (true) {
         const c = _tmp$4;
         if (c < total_cols) {
-          const col = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(columns, c);
+          if (c < 0 || c >= columns.len) {
+            $panic();
+          }
+          const col = columns.buf[c];
           const cell_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(cell_x, row_y, col.width, eff_row_h);
           const prev_cursor = _M0MP49LING7167111moon_2degui3src4core9UIContext6cursor(ctx);
           const prev_avail = _M0MP49LING7167111moon_2degui3src4core9UIContext16available__width(ctx);
@@ -12327,7 +13210,8 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
     }
     const _p = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
     if (BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, v_thumb_id.val)) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p$2 = "pointer";
+      ctx.cursor_icon = _p$2;
       _M0MP49LING7167111moon_2degui3src4core9UIContext26set__wants__capture__mouse(ctx, true);
       const grab_offset = _M0MP49LING7167111moon_2degui3src4core6Memory32get__double__or__default_2einner(ctx.memory, container_id, thumb_h * 0.5, "v_grab_offset");
       const target_thumb_y = ctx.input.mouse_pos.y - grab_offset;
@@ -12336,7 +13220,7 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
       scroll_y = clamped_pct * max_scroll;
       _M0MP49LING7167111moon_2degui3src4core9UIContext19set__scroll__offset(ctx, body_container_id, scroll_y);
       if (ctx.input.mouse_released) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       }
     }
     const scroll_pct = max_scroll > 0.0001 ? scroll_y / max_scroll : 0;
@@ -12350,7 +13234,8 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
       is_bar_hovered = BigInt.asUintN(64, _p$2.val) === BigInt.asUintN(64, v_thumb_id.val);
     }
     if (is_bar_hovered) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p$2 = "pointer";
+      ctx.cursor_icon = _p$2;
     }
     const thumb_color = is_bar_hovered ? _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary() : _M0MP49LING7167111moon_2degui3src5color5Color13border__muted();
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), thumb_rect, thumb_color, 3 * scale);
@@ -12377,7 +13262,8 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
     }
     const _p = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
     if (BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, h_thumb_id.val)) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p$2 = "pointer";
+      ctx.cursor_icon = _p$2;
       _M0MP49LING7167111moon_2degui3src4core9UIContext26set__wants__capture__mouse(ctx, true);
       const grab_offset = _M0MP49LING7167111moon_2degui3src4core6Memory32get__double__or__default_2einner(ctx.memory, container_id, thumb_w * 0.5, "h_grab_offset");
       const target_thumb_x = ctx.input.mouse_pos.x - grab_offset;
@@ -12386,7 +13272,7 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
       scroll_x = clamped_pct * max_scroll_x;
       _M0MP49LING7167111moon_2degui3src4core6Memory19set__double_2einner(ctx.memory, container_id, scroll_x, "scroll_x", 0);
       if (ctx.input.mouse_released) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       }
     }
     const scroll_pct_x = max_scroll_x > 0.0001 ? scroll_x / max_scroll_x : 0;
@@ -12400,7 +13286,8 @@ function _M0FP49LING7167111moon_2degui3src9composite13table_2einner(ctx, id_salt
       is_bar_hovered = BigInt.asUintN(64, _p$2.val) === BigInt.asUintN(64, h_thumb_id.val);
     }
     if (is_bar_hovered) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+      const _p$2 = "pointer";
+      ctx.cursor_icon = _p$2;
     }
     const thumb_color = is_bar_hovered ? _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary() : _M0MP49LING7167111moon_2degui3src5color5Color13border__muted();
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), thumb_rect_x, thumb_color, 3 * scale);
@@ -12413,7 +13300,7 @@ function _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(ctx, id_
   const _rect = _bind._1;
   const _resp = _bind._2;
   _M0MP49LING7167111moon_2degui3src4core9UIContext7pop__id(ctx);
-  const count = values.length;
+  const count = values.len;
   const scale = ctx.style.scale;
   const radius = ctx.style.radius_sm * scale;
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _rect, _M0MP49LING7167111moon_2degui3src5color5Color15sparkline__wash(), radius);
@@ -12429,14 +13316,21 @@ function _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(ctx, id_
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(_rect.x + 4, mid_y), _M0MP49LING7167111moon_2degui3src4math4Vec23new(_rect.x + 4 + plot_w, mid_y), color, 1.5);
     return { _0: undefined, _1: _resp };
   }
-  let min_val = _M0MPC15array5Array2atGdE(values, 0);
-  let max_val = _M0MPC15array5Array2atGdE(values, 0);
-  const _bind$2 = values.length;
+  if (0 >= values.len) {
+    $panic();
+  }
+  let min_val = values.buf[0];
+  if (0 >= values.len) {
+    $panic();
+  }
+  let max_val = values.buf[0];
+  const _bind$2 = values.len;
+  const _bind$3 = values.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const v = values[_];
+      const v = _bind$3[_];
       if (v < min_val) {
         min_val = v;
       }
@@ -12451,7 +13345,7 @@ function _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(ctx, id_
   }
   const delta = max_val - min_val;
   const is_flat = delta < 1e-005;
-  const points = [];
+  const points = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4math4Vec2E([], 0);
   const denom = (count - 1 | 0) + 0;
   let _tmp$2 = 0;
   while (true) {
@@ -12462,10 +13356,13 @@ function _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(ctx, id_
       if (is_flat) {
         py = _rect.y + 4 + plot_h * 0.5;
       } else {
-        const norm = (_M0MPC15array5Array2atGdE(values, i) - min_val) / delta;
+        if (i < 0 || i >= values.len) {
+          $panic();
+        }
+        const norm = (values.buf[i] - min_val) / delta;
         py = _rect.y + 4 + (1 - norm) * plot_h;
       }
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(points, _M0MP49LING7167111moon_2degui3src4math4Vec23new(px, py));
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(points, _M0MP49LING7167111moon_2degui3src4math4Vec23new(px, py));
       _tmp$2 = i + 1 | 0;
       continue;
     } else {
@@ -12478,8 +13375,15 @@ function _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(ctx, id_
     while (true) {
       const i = _tmp$3;
       if (i < (count - 1 | 0)) {
-        const p1 = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(points, i);
-        const p2 = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(points, i + 1 | 0);
+        if (i < 0 || i >= points.len) {
+          $panic();
+        }
+        const p1 = points.buf[i];
+        const _bind$4 = i + 1 | 0;
+        if (_bind$4 < 0 || _bind$4 >= points.len) {
+          $panic();
+        }
+        const p2 = points.buf[_bind$4];
         const slice_w = p2.x - p1.x;
         const avg_y = (p1.y + p2.y) * 0.5;
         const slice_h = base_y - avg_y;
@@ -12497,7 +13401,16 @@ function _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(ctx, id_
   while (true) {
     const i = _tmp$3;
     if (i < (count - 1 | 0)) {
-      _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(points, i), _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(points, i + 1 | 0), color, 1.8);
+      const _tmp$4 = _M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx);
+      if (i < 0 || i >= points.len) {
+        $panic();
+      }
+      const _tmp$5 = points.buf[i];
+      const _bind$4 = i + 1 | 0;
+      if (_bind$4 < 0 || _bind$4 >= points.len) {
+        $panic();
+      }
+      _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(_tmp$4, _tmp$5, points.buf[_bind$4], color, 1.8);
       _tmp$3 = i + 1 | 0;
       continue;
     } else {
@@ -12506,12 +13419,16 @@ function _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(ctx, id_
   }
   let hovered_idx = undefined;
   if (show_hover && _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, _rect)) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
     const mouse_rel = (ctx.input.mouse_pos.x - (_rect.x + 4)) / plot_w;
     const raw_idx = _M0MPC16double6Double7to__int(mouse_rel * denom + 0.5);
     const snapped_idx = raw_idx < 0 ? 0 : raw_idx >= count ? count - 1 | 0 : raw_idx;
     hovered_idx = snapped_idx;
-    const pt = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(points, snapped_idx);
+    if (snapped_idx < 0 || snapped_idx >= points.len) {
+      $panic();
+    }
+    const pt = points.buf[snapped_idx];
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(pt.x, _rect.y + 4), _M0MP49LING7167111moon_2degui3src4math4Vec23new(pt.x, base_y), _M0MP49LING7167111moon_2degui3src5color5Color15guideline__wash(color), 1);
     _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), pt, 4 * scale, color);
     _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), pt, 2 * scale, _M0MP49LING7167111moon_2degui3src5color5Color10bg__window());
@@ -12550,7 +13467,7 @@ function _M0MP49LING7167111moon_2degui3src9composite8TextSpan4link(text, url) {
   return new _M0TP49LING7167111moon_2degui3src9composite8TextSpan(text, new _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Link(url));
 }
 function _M0FP49LING7167111moon_2degui3src9composite20tokenize__text__span(span) {
-  const tokens = [];
+  const tokens = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite9RichTokenE([], 0);
   const text = span.text;
   const len = text.length;
   let i = 0;
@@ -12560,17 +13477,24 @@ function _M0FP49LING7167111moon_2degui3src9composite20tokenize__text__span(span)
       const ch = _tmp >>> 0 < text.length ? text.charCodeAt(_tmp) : $oob();
       const code = ch;
       if (code === 32 || (code === 9 || code === 10)) {
-        if (tokens.length > 0) {
-          const last_idx = tokens.length - 1 | 0;
-          const last = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(tokens, last_idx);
-          _M0MPC15array5Array3setGmE(tokens, last_idx, new _M0TP49LING7167111moon_2degui3src9composite9RichToken(last.text, last.kind, last.is_cjk, true));
+        if (tokens.len > 0) {
+          const last_idx = tokens.len - 1 | 0;
+          if (last_idx < 0 || last_idx >= tokens.len) {
+            $panic();
+          }
+          const last = tokens.buf[last_idx];
+          const _bind = new _M0TP49LING7167111moon_2degui3src9composite9RichToken(last.text, last.kind, last.is_cjk, true);
+          if (last_idx < 0 || last_idx >= tokens.len) {
+            $panic();
+          }
+          tokens.buf[last_idx] = _bind;
         }
         i = i + 1 | 0;
       } else {
         if (_M0FP49LING7167111moon_2degui3src9composite13is__cjk__char(code)) {
           const char_end = _M0FP49LING7167111moon_2degui3src9composite20next__char__boundary(text, i);
           const char_str = _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, i, char_end);
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(tokens, new _M0TP49LING7167111moon_2degui3src9composite9RichToken(char_str, span.kind, true, false));
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(tokens, new _M0TP49LING7167111moon_2degui3src9composite9RichToken(char_str, span.kind, true, false));
           i = char_end;
         } else {
           const word_start = i;
@@ -12590,7 +13514,7 @@ function _M0FP49LING7167111moon_2degui3src9composite20tokenize__text__span(span)
           }
           const word_str = _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, word_start, i);
           if (word_str.length > 0) {
-            _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(tokens, new _M0TP49LING7167111moon_2degui3src9composite9RichToken(word_str, span.kind, false, false));
+            _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(tokens, new _M0TP49LING7167111moon_2degui3src9composite9RichToken(word_str, span.kind, false, false));
           }
         }
       }
@@ -12609,20 +13533,22 @@ function _M0FP49LING7167111moon_2degui3src9composite18rich__text_2einner(ctx, id
   let current_x = 0;
   let current_line = 0;
   let measured_max_w = 0;
-  const layout_items = [];
-  const _bind = spans.length;
+  const layout_items = new _M0TPB5ArrayGUsRP49LING7167111moon_2degui3src9composite12TextSpanKindRP49LING7167111moon_2degui3src4math4RectEE([], 0);
+  const _bind = spans.len;
+  const _bind$2 = spans.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const span = spans[_];
+      const span = _bind$2[_];
       const tokens = _M0FP49LING7167111moon_2degui3src9composite20tokenize__text__span(span);
-      const _bind$2 = tokens.length;
+      const _bind$3 = tokens.len;
+      const _bind$4 = tokens.buf;
       let _tmp$2 = 0;
       while (true) {
         const _$2 = _tmp$2;
-        if (_$2 < _bind$2) {
-          const token = tokens[_$2];
+        if (_$2 < _bind$3) {
+          const token = _bind$4[_$2];
           const sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, token.text, font_sz);
           const token_w = sz.x + (_M0IP49LING7167111moon_2degui3src9composite12TextSpanKindPB2Eq5equal(token.kind, _M0DTP49LING7167111moon_2degui3src9composite12TextSpanKind4Code__) ? 6 * ctx.style.scale : 0);
           const trailing_w = token.has_trailing_space ? space_w : 0;
@@ -12644,7 +13570,7 @@ function _M0FP49LING7167111moon_2degui3src9composite18rich__text_2einner(ctx, id
             current_x = 0;
           }
           const rel_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(current_x, (current_line + 0) * line_h, token_w, line_h);
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(layout_items, { _0: token.text, _1: token.kind, _2: rel_rect });
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(layout_items, { _0: token.text, _1: token.kind, _2: rel_rect });
           current_x = current_x + token_w + trailing_w;
           if (current_x > measured_max_w) {
             measured_max_w = current_x;
@@ -12664,18 +13590,21 @@ function _M0FP49LING7167111moon_2degui3src9composite18rich__text_2einner(ctx, id
   const total_h = ((current_line + 1 | 0) + 0) * line_h;
   const total_w = wrap_width > 0 ? wrap_width : measured_max_w;
   _M0MP49LING7167111moon_2degui3src4core9UIContext8push__id(ctx, id_salt);
-  const _bind$2 = _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(total_w, total_h));
-  const _id = _bind$2._0;
-  const _container_rect = _bind$2._1;
-  const _resp = _bind$2._2;
+  const _bind$3 = _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(total_w, total_h));
+  const _id = _bind$3._0;
+  const _container_rect = _bind$3._1;
+  const _resp = _bind$3._2;
   _M0MP49LING7167111moon_2degui3src4core9UIContext7pop__id(ctx);
-  const link_indices = [];
+  const link_indices = new _M0TPB5ArrayGiE([], 0);
   let _tmp$2 = 0;
   while (true) {
     const i = _tmp$2;
-    if (i < layout_items.length) {
-      const _bind$3 = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(layout_items, i);
-      const _kind = _bind$3._1;
+    if (i < layout_items.len) {
+      if (i < 0 || i >= layout_items.len) {
+        $panic();
+      }
+      const _bind$4 = layout_items.buf[i];
+      const _kind = _bind$4._1;
       if (_kind.$tag === 3) {
         _M0MPC15array5Array4pushGiE(link_indices, i);
       }
@@ -12685,22 +13614,22 @@ function _M0FP49LING7167111moon_2degui3src9composite18rich__text_2einner(ctx, id
       break;
     }
   }
-  if (link_indices.length > 0) {
+  if (link_indices.len > 0) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, _id);
   }
   const is_focused = _resp.has_focus || _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id);
   let clicked_url = undefined;
   let kb_link_idx = undefined;
-  if (is_focused && link_indices.length > 0) {
+  if (is_focused && link_indices.len > 0) {
     let cur = _M0MP49LING7167111moon_2degui3src4core6Memory29get__int__or__default_2einner(ctx.memory, _id, 0, "rich_text_kb");
-    if (cur >= link_indices.length) {
-      cur = link_indices.length - 1 | 0;
+    if (cur >= link_indices.len) {
+      cur = link_indices.len - 1 | 0;
     }
     if (cur < 0) {
       cur = 0;
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 7) || _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 9)) {
-      cur = (cur + 1 | 0) < link_indices.length ? cur + 1 | 0 : cur;
+      cur = (cur + 1 | 0) < link_indices.len ? cur + 1 | 0 : cur;
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 7);
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 9);
     }
@@ -12714,16 +13643,28 @@ function _M0FP49LING7167111moon_2degui3src9composite18rich__text_2einner(ctx, id
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 10);
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 11)) {
-      cur = link_indices.length - 1 | 0;
+      cur = link_indices.len - 1 | 0;
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 11);
     }
     _M0MP49LING7167111moon_2degui3src4core6Memory16set__int_2einner(ctx.memory, _id, cur, "rich_text_kb", 0);
-    kb_link_idx = _M0MPC15array5Array2atGiE(link_indices, cur);
+    const _bind$4 = cur;
+    if (_bind$4 < 0 || _bind$4 >= link_indices.len) {
+      $panic();
+    }
+    kb_link_idx = link_indices.buf[_bind$4];
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 2) || _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 5)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 2);
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 5);
-      const _bind$3 = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(layout_items, _M0MPC15array5Array2atGiE(link_indices, cur));
-      const _target_kind = _bind$3._1;
+      const _bind$5 = cur;
+      if (_bind$5 < 0 || _bind$5 >= link_indices.len) {
+        $panic();
+      }
+      const _bind$6 = link_indices.buf[_bind$5];
+      if (_bind$6 < 0 || _bind$6 >= layout_items.len) {
+        $panic();
+      }
+      const _bind$7 = layout_items.buf[_bind$6];
+      const _target_kind = _bind$7._1;
       if (_target_kind.$tag === 3) {
         const _Link = _target_kind;
         const _target_url = _Link._0;
@@ -12736,8 +13677,11 @@ function _M0FP49LING7167111moon_2degui3src9composite18rich__text_2einner(ctx, id
   let _tmp$3 = 0;
   while (true) {
     const i = _tmp$3;
-    if (i < layout_items.length) {
-      const item = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(layout_items, i);
+    if (i < layout_items.len) {
+      if (i < 0 || i >= layout_items.len) {
+        $panic();
+      }
+      const item = layout_items.buf[i];
       const _text = item._0;
       const _kind = item._1;
       const _rel = item._2;
@@ -12746,7 +13690,8 @@ function _M0FP49LING7167111moon_2degui3src9composite18rich__text_2einner(ctx, id
       if (is_hovered) {
         if (_kind.$tag === 3) {
         } else {
-          _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "text");
+          const _p = "text";
+          ctx.cursor_icon = _p;
         }
       }
       switch (_kind.$tag) {
@@ -12775,7 +13720,8 @@ function _M0FP49LING7167111moon_2degui3src9composite18rich__text_2einner(ctx, id
           const _url = _Link._0;
           const is_kb_focused = _M0IPC16option6OptionPB2Eq5equalGiE(kb_link_idx, i);
           if (is_hovered) {
-            _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+            const _p = "pointer";
+            ctx.cursor_icon = _p;
             if (ctx.input.mouse_pressed) {
               clicked_url = _url;
             }
@@ -12815,7 +13761,8 @@ function _M0FP49LING7167111moon_2degui3src9composite9hyperlink(ctx, text, _url) 
   const is_focused = _resp.has_focus || _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id);
   const is_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, _rect);
   if (is_hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
   }
   let clicked = is_hovered && ctx.input.mouse_pressed;
   if (is_focused) {
@@ -12855,13 +13802,7 @@ function _M0FP49LING7167111moon_2degui3src9composite18format__coord__val(v) {
   const int_val = _M0MPC16double6Double7to__int(rounded);
   return Math.abs(rounded - (int_val + 0)) < 0.01 ? _M0MPC13int3Int18to__string_2einner(int_val, 10) : String(rounded);
 }
-function _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS1385(_env, pt) {
-  const plot_bottom = _env._5;
-  const plot_rect = _env._4;
-  const span_x = _env._3;
-  const min_y = _env._2;
-  const min_x = _env._1;
-  const span_y = _env._0;
+function _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS5551(plot_rect, plot_bottom, min_x, min_y, span_x, span_y, pt) {
   const norm_x = (pt.x - min_x.val) / span_x;
   const norm_y = (pt.y - min_y.val) / span_y;
   const sx = plot_rect.x + norm_x * plot_rect.w;
@@ -12870,7 +13811,7 @@ function _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__
 }
 function _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ctx, id_salt, series, size, show_grid, show_crosshair, show_legend) {
   const scale = ctx.style.scale;
-  const p_style = _M0MP49LING7167111moon_2degui3src9composite9PlotStyle7defaultN6recordS3586;
+  const p_style = _M0MP49LING7167111moon_2degui3src9composite9PlotStyle7defaultN6recordS5536;
   const default_w = p_style.default_w * scale;
   const default_h = p_style.default_h * scale;
   let chosen_size;
@@ -12906,19 +13847,21 @@ function _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ctx, id_salt,
   const min_y = new _M0TPB8MutLocalGdE(0);
   let max_y = 1;
   let first = true;
-  const _bind$2 = series.length;
+  const _bind$2 = series.len;
+  const _bind$3 = series.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const s = series[_];
-      const _bind$3 = s.points;
-      const _bind$4 = _bind$3.length;
+      const s = _bind$3[_];
+      const _bind$4 = s.points;
+      const _bind$5 = _bind$4.len;
+      const _bind$6 = _bind$4.buf;
       let _tmp$2 = 0;
       while (true) {
         const _$2 = _tmp$2;
-        if (_$2 < _bind$4) {
-          const pt = _bind$3[_$2];
+        if (_$2 < _bind$5) {
+          const pt = _bind$6[_$2];
           if (first) {
             min_x.val = pt.x;
             max_x = pt.x;
@@ -12959,7 +13902,6 @@ function _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ctx, id_salt,
   }
   const span_x = max_x - min_x.val;
   const span_y = max_y - min_y.val;
-  const _env = { _0: span_y, _1: min_x, _2: min_y, _3: span_x, _4: plot_rect, _5: plot_bottom };
   if (show_grid) {
     let _tmp$2 = 0;
     while (true) {
@@ -12997,27 +13939,34 @@ function _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ctx, id_salt,
     }
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext10push__clip(ctx, plot_rect);
-  const _bind$3 = series.length;
+  const _bind$4 = series.len;
+  const _bind$5 = series.buf;
   let _tmp$2 = 0;
   while (true) {
     const _ = _tmp$2;
-    if (_ < _bind$3) {
-      const s = series[_];
+    if (_ < _bind$4) {
+      const s = _bind$5[_];
       _L: {
         const pts = s.points;
-        const count = pts.length;
+        const count = pts.len;
         if (count === 0) {
           break _L;
         }
-        const _bind$4 = s.kind;
-        switch (_bind$4) {
+        const _bind$6 = s.kind;
+        switch (_bind$6) {
           case 0: {
-            let prev_screen = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS1385(_env, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(pts, 0));
+            if (0 >= pts.len) {
+              $panic();
+            }
+            let prev_screen = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS5551(plot_rect, plot_bottom, min_x, min_y, span_x, span_y, pts.buf[0]);
             let _tmp$3 = 1;
             while (true) {
               const i = _tmp$3;
               if (i < count) {
-                const curr_screen = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS1385(_env, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(pts, i));
+                if (i < 0 || i >= pts.len) {
+                  $panic();
+                }
+                const curr_screen = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS5551(plot_rect, plot_bottom, min_x, min_y, span_x, span_y, pts.buf[i]);
                 _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), prev_screen, curr_screen, s.color, 2 * scale);
                 prev_screen = curr_screen;
                 _tmp$3 = i + 1 | 0;
@@ -13034,7 +13983,10 @@ function _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ctx, id_salt,
             while (true) {
               const i = _tmp$4;
               if (i < count) {
-                const pt_screen = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS1385(_env, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(pts, i));
+                if (i < 0 || i >= pts.len) {
+                  $panic();
+                }
+                const pt_screen = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS5551(plot_rect, plot_bottom, min_x, min_y, span_x, span_y, pts.buf[i]);
                 _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), pt_screen, r, s.color);
                 _tmp$4 = i + 1 | 0;
                 continue;
@@ -13045,12 +13997,18 @@ function _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ctx, id_salt,
             break;
           }
           default: {
-            let prev_screen$2 = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS1385(_env, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(pts, 0));
+            if (0 >= pts.len) {
+              $panic();
+            }
+            let prev_screen$2 = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS5551(plot_rect, plot_bottom, min_x, min_y, span_x, span_y, pts.buf[0]);
             let _tmp$5 = 1;
             while (true) {
               const i = _tmp$5;
               if (i < count) {
-                const curr_screen = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS1385(_env, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(pts, i));
+                if (i < 0 || i >= pts.len) {
+                  $panic();
+                }
+                const curr_screen = _M0FP49LING7167111moon_2degui3src9composite12plot_2einnerN21map__data__to__screenS5551(plot_rect, plot_bottom, min_x, min_y, span_x, span_y, pts.buf[i]);
                 const p_top = prev_screen$2.y < curr_screen.y ? prev_screen$2.y : curr_screen.y;
                 const seg_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(prev_screen$2.x, p_top, curr_screen.x - prev_screen$2.x, plot_bottom - p_top);
                 _M0MP49LING7167111moon_2degui3src4core7Painter21add__linear__gradient(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), seg_rect, _M0MP49LING7167111moon_2degui3src4math4Vec23new(seg_rect.x, seg_rect.y), _M0MP49LING7167111moon_2degui3src4math4Vec23new(seg_rect.x, seg_rect.y + seg_rect.h), _M0MP49LING7167111moon_2degui3src5color5Color11with__alpha(s.color, 100), _M0MP49LING7167111moon_2degui3src5color5Color11with__alpha(s.color, 15), 0);
@@ -13073,13 +14031,16 @@ function _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ctx, id_salt,
     }
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext9pop__clip(ctx);
-  if (show_legend && series.length > 0) {
+  if (show_legend && series.len > 0) {
     let leg_x = plot_right - 8 * scale;
-    let _tmp$3 = series.length - 1 | 0;
+    let _tmp$3 = series.len - 1 | 0;
     while (true) {
       const i = _tmp$3;
       if (i >= 0) {
-        const s = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(series, i);
+        if (i < 0 || i >= series.len) {
+          $panic();
+        }
+        const s = series.buf[i];
         const name_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, s.name, font_sz);
         const leg_w = name_sz.x + 16 * scale;
         leg_x = leg_x - leg_w;
@@ -13099,7 +14060,8 @@ function _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ctx, id_salt,
   const is_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, plot_rect);
   let hovered_coord = undefined;
   if (is_hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "crosshair");
+    const _p = "crosshair";
+    ctx.cursor_icon = _p;
   }
   if (is_hovered && show_crosshair) {
     hovered_coord = _M0MP49LING7167111moon_2degui3src4math4Vec23new(min_x.val + (mouse_pos.x - plot_rect.x) / plot_rect.w * span_x, min_y.val + (plot_bottom - mouse_pos.y) / plot_rect.h * span_y);
@@ -13146,7 +14108,7 @@ function _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ctx, id_salt,
 }
 function _M0FP49LING7167111moon_2degui3src9composite18bar__chart_2einner(ctx, id_salt, labels, values, size, bar_color) {
   const scale = ctx.style.scale;
-  const p_style = _M0MP49LING7167111moon_2degui3src9composite9PlotStyle7defaultN6recordS3586;
+  const p_style = _M0MP49LING7167111moon_2degui3src9composite9PlotStyle7defaultN6recordS5536;
   const default_w = p_style.bar_chart_default_w * scale;
   const default_h = p_style.bar_chart_default_h * scale;
   let chosen_size;
@@ -13170,7 +14132,7 @@ function _M0FP49LING7167111moon_2degui3src9composite18bar__chart_2einner(ctx, id
   const gap = p_style.bar_chart_gap * scale;
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _rect, _M0MP49LING7167111moon_2degui3src5color5Color11bg__surface(), radius);
   _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _rect, _M0MP49LING7167111moon_2degui3src5color5Color13border__muted(), 1, radius);
-  const count = values.length;
+  const count = values.len;
   if (count === 0) {
     return { _0: undefined, _1: _resp };
   }
@@ -13183,12 +14145,13 @@ function _M0FP49LING7167111moon_2degui3src9composite18bar__chart_2einner(ctx, id
   const plot_right = plot_rect.x + plot_rect.w;
   const plot_bottom = plot_rect.y + plot_rect.h;
   let max_val = 1;
-  const _bind$2 = values.length;
+  const _bind$2 = values.len;
+  const _bind$3 = values.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const v = values[_];
+      const v = _bind$3[_];
       if (v > max_val) {
         max_val = v;
       }
@@ -13222,7 +14185,10 @@ function _M0FP49LING7167111moon_2degui3src9composite18bar__chart_2einner(ctx, id
   while (true) {
     const i = _tmp$3;
     if (i < count) {
-      const val = _M0MPC15array5Array2atGdE(values, i);
+      if (i < 0 || i >= values.len) {
+        $panic();
+      }
+      const val = values.buf[i];
       const norm_val = max_val > 0 ? val / max_val : 0;
       const bar_h = norm_val * plot_rect.h;
       const bx = plot_rect.x + (i + 0) * (bar_w + gap);
@@ -13231,13 +14197,17 @@ function _M0FP49LING7167111moon_2degui3src9composite18bar__chart_2einner(ctx, id
       const is_bar_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, bar_rect);
       if (is_bar_hovered) {
         hovered_idx = i;
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+        const _p = "pointer";
+        ctx.cursor_icon = _p;
       }
       const col = is_bar_hovered ? _M0MP49LING7167111moon_2degui3src5color5Color13accent__hover() : bar_color;
       const bar_radius = ctx.style.radius_sm * scale;
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), bar_rect, col, bar_radius);
-      if (i < labels.length) {
-        const lbl = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(labels, i);
+      if (i < labels.len) {
+        if (i < 0 || i >= labels.len) {
+          $panic();
+        }
+        const lbl = labels.buf[i];
         const lbl_sz = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, lbl, font_sz);
         const lx = bx + (bar_w - lbl_sz.x) * 0.5;
         const ly = plot_bottom + 4 * scale;
@@ -13280,26 +14250,23 @@ function _M0MP49LING7167111moon_2degui3src9composite8NodePort5input(id, name, co
 function _M0MP49LING7167111moon_2degui3src9composite8NodePort6output(id, name, color) {
   return new _M0TP49LING7167111moon_2degui3src9composite8NodePort(id, name, 1, color);
 }
-function _M0MP49LING7167111moon_2degui3src9composite8NodeItem8set__pos(self, pos) {
-  self.pos = pos;
-}
 function _M0MP49LING7167111moon_2degui3src9composite8NodeItem11new_2einner(id, title, pos, inputs, outputs, accent_color, size) {
   return new _M0TP49LING7167111moon_2degui3src9composite8NodeItem(id, title, pos, size, inputs, outputs, accent_color);
 }
 function _M0MP49LING7167111moon_2degui3src9composite8NodeItem3new(id, title, pos, inputs$46$opt, outputs$46$opt, accent_color, size) {
   let inputs;
-  if (inputs$46$opt.$tag === 1) {
-    const _Some = inputs$46$opt;
-    inputs = _Some._0;
+  if (inputs$46$opt === undefined) {
+    inputs = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortE([], 0);
   } else {
-    inputs = [];
+    const _Some = inputs$46$opt;
+    inputs = _Some;
   }
   let outputs;
-  if (outputs$46$opt.$tag === 1) {
-    const _Some = outputs$46$opt;
-    outputs = _Some._0;
+  if (outputs$46$opt === undefined) {
+    outputs = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8NodePortE([], 0);
   } else {
-    outputs = [];
+    const _Some = outputs$46$opt;
+    outputs = _Some;
   }
   return _M0MP49LING7167111moon_2degui3src9composite8NodeItem11new_2einner(id, title, pos, inputs, outputs, accent_color, size);
 }
@@ -13314,33 +14281,35 @@ function _M0FP49LING7167111moon_2degui3src9composite33draw__cubic__bezier__wire_
   _M0MP49LING7167111moon_2degui3src4core7Painter18add__bezier__curve(painter, p0, p1, p2, p3, color, width);
 }
 function _M0FP49LING7167111moon_2degui3src9composite20find__port__position(canvas_min, nodes, node_id, port_id, style, scale) {
-  const _bind = nodes.length;
+  const _bind = nodes.len;
+  const _bind$2 = nodes.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const node = nodes[_];
+      const node = _bind$2[_];
       if (node.id === node_id) {
         const screen_x = canvas_min.x + node.pos.x;
         const screen_y = canvas_min.y + node.pos.y;
-        const _bind$2 = node.size;
+        const _bind$3 = node.size;
         let node_w;
-        if (_bind$2 === undefined) {
+        if (_bind$3 === undefined) {
           node_w = style.node_min_w * scale;
         } else {
-          const _Some = _bind$2;
+          const _Some = _bind$3;
           const _sz = _Some;
           node_w = _sz.x * scale;
         }
         const header_h = style.node_header_h * scale;
         const port_spacing = style.port_spacing * scale;
-        const _bind$3 = node.inputs;
-        const _bind$4 = _bind$3.length;
+        const _bind$4 = node.inputs;
+        const _bind$5 = _bind$4.len;
+        const _bind$6 = _bind$4.buf;
         let _tmp$2 = 0;
         while (true) {
           const i = _tmp$2;
-          if (i < _bind$4) {
-            const p = _bind$3[i];
+          if (i < _bind$5) {
+            const p = _bind$6[i];
             if (p.id === port_id) {
               const py = screen_y + header_h + 14 * scale + (i + 0) * port_spacing;
               return _M0MP49LING7167111moon_2degui3src4math4Vec23new(screen_x, py);
@@ -13351,13 +14320,14 @@ function _M0FP49LING7167111moon_2degui3src9composite20find__port__position(canva
             break;
           }
         }
-        const _bind$5 = node.outputs;
-        const _bind$6 = _bind$5.length;
+        const _bind$7 = node.outputs;
+        const _bind$8 = _bind$7.len;
+        const _bind$9 = _bind$7.buf;
         let _tmp$3 = 0;
         while (true) {
           const j = _tmp$3;
-          if (j < _bind$6) {
-            const p = _bind$5[j];
+          if (j < _bind$8) {
+            const p = _bind$9[j];
             if (p.id === port_id) {
               const py = screen_y + header_h + 14 * scale + (j + 0) * port_spacing;
               return _M0MP49LING7167111moon_2degui3src4math4Vec23new(screen_x + node_w, py);
@@ -13381,7 +14351,7 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
   const scale = ctx.style.scale;
   let style;
   if (custom_style === undefined) {
-    style = _M0MP49LING7167111moon_2degui3src9composite15NodeEditorStyle7defaultN6recordS3587;
+    style = _M0MP49LING7167111moon_2degui3src9composite15NodeEditorStyle7defaultN6recordS5744;
   } else {
     const _Some = custom_style;
     style = _Some;
@@ -13442,14 +14412,15 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
   const is_canvas_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, _canvas_rect);
   let new_conn = undefined;
   let changed = false;
-  const out_conns = [];
-  const _bind$2 = connections.length;
+  const out_conns = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite14NodeConnectionE([], 0);
+  const _bind$2 = connections.len;
+  const _bind$3 = connections.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind$2) {
-      const c = connections[_];
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(out_conns, c);
+      const c = _bind$3[_];
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(out_conns, c);
       _tmp = _ + 1 | 0;
       continue;
     } else {
@@ -13468,30 +14439,32 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
       _tmp$2 = false;
     }
     if (_tmp$2) {
-      const _bind$3 = nodes.length;
+      const _bind$4 = nodes.len;
+      const _bind$5 = nodes.buf;
       let _tmp$3 = 0;
       while (true) {
         const _ = _tmp$3;
-        if (_ < _bind$3) {
-          const node = nodes[_];
+        if (_ < _bind$4) {
+          const node = _bind$5[_];
           const _p$3 = node.id;
           const _p$4 = active_conn_node;
           if (!(_p$3 === _p$4)) {
             const screen_x = _canvas_rect.x + node.pos.x;
             const screen_y = _canvas_rect.y + node.pos.y;
-            const _bind$4 = node.inputs;
-            const _bind$5 = _bind$4.length;
+            const _bind$6 = node.inputs;
+            const _bind$7 = _bind$6.len;
+            const _bind$8 = _bind$6.buf;
             let _tmp$4 = 0;
             while (true) {
               const i = _tmp$4;
-              if (i < _bind$5) {
-                const in_port = _bind$4[i];
+              if (i < _bind$7) {
+                const in_port = _bind$8[i];
                 const py = screen_y + header_h + 14 * scale + (i + 0) * port_spacing;
                 const port_center = _M0MP49LING7167111moon_2degui3src4math4Vec23new(screen_x, py);
                 const dist = Math.abs(mouse_pos.x - port_center.x) + Math.abs(mouse_pos.y - port_center.y);
                 if (dist <= port_r * 2.5 + 4 * scale) {
                   const conn = _M0MP49LING7167111moon_2degui3src9composite14NodeConnection3new(active_conn_node, active_conn_port, node.id, in_port.id);
-                  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(out_conns, conn);
+                  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(out_conns, conn);
                   new_conn = conn;
                   changed = true;
                 }
@@ -13531,12 +14504,13 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
   if (_tmp$2) {
     const anchor_x = _M0MP49LING7167111moon_2degui3src4core6Memory32get__double__or__default_2einner(ctx.memory, _canvas_id, 0, "drag_anchor_x");
     const anchor_y = _M0MP49LING7167111moon_2degui3src4core6Memory32get__double__or__default_2einner(ctx.memory, _canvas_id, 0, "drag_anchor_y");
-    const _bind$3 = nodes.length;
+    const _bind$4 = nodes.len;
+    const _bind$5 = nodes.buf;
     let _tmp$3 = 0;
     while (true) {
       const _ = _tmp$3;
-      if (_ < _bind$3) {
-        const node = nodes[_];
+      if (_ < _bind$4) {
+        const node = _bind$5[_];
         if (node.id === active_drag_node) {
           const new_x = mouse_pos.x - _canvas_rect.x - anchor_x;
           const new_y = mouse_pos.y - _canvas_rect.y - anchor_y;
@@ -13544,7 +14518,8 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
             node.pos = _M0MP49LING7167111moon_2degui3src4math4Vec23new(new_x, new_y);
             changed = true;
           }
-          _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "move");
+          const _p = "move";
+          ctx.cursor_icon = _p;
         }
         _tmp$3 = _ + 1 | 0;
         continue;
@@ -13555,33 +14530,35 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
   }
   if (is_canvas_hovered && (mouse_pressed && (active_drag_node === "" && active_conn_node === ""))) {
     let handled = false;
-    const _bind$3 = nodes.length;
+    const _bind$4 = nodes.len;
+    const _bind$5 = nodes.buf;
     let _tmp$3 = 0;
     while (true) {
       const _ = _tmp$3;
-      if (_ < _bind$3) {
-        const node = nodes[_];
+      if (_ < _bind$4) {
+        const node = _bind$5[_];
         if (handled) {
           break;
         }
         const screen_x = _canvas_rect.x + node.pos.x;
         const screen_y = _canvas_rect.y + node.pos.y;
-        const _bind$4 = node.size;
+        const _bind$6 = node.size;
         let node_w;
-        if (_bind$4 === undefined) {
+        if (_bind$6 === undefined) {
           node_w = node_min_w;
         } else {
-          const _Some = _bind$4;
+          const _Some = _bind$6;
           const _sz = _Some;
           node_w = _sz.x * scale;
         }
-        const _bind$5 = node.outputs;
-        const _bind$6 = _bind$5.length;
+        const _bind$7 = node.outputs;
+        const _bind$8 = _bind$7.len;
+        const _bind$9 = _bind$7.buf;
         let _tmp$4 = 0;
         while (true) {
           const j = _tmp$4;
-          if (j < _bind$6) {
-            const out_port = _bind$5[j];
+          if (j < _bind$8) {
+            const out_port = _bind$9[j];
             const py = screen_y + header_h + 14 * scale + (j + 0) * port_spacing;
             const port_center = _M0MP49LING7167111moon_2degui3src4math4Vec23new(screen_x + node_w, py);
             const dist = Math.abs(mouse_pos.x - port_center.x) + Math.abs(mouse_pos.y - port_center.y);
@@ -13606,30 +14583,33 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
       }
     }
     if (!handled) {
-      let _tmp$4 = nodes.length - 1 | 0;
+      let _tmp$4 = nodes.len - 1 | 0;
       while (true) {
         const k = _tmp$4;
         if (k >= 0) {
-          const node = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(nodes, k);
+          if (k < 0 || k >= nodes.len) {
+            $panic();
+          }
+          const node = nodes.buf[k];
           const screen_x = _canvas_rect.x + node.pos.x;
           const screen_y = _canvas_rect.y + node.pos.y;
-          const _bind$4 = node.size;
+          const _bind$6 = node.size;
           let node_w;
-          if (_bind$4 === undefined) {
+          if (_bind$6 === undefined) {
             node_w = node_min_w;
           } else {
-            const _Some = _bind$4;
+            const _Some = _bind$6;
             const _sz = _Some;
             node_w = _sz.x * scale;
           }
-          const max_ports = node.inputs.length > node.outputs.length ? node.inputs.length : node.outputs.length;
+          const max_ports = node.inputs.len > node.outputs.len ? node.inputs.len : node.outputs.len;
           const body_h = ((max_ports + 0) * style.port_spacing + 16) * scale;
-          const _bind$5 = node.size;
+          const _bind$7 = node.size;
           let total_h;
-          if (_bind$5 === undefined) {
+          if (_bind$7 === undefined) {
             total_h = header_h + body_h;
           } else {
-            const _Some = _bind$5;
+            const _Some = _bind$7;
             const _sz = _Some;
             total_h = _sz.y * scale;
           }
@@ -13653,12 +14633,13 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
     }
   }
   const canvas_min = _M0MP49LING7167111moon_2degui3src4math4Rect3min(_canvas_rect);
-  const _bind$3 = out_conns.length;
+  const _bind$4 = out_conns.len;
+  const _bind$5 = out_conns.buf;
   let _tmp$3 = 0;
   while (true) {
     const _ = _tmp$3;
-    if (_ < _bind$3) {
-      const conn = out_conns[_];
+    if (_ < _bind$4) {
+      const conn = _bind$5[_];
       const p_start = _M0FP49LING7167111moon_2degui3src9composite20find__port__position(canvas_min, nodes, conn.from_node, conn.from_port, style, scale);
       const p_end = _M0FP49LING7167111moon_2degui3src9composite20find__port__position(canvas_min, nodes, conn.to_node, conn.to_port, style, scale);
       if (p_start === undefined) {
@@ -13695,34 +14676,36 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
       const _Some = p_start;
       const _p0 = _Some;
       _M0FP49LING7167111moon_2degui3src9composite33draw__cubic__bezier__wire_2einner(painter, _p0, mouse_pos, _M0MP49LING7167111moon_2degui3src5color5Color13accent__hover(), wire_width + 0.5, 16);
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "crosshair");
+      const _p$3 = "crosshair";
+      ctx.cursor_icon = _p$3;
     }
   }
-  const _bind$4 = nodes.length;
+  const _bind$6 = nodes.len;
+  const _bind$7 = nodes.buf;
   let _tmp$5 = 0;
   while (true) {
     const _ = _tmp$5;
-    if (_ < _bind$4) {
-      const node = nodes[_];
+    if (_ < _bind$6) {
+      const node = _bind$7[_];
       const screen_x = _canvas_rect.x + node.pos.x;
       const screen_y = _canvas_rect.y + node.pos.y;
-      const _bind$5 = node.size;
+      const _bind$8 = node.size;
       let node_w;
-      if (_bind$5 === undefined) {
+      if (_bind$8 === undefined) {
         node_w = node_min_w;
       } else {
-        const _Some = _bind$5;
+        const _Some = _bind$8;
         const _sz = _Some;
         node_w = _sz.x * scale;
       }
-      const max_ports = node.inputs.length > node.outputs.length ? node.inputs.length : node.outputs.length;
+      const max_ports = node.inputs.len > node.outputs.len ? node.inputs.len : node.outputs.len;
       const body_h = ((max_ports + 0) * style.port_spacing + 16) * scale;
-      const _bind$6 = node.size;
+      const _bind$9 = node.size;
       let total_h;
-      if (_bind$6 === undefined) {
+      if (_bind$9 === undefined) {
         total_h = header_h + body_h;
       } else {
-        const _Some = _bind$6;
+        const _Some = _bind$9;
         const _sz = _Some;
         total_h = _sz.y * scale;
       }
@@ -13730,12 +14713,12 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
       const header_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(screen_x, screen_y, node_w, header_h);
       const is_selected = cur_selected_node === node.id;
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, node_rect, _M0MP49LING7167111moon_2degui3src5color5Color10bg__window(), card_radius);
-      const _bind$7 = node.accent_color;
+      const _bind$10 = node.accent_color;
       let header_color;
-      if (_bind$7 === undefined) {
+      if (_bind$10 === undefined) {
         header_color = _M0MP49LING7167111moon_2degui3src5color5Color11bg__surface();
       } else {
-        const _Some = _bind$7;
+        const _Some = _bind$10;
         header_color = _Some;
       }
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, header_rect, header_color, card_radius);
@@ -13754,33 +14737,36 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
         }
       }
       _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(painter, node_rect, border_col, stroke_w, card_radius);
-      const _bind$8 = node.accent_color;
-      const title_color = _bind$8 === undefined ? _M0MP49LING7167111moon_2degui3src5color5Color12text__strong() : _M0MP49LING7167111moon_2degui3src5color5Color13text__inverse();
+      const _bind$11 = node.accent_color;
+      const title_color = _bind$11 === undefined ? _M0MP49LING7167111moon_2degui3src5color5Color12text__strong() : _M0MP49LING7167111moon_2degui3src5color5Color13text__inverse();
       const title_pos = _M0MP49LING7167111moon_2degui3src4math4Vec23new(screen_x + 10 * scale, screen_y + (header_h - font_title) * 0.5);
       _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(painter, title_pos, node.title, font_title, title_color, "", 500);
       if (is_canvas_hovered && _M0MP49LING7167111moon_2degui3src4math4Rect8contains(header_rect, mouse_pos)) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "move");
+        const _p$3 = "move";
+        ctx.cursor_icon = _p$3;
       }
-      const _bind$9 = node.inputs;
-      const _bind$10 = _bind$9.length;
+      const _bind$12 = node.inputs;
+      const _bind$13 = _bind$12.len;
+      const _bind$14 = _bind$12.buf;
       let _tmp$6 = 0;
       while (true) {
         const i = _tmp$6;
-        if (i < _bind$10) {
-          const in_port = _bind$9[i];
+        if (i < _bind$13) {
+          const in_port = _bind$14[i];
           const py = screen_y + header_h + 14 * scale + (i + 0) * port_spacing;
           const port_center = _M0MP49LING7167111moon_2degui3src4math4Vec23new(screen_x, py);
-          const _bind$11 = in_port.color;
+          const _bind$15 = in_port.color;
           let p_col;
-          if (_bind$11 === undefined) {
+          if (_bind$15 === undefined) {
             p_col = _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary();
           } else {
-            const _Some = _bind$11;
+            const _Some = _bind$15;
             p_col = _Some;
           }
           const is_port_hovered = is_canvas_hovered && (Math.abs(mouse_pos.x - port_center.x) <= port_r * 2 && Math.abs(mouse_pos.y - port_center.y) <= port_r * 2);
           if (is_port_hovered) {
-            _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "crosshair");
+            const _p$3 = "crosshair";
+            ctx.cursor_icon = _p$3;
             _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(painter, port_center, port_r + 2 * scale, p_col);
           } else {
             _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(painter, port_center, port_r, p_col);
@@ -13794,26 +14780,28 @@ function _M0FP49LING7167111moon_2degui3src9composite20node__editor_2einner(ctx, 
           break;
         }
       }
-      const _bind$11 = node.outputs;
-      const _bind$12 = _bind$11.length;
+      const _bind$15 = node.outputs;
+      const _bind$16 = _bind$15.len;
+      const _bind$17 = _bind$15.buf;
       let _tmp$7 = 0;
       while (true) {
         const j = _tmp$7;
-        if (j < _bind$12) {
-          const out_port = _bind$11[j];
+        if (j < _bind$16) {
+          const out_port = _bind$17[j];
           const py = screen_y + header_h + 14 * scale + (j + 0) * port_spacing;
           const port_center = _M0MP49LING7167111moon_2degui3src4math4Vec23new(screen_x + node_w, py);
-          const _bind$13 = out_port.color;
+          const _bind$18 = out_port.color;
           let p_col;
-          if (_bind$13 === undefined) {
+          if (_bind$18 === undefined) {
             p_col = _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary();
           } else {
-            const _Some = _bind$13;
+            const _Some = _bind$18;
             p_col = _Some;
           }
           const is_port_hovered = is_canvas_hovered && (Math.abs(mouse_pos.x - port_center.x) <= port_r * 2 && Math.abs(mouse_pos.y - port_center.y) <= port_r * 2);
           if (is_port_hovered) {
-            _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "crosshair");
+            const _p$3 = "crosshair";
+            ctx.cursor_icon = _p$3;
             _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(painter, port_center, port_r + 2 * scale, p_col);
           } else {
             _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(painter, port_center, port_r, p_col);
@@ -13908,7 +14896,8 @@ function _M0FP49LING7167111moon_2degui3src9composite4menu(ctx, title, content) {
   const is_open = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, menu_id.val);
   const hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, _btn_rect);
   if (hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p$2 = "pointer";
+    ctx.cursor_icon = _p$2;
   }
   const key_toggle = is_focused && (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 2) || (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 5) || _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 9)));
   if (key_toggle) {
@@ -13916,17 +14905,17 @@ function _M0FP49LING7167111moon_2degui3src9composite4menu(ctx, title, content) {
     _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 5);
     _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 9);
     if (is_open) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     } else {
       _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, menu_id);
     }
   }
-  if (_M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(_M0MP49LING7167111moon_2degui3src4core9UIContext14open__menu__id(ctx), _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579) && (_M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(_M0MP49LING7167111moon_2degui3src4core9UIContext14open__menu__id(ctx), menu_id) && hovered)) {
+  if (_M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(_M0MP49LING7167111moon_2degui3src4core9UIContext14open__menu__id(ctx), _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723) && (_M0IP016_24default__implPB2Eq10not__equalGRP49LING7167111moon_2degui3src4core2IdE(_M0MP49LING7167111moon_2degui3src4core9UIContext14open__menu__id(ctx), menu_id) && hovered)) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, menu_id);
   } else {
     if (hovered && ctx.input.mouse_pressed) {
       if (is_open) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+        _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       } else {
         _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, menu_id);
       }
@@ -13936,9 +14925,9 @@ function _M0FP49LING7167111moon_2degui3src9composite4menu(ctx, title, content) {
   const currently_open = BigInt.asUintN(64, _p$2.val) === BigInt.asUintN(64, menu_id.val);
   if (currently_open && _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 3)) {
     _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 3);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
   }
-  const btn_bg = currently_open ? _M0MP49LING7167111moon_2degui3src5color5Color10bg__active() : hovered ? _M0MP49LING7167111moon_2degui3src5color5Color10bg__subtle() : _M0MP49LING7167111moon_2degui3src5color5Color11transparentN6recordS36;
+  const btn_bg = currently_open ? _M0MP49LING7167111moon_2degui3src5color5Color10bg__active() : hovered ? _M0MP49LING7167111moon_2degui3src5color5Color10bg__subtle() : _M0MP49LING7167111moon_2degui3src5color5Color11transparentN6recordS2317;
   const btn_text_col = currently_open ? _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary() : hovered ? _M0MP49LING7167111moon_2degui3src5color5Color13text__primary() : _M0MP49LING7167111moon_2degui3src5color5Color10text__body();
   const radius = ctx.style.radius_sm * scale;
   if (currently_open || hovered) {
@@ -13969,15 +14958,17 @@ function _M0FP49LING7167111moon_2degui3src9composite4menu(ctx, title, content) {
     const item_draw_list = _M0MP49LING7167111moon_2degui3src4draw8DrawList3new();
     const _p$3 = ctx.layers;
     const saved_dl = _p$3.draw_list;
-    _M0MP49LING7167111moon_2degui3src4core12LayerManager15set__draw__list(ctx.layers, item_draw_list);
+    const _p$4 = ctx.layers;
+    _p$4.draw_list = item_draw_list;
     _M0MP49LING7167111moon_2degui3src4core9UIContext8vertical(ctx, content);
-    _M0MP49LING7167111moon_2degui3src4core12LayerManager15set__draw__list(ctx.layers, saved_dl);
+    const _p$5 = ctx.layers;
+    _p$5.draw_list = saved_dl;
     const content_h = _M0MP49LING7167111moon_2degui3src4core9UIContext6cursor(ctx).y - (popup_y + pad);
     const total_h = content_h > 0 ? content_h + pad : 24;
     const menu_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(popup_x, popup_y, popup_w, total_h);
     _M0MP49LING7167111moon_2degui3src4core9UIContext12block__hover(ctx, menu_rect);
     if (ctx.input.mouse_pressed && (!_M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, menu_rect) && !hovered)) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     }
     const shadow_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(menu_rect.x, menu_rect.y + 2, menu_rect.w, menu_rect.h);
     const menu_radius = ctx.style.radius_md;
@@ -14011,7 +15002,8 @@ function _M0FP49LING7167111moon_2degui3src9composite18menu__item_2einner(ctx, la
   const font_nm = ctx.style.font_normal * scale;
   const font_sm = ctx.style.font_small * scale;
   if (is_hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+    const _p = "pointer";
+    ctx.cursor_icon = _p;
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _rect, _M0MP49LING7167111moon_2degui3src5color5Color11bg__surface(), item_radius);
   }
   if (is_focused) {
@@ -14024,7 +15016,7 @@ function _M0FP49LING7167111moon_2degui3src9composite18menu__item_2einner(ctx, la
   }
   const clicked = disabled ? false : is_hovered && (ctx.input.mouse_pressed || _resp.clicked) || key_activate;
   if (clicked) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
   }
   const text_col = disabled ? _M0MP49LING7167111moon_2degui3src5color5Color14text__disabled() : is_hovered ? _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary() : _M0MP49LING7167111moon_2degui3src5color5Color13text__primary();
   const text_y = _rect.y + (item_h - font_nm) * 0.5;
@@ -14123,7 +15115,8 @@ function _M0MP49LING7167111moon_2degui3src9composite4Knob4show(self, ctx) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext14request__focus(ctx, id);
   }
   if (_response.hovered || (_response.dragged || _response.pressed)) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "ns-resize");
+    const _p = "ns-resize";
+    ctx.cursor_icon = _p;
   }
   const is_focused = _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, id);
   let current_val = clamped_initial;
@@ -14257,7 +15250,7 @@ function _M0MP49LING7167111moon_2degui3src9composite5Fader4show(self, ctx) {
   const scale = ctx.style.scale;
   const font_nm = ctx.style.font_normal * scale;
   const font_sm = ctx.style.font_small * scale;
-  const f_style = _M0MP49LING7167111moon_2degui3src9composite10FaderStyle7defaultN6recordS3589;
+  const f_style = _M0MP49LING7167111moon_2degui3src9composite10FaderStyle7defaultN6recordS6192;
   const _bind = self.size;
   let total_w;
   if (_bind === undefined) {
@@ -14302,7 +15295,8 @@ function _M0MP49LING7167111moon_2degui3src9composite5Fader4show(self, ctx) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext14request__focus(ctx, _id);
   }
   if (_response.hovered || (_response.dragged || _response.pressed)) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "ns-resize");
+    const _p = "ns-resize";
+    ctx.cursor_icon = _p;
   }
   const is_focused = _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, _id) || _response.has_focus;
   const label_h = label.length > 0 ? font_nm + 6 * scale : 0;
@@ -14485,11 +15479,11 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
         const _Leaf = node$2;
         const _tabs = _Leaf._0;
         const _active_idx = _Leaf._1;
-        if (_tabs.length === 0) {
+        if (_tabs.len === 0) {
           _tmp = _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Empty__;
           continue _L;
         }
-        const valid_active = _active_idx < 0 || _active_idx >= _tabs.length ? 0 : _active_idx;
+        const valid_active = _active_idx < 0 || _active_idx >= _tabs.len ? 0 : _active_idx;
         const tab_bar_h = 28 * scale;
         const header_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(rect.x, rect.y, rect.w, tab_bar_h);
         const content_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(rect.x, rect.y + tab_bar_h, rect.w, rect.h - tab_bar_h);
@@ -14503,8 +15497,11 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
         let _tmp$2 = 0;
         while (true) {
           const i = _tmp$2;
-          if (i < _tabs.length) {
-            const tab = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_tabs, i);
+          if (i < _tabs.len) {
+            if (i < 0 || i >= _tabs.len) {
+              $panic();
+            }
+            const tab = _tabs.buf[i];
             const font_sz = ctx.style.font_small * scale;
             const title_w = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, tab.title, font_sz).x;
             const close_btn_w = tab.closable ? 16 * scale : 0;
@@ -14521,7 +15518,8 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
               _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 5);
             }
             if (is_hovered) {
-              _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+              const _p = "pointer";
+              ctx.cursor_icon = _p;
             }
             if (is_current) {
               _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, tab_rect, _M0MP49LING7167111moon_2degui3src5color5Color10bg__window(), 4 * scale);
@@ -14544,7 +15542,8 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
               const close_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, close_rect);
               if (close_hovered) {
                 _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, close_rect, _M0MP49LING7167111moon_2degui3src5color5Color10bg__active(), 2 * scale);
-                _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+                const _p = "pointer";
+                ctx.cursor_icon = _p;
               }
               const close_col = close_hovered ? _M0MP49LING7167111moon_2degui3src5color5Color6danger() : _M0MP49LING7167111moon_2degui3src5color5Color11text__muted();
               _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(painter, _M0MP49LING7167111moon_2degui3src4math4Vec23new(close_x, close_y - 1 * scale), "×", font_sz, close_col, "", 500);
@@ -14579,7 +15578,10 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
                 break _L$2;
               }
               if (i !== valid_active) {
-                tab_switched = { _0: _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_tabs, valid_active).id, _1: tab.id };
+                if (valid_active < 0 || valid_active >= _tabs.len) {
+                  $panic();
+                }
+                tab_switched = { _0: _tabs.buf[valid_active].id, _1: tab.id };
                 new_active_idx = i;
               }
             }
@@ -14597,16 +15599,17 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
         } else {
           const _Some = _bind;
           const _cid = _Some;
-          const remaining = [];
-          const _bind$2 = _tabs.length;
+          const remaining = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite7DockTabE([], 0);
+          const _bind$2 = _tabs.len;
+          const _bind$3 = _tabs.buf;
           let _tmp$3 = 0;
           while (true) {
             const _ = _tmp$3;
             if (_ < _bind$2) {
-              const t = _tabs[_];
+              const t = _bind$3[_];
               const _p = t.id;
               if (!(_p === _cid)) {
-                _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(remaining, t);
+                _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(remaining, t);
               }
               _tmp$3 = _ + 1 | 0;
               continue;
@@ -14614,19 +15617,22 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
               break;
             }
           }
-          if (remaining.length === 0) {
+          if (remaining.len === 0) {
             result_node = _M0DTP49LING7167111moon_2degui3src9composite8DockNode5Empty__;
           } else {
-            const next_active = new_active_idx >= remaining.length ? remaining.length - 1 | 0 : new_active_idx;
+            const next_active = new_active_idx >= remaining.len ? remaining.len - 1 | 0 : new_active_idx;
             result_node = new _M0DTP49LING7167111moon_2degui3src9composite8DockNode4Leaf(remaining, next_active);
           }
         }
         if (content_rect.w > 0 && content_rect.h > 0) {
-          const content_painter = _M0MP49LING7167111moon_2degui3src4core7Painter12sub__painter(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197, _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src4math4RectE4None__);
+          const content_painter = _M0MP49LING7167111moon_2degui3src4core7Painter12sub__painter(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365, _M0DTPC16option6OptionGORP49LING7167111moon_2degui3src4math4RectE4None__);
           _M0MP49LING7167111moon_2degui3src4core7Painter10push__clip(content_painter, content_rect);
           _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(content_painter, content_rect, _M0MP49LING7167111moon_2degui3src5color5Color10bg__window(), 0);
           _M0MP49LING7167111moon_2degui3src4core9UIContext10push__clip(ctx, content_rect);
-          const active_tab_id = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_tabs, valid_active).id;
+          if (valid_active < 0 || valid_active >= _tabs.len) {
+            $panic();
+          }
+          const active_tab_id = _tabs.buf[valid_active].id;
           render_tab(ctx, active_tab_id, content_rect);
           _M0MP49LING7167111moon_2degui3src4core9UIContext9pop__clip(ctx);
           _M0MP49LING7167111moon_2degui3src4core7Painter9pop__clip(content_painter);
@@ -14731,7 +15737,7 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
           cursor_icon = "row-resize";
         }
         if (handle_hovered) {
-          _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, cursor_icon);
+          ctx.cursor_icon = cursor_icon;
         }
         if (handle_hovered && ctx.input.mouse_pressed) {
           _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, handle_id);
@@ -14739,7 +15745,7 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
         const _p = _M0MP49LING7167111moon_2degui3src4core9UIContext10active__id(ctx);
         const is_active = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, handle_id.val);
         if (is_active) {
-          _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, cursor_icon);
+          ctx.cursor_icon = cursor_icon;
           if (ctx.input.mouse_down) {
             if (_direction === 0) {
               const avail = rect.w - handle_thick;
@@ -14767,7 +15773,7 @@ function _M0FP49LING7167111moon_2degui3src9composite18render__dock__node(ctx, no
               }
             }
           } else {
-            _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+            _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
           }
         }
         if (handle_focused) {
@@ -14856,16 +15862,16 @@ function _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem3new(id, la
   }
   const disabled = disabled$46$opt === -1 ? false : disabled$46$opt;
   let children;
-  if (children$46$opt.$tag === 1) {
-    const _Some = children$46$opt;
-    children = _Some._0;
+  if (children$46$opt === undefined) {
+    children = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemE([], 0);
   } else {
-    children = [];
+    const _Some = children$46$opt;
+    children = _Some;
   }
   return _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem11new_2einner(id, label, shortcut, disabled, children);
 }
 function _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem9separator() {
-  return new _M0TP49LING7167111moon_2degui3src9composite15ContextMenuItem("", "", "", true, true, []);
+  return new _M0TP49LING7167111moon_2degui3src9composite15ContextMenuItem("", "", "", true, true, new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemE([], 0));
 }
 function _M0FP49LING7167111moon_2degui3src9composite29calculate__context__menu__pos(anchor, size, viewport) {
   let x = anchor.x + 2;
@@ -14888,12 +15894,13 @@ function _M0FP49LING7167111moon_2degui3src9composite29calculate__context__menu__
 }
 function _M0FP49LING7167111moon_2degui3src9composite30compute__menu__content__height(items, item_h, sep_h, pad_y) {
   let h = 0;
-  const _bind = items.length;
+  const _bind = items.len;
+  const _bind$2 = items.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const item = items[_];
+      const item = _bind$2[_];
       if (item.is_separator) {
         h = h + sep_h;
       } else {
@@ -14910,7 +15917,7 @@ function _M0FP49LING7167111moon_2degui3src9composite30compute__menu__content__he
 function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einner(ctx, id_salt, open, pos, items, menu_width, viewport_size) {
   if (!open) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext24set__active__submenu__id(ctx, "");
-    return new _M0TP49LING7167111moon_2degui3src9composite19ContextMenuResponse(false, undefined, pos, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197);
+    return new _M0TP49LING7167111moon_2degui3src9composite19ContextMenuResponse(false, undefined, pos, _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365);
   }
   const scale = ctx.style.scale;
   const item_h = 24 * scale;
@@ -14939,28 +15946,30 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
   let active_sub_item = undefined;
   let active_sub_row_y = 0;
   let selected_id = undefined;
-  const _bind = items.length;
+  const _bind = items.len;
+  const _bind$2 = items.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const item = items[_];
+      const item = _bind$2[_];
       if (item.is_separator) {
         cur_y = cur_y + sep_h;
       } else {
         const row_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(placed_pos.x + 4 * scale, cur_y, total_w - 8 * scale, item_h);
         const hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, row_rect) && !item.disabled;
         if (hovered) {
-          _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
-          if (item.children.length > 0) {
+          const _p = "pointer";
+          ctx.cursor_icon = _p;
+          if (item.children.len > 0) {
             _M0MP49LING7167111moon_2degui3src4core9UIContext24set__active__submenu__id(ctx, item.id);
           } else {
             let _tmp$2;
-            const _p = _M0MP49LING7167111moon_2degui3src4core9UIContext19active__submenu__id(ctx);
-            const _p$2 = "";
-            if (!(_p === _p$2)) {
-              const _p$3 = item.children;
-              _tmp$2 = !(_p$3.length === 0) === false;
+            const _p$2 = _M0MP49LING7167111moon_2degui3src4core9UIContext19active__submenu__id(ctx);
+            const _p$3 = "";
+            if (!(_p$2 === _p$3)) {
+              const _p$4 = item.children;
+              _tmp$2 = !(_p$4.len === 0) === false;
             } else {
               _tmp$2 = false;
             }
@@ -14969,7 +15978,7 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
             }
           }
         }
-        if (_M0MP49LING7167111moon_2degui3src4core9UIContext19active__submenu__id(ctx) === item.id && item.children.length > 0) {
+        if (_M0MP49LING7167111moon_2degui3src4core9UIContext19active__submenu__id(ctx) === item.id && item.children.len > 0) {
           active_sub_item = item;
           active_sub_row_y = cur_y;
         }
@@ -14978,7 +15987,7 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
           let _tmp$3;
           if (ctx.input.mouse_pressed) {
             const _p = item.children;
-            _tmp$3 = _p.length === 0;
+            _tmp$3 = _p.len === 0;
           } else {
             _tmp$3 = false;
           }
@@ -14998,10 +16007,10 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
     }
   }
   let sub_rect_opt = undefined;
-  const _bind$2 = active_sub_item;
-  if (_bind$2 === undefined) {
+  const _bind$3 = active_sub_item;
+  if (_bind$3 === undefined) {
   } else {
-    const _Some = _bind$2;
+    const _Some = _bind$3;
     const _sub_item = _Some;
     const sub_h = _M0FP49LING7167111moon_2degui3src9composite30compute__menu__content__height(_sub_item.children, item_h, sep_h, pad_y);
     let sub_x = placed_pos.x + total_w - 2 * scale;
@@ -15022,20 +16031,22 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
     sub_rect_opt = sub_rect;
     _M0MP49LING7167111moon_2degui3src4core9UIContext12block__hover(ctx, sub_rect);
     let sub_cur_y = sub_y + pad_y;
-    const _bind$3 = _sub_item.children;
-    const _bind$4 = _bind$3.length;
+    const _bind$4 = _sub_item.children;
+    const _bind$5 = _bind$4.len;
+    const _bind$6 = _bind$4.buf;
     let _tmp$2 = 0;
     while (true) {
       const _ = _tmp$2;
-      if (_ < _bind$4) {
-        const child = _bind$3[_];
+      if (_ < _bind$5) {
+        const child = _bind$6[_];
         if (child.is_separator) {
           sub_cur_y = sub_cur_y + sep_h;
         } else {
           const child_row = _M0MP49LING7167111moon_2degui3src4math4Rect3new(sub_x + 4 * scale, sub_cur_y, total_w - 8 * scale, item_h);
           const child_hovered = _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, child_row) && !child.disabled;
           if (child_hovered) {
-            _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+            const _p = "pointer";
+            ctx.cursor_icon = _p;
             if (ctx.input.mouse_pressed) {
               selected_id = child.id;
             }
@@ -15050,13 +16061,14 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
     }
   }
   const menu_kb_id = _M0MP49LING7167111moon_2degui3src4core7IdStack10derive__id(ctx.id_stack, `ctx_menu_kb::${id_salt}`);
-  const actionable = [];
-  const _bind$3 = items.length;
+  const actionable = new _M0TPB5ArrayGiE([], 0);
+  const _bind$4 = items.len;
+  const _bind$5 = items.buf;
   let _tmp$2 = 0;
   while (true) {
     const i = _tmp$2;
-    if (i < _bind$3) {
-      const it = items[i];
+    if (i < _bind$4) {
+      const it = _bind$5[i];
       if (!it.is_separator && !it.disabled) {
         _M0MPC15array5Array4pushGiE(actionable, i);
       }
@@ -15066,27 +16078,35 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
       break;
     }
   }
-  if (actionable.length > 0) {
-    let cur = _M0MP49LING7167111moon_2degui3src4core6Memory29get__int__or__default_2einner(ctx.memory, menu_kb_id, _M0MPC15array5Array2atGiE(actionable, 0), "kb");
+  if (actionable.len > 0) {
+    const _tmp$3 = ctx.memory;
+    if (0 >= actionable.len) {
+      $panic();
+    }
+    let cur = _M0MP49LING7167111moon_2degui3src4core6Memory29get__int__or__default_2einner(_tmp$3, menu_kb_id, actionable.buf[0], "kb");
     let in_list = false;
-    const _bind$4 = actionable.length;
-    let _tmp$3 = 0;
+    const _bind$6 = actionable.len;
+    const _bind$7 = actionable.buf;
+    let _tmp$4 = 0;
     while (true) {
-      const _ = _tmp$3;
-      if (_ < _bind$4) {
-        const i = actionable[_];
+      const _ = _tmp$4;
+      if (_ < _bind$6) {
+        const i = _bind$7[_];
         if (i === cur) {
           in_list = true;
           break;
         }
-        _tmp$3 = _ + 1 | 0;
+        _tmp$4 = _ + 1 | 0;
         continue;
       } else {
         break;
       }
     }
     if (!in_list) {
-      cur = _M0MPC15array5Array2atGiE(actionable, 0);
+      if (0 >= actionable.len) {
+        $panic();
+      }
+      cur = actionable.buf[0];
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 9)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 9);
@@ -15094,17 +16114,18 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
       let _return_value;
       _L: {
         _L$2: {
-          const _bind$5 = actionable.length;
-          let _tmp$4 = 0;
+          const _bind$8 = actionable.len;
+          const _bind$9 = actionable.buf;
+          let _tmp$5 = 0;
           while (true) {
-            const p = _tmp$4;
-            if (p < _bind$5) {
-              const i = actionable[p];
+            const p = _tmp$5;
+            if (p < _bind$8) {
+              const i = _bind$9[p];
               if (i === cur) {
                 _return_value = p;
                 break _L$2;
               }
-              _tmp$4 = p + 1 | 0;
+              _tmp$5 = p + 1 | 0;
               continue;
             } else {
               break;
@@ -15115,7 +16136,11 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
         }
         pos_in = _return_value;
       }
-      cur = _M0MPC15array5Array2atGiE(actionable, (pos_in + 1 | 0) < actionable.length ? pos_in + 1 | 0 : pos_in);
+      const _bind$8 = (pos_in + 1 | 0) < actionable.len ? pos_in + 1 | 0 : pos_in;
+      if (_bind$8 < 0 || _bind$8 >= actionable.len) {
+        $panic();
+      }
+      cur = actionable.buf[_bind$8];
     }
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 8)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 8);
@@ -15123,17 +16148,18 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
       let _return_value;
       _L: {
         _L$2: {
-          const _bind$5 = actionable.length;
-          let _tmp$4 = 0;
+          const _bind$8 = actionable.len;
+          const _bind$9 = actionable.buf;
+          let _tmp$5 = 0;
           while (true) {
-            const p = _tmp$4;
-            if (p < _bind$5) {
-              const i = actionable[p];
+            const p = _tmp$5;
+            if (p < _bind$8) {
+              const i = _bind$9[p];
               if (i === cur) {
                 _return_value = p;
                 break _L$2;
               }
-              _tmp$4 = p + 1 | 0;
+              _tmp$5 = p + 1 | 0;
               continue;
             } else {
               break;
@@ -15144,13 +16170,21 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
         }
         pos_in = _return_value;
       }
-      cur = _M0MPC15array5Array2atGiE(actionable, pos_in > 0 ? pos_in - 1 | 0 : 0);
+      const _bind$8 = pos_in > 0 ? pos_in - 1 | 0 : 0;
+      if (_bind$8 < 0 || _bind$8 >= actionable.len) {
+        $panic();
+      }
+      cur = actionable.buf[_bind$8];
     }
     _M0MP49LING7167111moon_2degui3src4core6Memory16set__int_2einner(ctx.memory, menu_kb_id, cur, "kb", 0);
-    const kb_item = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(items, cur);
+    const _bind$8 = cur;
+    if (_bind$8 < 0 || _bind$8 >= items.len) {
+      $panic();
+    }
+    const kb_item = items.buf[_bind$8];
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 2)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 2);
-      if (kb_item.children.length > 0) {
+      if (kb_item.children.len > 0) {
         _M0MP49LING7167111moon_2degui3src4core9UIContext24set__active__submenu__id(ctx, kb_item.id);
       } else {
         selected_id = kb_item.id;
@@ -15159,12 +16193,12 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
   }
   if (ctx.input.mouse_pressed) {
     const in_main = _M0MP49LING7167111moon_2degui3src4math4Rect8contains(menu_rect, ctx.input.mouse_pos);
-    const _bind$4 = sub_rect_opt;
+    const _bind$6 = sub_rect_opt;
     let in_sub;
-    if (_bind$4 === undefined) {
+    if (_bind$6 === undefined) {
       in_sub = false;
     } else {
-      const _Some = _bind$4;
+      const _Some = _bind$6;
       const _sr = _Some;
       in_sub = _M0MP49LING7167111moon_2degui3src4math4Rect8contains(_sr, ctx.input.mouse_pos);
     }
@@ -15174,10 +16208,10 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
       return new _M0TP49LING7167111moon_2degui3src9composite19ContextMenuResponse(false, undefined, placed_pos, menu_size);
     }
   }
-  const _bind$4 = selected_id;
-  if (_bind$4 === undefined) {
+  const _bind$6 = selected_id;
+  if (_bind$6 === undefined) {
   } else {
-    const _Some = _bind$4;
+    const _Some = _bind$6;
     const _id = _Some;
     _M0MP49LING7167111moon_2degui3src4core9UIContext24set__active__submenu__id(ctx, "");
     _M0MP49LING7167111moon_2degui3src4core9UIContext15end__foreground(ctx);
@@ -15195,12 +16229,13 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
   _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), menu_rect, _M0MP49LING7167111moon_2degui3src5color5Color15border__default(), 1, menu_radius);
   const kb_idx = _M0MP49LING7167111moon_2degui3src4core6Memory29get__int__or__default_2einner(ctx.memory, menu_kb_id, -1, "kb");
   let cur_draw_y = placed_pos.y + pad_y;
-  const _bind$5 = items.length;
+  const _bind$7 = items.len;
+  const _bind$8 = items.buf;
   let _tmp$3 = 0;
   while (true) {
     const i = _tmp$3;
-    if (i < _bind$5) {
-      const item = items[i];
+    if (i < _bind$7) {
+      const item = _bind$8[i];
       if (item.is_separator) {
         const line_y = cur_draw_y + 3 * scale;
         _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(placed_pos.x + 8 * scale, line_y), _M0MP49LING7167111moon_2degui3src4math4Vec23new(placed_pos.x + total_w - 8 * scale, line_y), _M0MP49LING7167111moon_2degui3src5color5Color13border__muted(), 1);
@@ -15215,7 +16250,7 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
         const text_col = item.disabled ? _M0MP49LING7167111moon_2degui3src5color5Color14text__disabled() : hovered ? _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary() : _M0MP49LING7167111moon_2degui3src5color5Color13text__primary();
         const text_y = cur_draw_y + (item_h - font_nm) * 0.5;
         _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(placed_pos.x + 12 * scale, text_y), item.label, font_nm, text_col, "", 500);
-        if (item.children.length > 0) {
+        if (item.children.len > 0) {
           const chev_col = hovered ? _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary() : _M0MP49LING7167111moon_2degui3src5color5Color11text__muted();
           _M0MP49LING7167111moon_2degui3src4core7Painter17add__text_2einner(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(placed_pos.x + total_w - 18 * scale, text_y), ">", font_sm, chev_col, "", 500);
         } else {
@@ -15235,28 +16270,29 @@ function _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einn
       break;
     }
   }
-  const _bind$6 = active_sub_item;
-  if (_bind$6 === undefined) {
+  const _bind$9 = active_sub_item;
+  if (_bind$9 === undefined) {
   } else {
-    const _Some = _bind$6;
+    const _Some = _bind$9;
     const _sub_item = _Some;
-    const _bind$7 = sub_rect_opt;
-    if (_bind$7 === undefined) {
+    const _bind$10 = sub_rect_opt;
+    if (_bind$10 === undefined) {
     } else {
-      const _Some$2 = _bind$7;
+      const _Some$2 = _bind$10;
       const _sub_rect = _Some$2;
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Rect3new(_sub_rect.x, _sub_rect.y + 4 * scale, _sub_rect.w, _sub_rect.h), _M0MP49LING7167111moon_2degui3src5color5Color15shadow__ambient(), menu_radius);
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Rect3new(_sub_rect.x, _sub_rect.y + 1 * scale, _sub_rect.w, _sub_rect.h), _M0MP49LING7167111moon_2degui3src5color5Color11shadow__key(), menu_radius);
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _sub_rect, _M0MP49LING7167111moon_2degui3src5color5Color10bg__window(), menu_radius);
       _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _sub_rect, _M0MP49LING7167111moon_2degui3src5color5Color15border__default(), 1, menu_radius);
       let sub_draw_y = _sub_rect.y + pad_y;
-      const _bind$8 = _sub_item.children;
-      const _bind$9 = _bind$8.length;
+      const _bind$11 = _sub_item.children;
+      const _bind$12 = _bind$11.len;
+      const _bind$13 = _bind$11.buf;
       let _tmp$4 = 0;
       while (true) {
         const _ = _tmp$4;
-        if (_ < _bind$9) {
-          const child = _bind$8[_];
+        if (_ < _bind$12) {
+          const child = _bind$13[_];
           if (child.is_separator) {
             const line_y = sub_draw_y + 3 * scale;
             _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(_sub_rect.x + 8 * scale, line_y), _M0MP49LING7167111moon_2degui3src4math4Vec23new(_sub_rect.x + _sub_rect.w - 8 * scale, line_y), _M0MP49LING7167111moon_2degui3src5color5Color13border__muted(), 1);
@@ -15344,7 +16380,7 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
   let new_query = query;
   let new_selected_index = selected_index;
   if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 0)) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(ctx);
+    ctx.last_caret_activity = ctx.time;
     const len = new_query.length;
     if (len > 0) {
       new_query = _M0FP49LING7167111moon_2degui3src9composite13string__slice(new_query, 0, len - 1 | 0);
@@ -15353,20 +16389,21 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
   const _p = ctx.input;
   const text_in = _p.text_input;
   if (!(text_in === "")) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(ctx);
+    ctx.last_caret_activity = ctx.time;
     new_query = `${new_query}${text_in}`;
   }
   const _p$2 = new_query;
   if (!(_p$2 === query)) {
     new_selected_index = 0;
   }
-  const filtered = [];
-  const _bind = commands.length;
+  const filtered = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite11CommandItemE([], 0);
+  const _bind = commands.len;
+  const _bind$2 = commands.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const item = commands[_];
+      const item = _bind$2[_];
       let _tmp$2;
       const _p$3 = new_query;
       if (_p$3 === "") {
@@ -15375,7 +16412,7 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
         _tmp$2 = _M0FP49LING7167111moon_2degui3src9composite30string__contains__ignore__case(item.title, new_query) || _M0FP49LING7167111moon_2degui3src9composite30string__contains__ignore__case(item.category, new_query);
       }
       if (_tmp$2) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(filtered, item);
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(filtered, item);
       }
       _tmp = _ + 1 | 0;
       continue;
@@ -15383,7 +16420,7 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
       break;
     }
   }
-  const filtered_count = filtered.length;
+  const filtered_count = filtered.len;
   if (filtered_count > 0) {
     if (new_selected_index >= filtered_count) {
       new_selected_index = filtered_count - 1 | 0;
@@ -15404,7 +16441,16 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
     return new _M0TP49LING7167111moon_2degui3src9composite22CommandPaletteResponse(false, undefined, new_query, new_selected_index);
   }
   if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 2)) {
-    const sel = filtered_count > 0 && new_selected_index < filtered_count ? _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(filtered, new_selected_index).id : undefined;
+    let sel;
+    if (filtered_count > 0 && new_selected_index < filtered_count) {
+      const _bind$3 = new_selected_index;
+      if (_bind$3 < 0 || _bind$3 >= filtered.len) {
+        $panic();
+      }
+      sel = filtered.buf[_bind$3].id;
+    } else {
+      sel = undefined;
+    }
     return new _M0TP49LING7167111moon_2degui3src9composite22CommandPaletteResponse(false, sel, new_query, new_selected_index);
   }
   const scale = ctx.style.scale;
@@ -15430,12 +16476,13 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
   if (filtered_count === 0) {
     content_h = 48 * scale;
   } else {
-    const _bind$2 = filtered.length;
+    const _bind$3 = filtered.len;
+    const _bind$4 = filtered.buf;
     let _tmp$2 = 0;
     while (true) {
       const _ = _tmp$2;
-      if (_ < _bind$2) {
-        const item = filtered[_];
+      if (_ < _bind$3) {
+        const item = _bind$4[_];
         let _tmp$3;
         const _p$3 = item.category;
         if (!(_p$3 === "")) {
@@ -15500,7 +16547,10 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
   while (true) {
     const idx = _tmp$2;
     if (idx < filtered_count) {
-      const item = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(filtered, idx);
+      if (idx < 0 || idx >= filtered.len) {
+        $panic();
+      }
+      const item = filtered.buf[idx];
       let _tmp$3;
       const _p$3 = item.category;
       if (!(_p$3 === "")) {
@@ -15516,7 +16566,8 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
       }
       const row_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(card_x + row_pad_x, cur_row_y, row_w, row_h);
       if (_M0MP49LING7167111moon_2degui3src4math4Rect8contains(content_clip_rect, ctx.input.mouse_pos) && _M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ctx, row_rect)) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "pointer");
+        const _p$4 = "pointer";
+        ctx.cursor_icon = _p$4;
         new_selected_index = idx;
         if (ctx.input.mouse_pressed) {
           clicked_id = item.id;
@@ -15529,10 +16580,10 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
       break;
     }
   }
-  const _bind$2 = clicked_id;
-  if (_bind$2 === undefined) {
+  const _bind$3 = clicked_id;
+  if (_bind$3 === undefined) {
   } else {
-    const _Some = _bind$2;
+    const _Some = _bind$3;
     const _id = _Some;
     _M0MP49LING7167111moon_2degui3src4core9UIContext15end__foreground(ctx);
     return new _M0TP49LING7167111moon_2degui3src9composite22CommandPaletteResponse(false, _id, new_query, new_selected_index);
@@ -15579,7 +16630,10 @@ function _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(c
     while (true) {
       const idx = _tmp$3;
       if (idx < filtered_count) {
-        const item = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(filtered, idx);
+        if (idx < 0 || idx >= filtered.len) {
+          $panic();
+        }
+        const item = filtered.buf[idx];
         let _tmp$4;
         const _p$4 = item.category;
         if (!(_p$4 === "")) {
@@ -15640,7 +16694,7 @@ function _M0FP49LING7167111moon_2degui3src9composite16command__palette(ctx, open
   }
   let viewport_size;
   if (viewport_size$46$opt === undefined) {
-    viewport_size = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS197;
+    viewport_size = _M0MP49LING7167111moon_2degui3src4math4Vec24zeroN6recordS2365;
   } else {
     const _Some = viewport_size$46$opt;
     viewport_size = _Some;
@@ -15731,8 +16785,16 @@ function _M0FP49LING7167111moon_2degui3src9composite12rgb__to__hsv(r, g, b) {
 function _M0FP49LING7167111moon_2degui3src9composite9hex__byte(val) {
   const hi = val >> 4 & 15;
   const lo = val & 15;
-  const hi_s = _M0MPC16string10StringView9to__owned(_M0MPC16string6String11sub_2einner(_M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS288, hi, hi + 1 | 0));
-  const lo_s = _M0MPC16string10StringView9to__owned(_M0MPC16string6String11sub_2einner(_M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS288, lo, lo + 1 | 0));
+  const _bind = hi + 1 | 0;
+  const _bind$2 = _M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS6766.length;
+  const _bind$3 = _M0MPC16string6String28unsafe__clamp__start__offset(_M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS6766, 0, _bind$2, hi);
+  const _bind$4 = _M0MPC16string6String26unsafe__clamp__end__offset(_M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS6766, 0, _bind$3, _bind$2, _bind);
+  const hi_s = _M0MPC16string10StringView9to__owned(new _M0TPC16string10StringView(_M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS6766, _bind$3, _bind$4));
+  const _bind$5 = lo + 1 | 0;
+  const _bind$6 = _M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS6766.length;
+  const _bind$7 = _M0MPC16string6String28unsafe__clamp__start__offset(_M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS6766, 0, _bind$6, lo);
+  const _bind$8 = _M0MPC16string6String26unsafe__clamp__end__offset(_M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS6766, 0, _bind$7, _bind$6, _bind$5);
+  const lo_s = _M0MPC16string10StringView9to__owned(new _M0TPC16string10StringView(_M0FP49LING7167111moon_2degui3src9composite9hex__byteN11hex__digitsS6766, _bind$7, _bind$8));
   return `${hi_s}${lo_s}`;
 }
 function _M0FP49LING7167111moon_2degui3src9composite21color__picker_2einner(ctx, id_salt, color, show_alpha) {
@@ -15779,7 +16841,8 @@ function _M0FP49LING7167111moon_2degui3src9composite21color__picker_2einner(ctx,
     _tmp = BigInt.asUintN(64, _p.val) === BigInt.asUintN(64, sv_id.val);
   }
   if (_tmp) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "crosshair");
+    const _p = "crosshair";
+    ctx.cursor_icon = _p;
   }
   if (sv_hovered && ctx.input.mouse_pressed) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, sv_id);
@@ -15794,7 +16857,7 @@ function _M0FP49LING7167111moon_2degui3src9composite21color__picker_2einner(ctx,
       v = raw_v < 0 ? 0 : raw_v > 1 ? 1 : raw_v;
     }
     if (ctx.input.mouse_released) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     }
   }
   const _bind$3 = _M0FP49LING7167111moon_2degui3src9composite12hsv__to__rgb(h, 1, 1);
@@ -15823,7 +16886,8 @@ function _M0FP49LING7167111moon_2degui3src9composite21color__picker_2einner(ctx,
     _tmp$2 = BigInt.asUintN(64, _p$2.val) === BigInt.asUintN(64, hue_id.val);
   }
   if (_tmp$2) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "ew-resize");
+    const _p$2 = "ew-resize";
+    ctx.cursor_icon = _p$2;
   }
   if (hue_hovered && ctx.input.mouse_pressed) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, hue_id);
@@ -15837,17 +16901,19 @@ function _M0FP49LING7167111moon_2degui3src9composite21color__picker_2einner(ctx,
       _M0MP49LING7167111moon_2degui3src4core6Memory19set__double_2einner(ctx.memory, panel_id, h, "hue", ctx.frame_counter);
     }
     if (ctx.input.mouse_released) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     }
   }
-  const rainbow_stops = [{ _0: 0, _1: 60, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 0, 0), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 255, 0) }, { _0: 60, _1: 120, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 255, 0), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 255, 0) }, { _0: 120, _1: 180, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 255, 0), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 255, 255) }, { _0: 180, _1: 240, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 255, 255), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 0, 255) }, { _0: 240, _1: 300, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 0, 255), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 0, 255) }, { _0: 300, _1: 360, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 0, 255), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 0, 0) }];
+  let rainbow_stops_buf = [{ _0: 0, _1: 60, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 0, 0), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 255, 0) }, { _0: 60, _1: 120, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 255, 0), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 255, 0) }, { _0: 120, _1: 180, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 255, 0), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 255, 255) }, { _0: 180, _1: 240, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 255, 255), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 0, 255) }, { _0: 240, _1: 300, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(0, 0, 255), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 0, 255) }, { _0: 300, _1: 360, _2: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 0, 255), _3: _M0MP49LING7167111moon_2degui3src5color5Color3rgb(255, 0, 0) }];
+  let rainbow_stops_len = 6;
   const seg_w = sq_w / 6;
-  const _bind$4 = rainbow_stops.length;
+  const _bind$4 = rainbow_stops_len;
+  const _bind$5 = rainbow_stops_buf;
   let _tmp$3 = 0;
   while (true) {
     const idx = _tmp$3;
     if (idx < _bind$4) {
-      const item = rainbow_stops[idx];
+      const item = _bind$5[idx];
       const _c_start = item._2;
       const _c_end = item._3;
       const seg_x = sq_x + (idx + 0) * seg_w;
@@ -15881,7 +16947,8 @@ function _M0FP49LING7167111moon_2degui3src9composite21color__picker_2einner(ctx,
       _tmp$4 = BigInt.asUintN(64, _p$3.val) === BigInt.asUintN(64, alpha_id.val);
     }
     if (_tmp$4) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "ew-resize");
+      const _p$3 = "ew-resize";
+      ctx.cursor_icon = _p$3;
     }
     if (alpha_hovered && ctx.input.mouse_pressed) {
       _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, alpha_id);
@@ -15895,14 +16962,14 @@ function _M0FP49LING7167111moon_2degui3src9composite21color__picker_2einner(ctx,
         a = val_a < 0 ? 0 : val_a > 255 ? 255 : val_a;
       }
       if (ctx.input.mouse_released) {
-        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+        _M0MP49LING7167111moon_2degui3src4core9UIContext15set__active__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       }
     }
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), alpha_rect, _M0MP49LING7167111moon_2degui3src5color5Color10bg__subtle(), inner_radius);
-    const _bind$5 = _M0FP49LING7167111moon_2degui3src9composite12hsv__to__rgb(h, s, v);
-    const _cur_r = _bind$5._0;
-    const _cur_g = _bind$5._1;
-    const _cur_b = _bind$5._2;
+    const _bind$6 = _M0FP49LING7167111moon_2degui3src9composite12hsv__to__rgb(h, s, v);
+    const _cur_r = _bind$6._0;
+    const _cur_g = _bind$6._1;
+    const _cur_b = _bind$6._2;
     const c_start = _M0MP49LING7167111moon_2degui3src5color5Color4rgba(_cur_r, _cur_g, _cur_b, 0);
     const c_end = _M0MP49LING7167111moon_2degui3src5color5Color4rgba(_cur_r, _cur_g, _cur_b, 255);
     const p_start = _M0MP49LING7167111moon_2degui3src4math4Vec23new(sq_x, alpha_y);
@@ -15914,10 +16981,10 @@ function _M0FP49LING7167111moon_2degui3src9composite21color__picker_2einner(ctx,
     _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), alpha_thumb_center, 6 * scale, _M0MP49LING7167111moon_2degui3src5color5Color10bg__window());
     _M0MP49LING7167111moon_2degui3src4core7Painter19add__circle__stroke(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), alpha_thumb_center, 6 * scale, _M0MP49LING7167111moon_2degui3src5color5Color15border__default(), 1 * scale);
   }
-  const _bind$5 = _M0FP49LING7167111moon_2degui3src9composite12hsv__to__rgb(h, s, v);
-  const _final_r = _bind$5._0;
-  const _final_g = _bind$5._1;
-  const _final_b = _bind$5._2;
+  const _bind$6 = _M0FP49LING7167111moon_2degui3src9composite12hsv__to__rgb(h, s, v);
+  const _final_r = _bind$6._0;
+  const _final_g = _bind$6._1;
+  const _final_b = _bind$6._2;
   const updated_color = _M0MP49LING7167111moon_2degui3src5color5Color4rgba(_final_r, _final_g, _final_b, a);
   const footer_y = show_alpha ? hue_y + hue_h + 8 * scale + 12 * scale + 8 * scale : hue_y + hue_h + 8 * scale;
   const swatch_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(sq_x, footer_y, 22 * scale, 22 * scale);
@@ -15969,7 +17036,7 @@ function _M0FP49LING7167111moon_2degui3src9composite29color__picker__button_2ein
   }
   if (_resp.clicked || key_toggle) {
     if (is_open) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
     } else {
       _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _id);
     }
@@ -15985,7 +17052,7 @@ function _M0FP49LING7167111moon_2degui3src9composite29color__picker__button_2ein
     _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(ctx, prev_cursor);
     _M0MP49LING7167111moon_2degui3src4core9UIContext15end__foreground(ctx);
     if (_M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 3)) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 3);
     }
   }
@@ -15999,9 +17066,7 @@ function _M0FP49LING7167111moon_2degui3src9composite21cursor__to__line__col(text
   while (true) {
     const i = _tmp;
     if (i < limit) {
-      const _p = i >>> 0 < text.length ? text.charCodeAt(i) : $oob();
-      const _p$2 = 10;
-      if (_p === _p$2) {
+      if ((i >>> 0 < text.length ? text.charCodeAt(i) : $oob()) === 10) {
         line = line + 1 | 0;
         col = 0;
       } else {
@@ -16024,7 +17089,7 @@ function _M0FP49LING7167111moon_2degui3src9composite20hit__test__char__pos(ctx, 
   if (click_x >= total_w) {
     return len;
   }
-  const boundaries = [0];
+  const boundaries = new _M0TPB5ArrayGiE([0], 1);
   let idx = 0;
   while (true) {
     if (idx < len) {
@@ -16035,13 +17100,16 @@ function _M0FP49LING7167111moon_2degui3src9composite20hit__test__char__pos(ctx, 
       break;
     }
   }
-  const num_b = boundaries.length;
+  const num_b = boundaries.len;
   let low = 0;
   let high = num_b - 1 | 0;
   while (true) {
     if (low < high) {
       const mid = (low + high | 0) / 2 | 0;
-      const sub = _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, 0, _M0MPC15array5Array2atGiE(boundaries, mid));
+      if (mid < 0 || mid >= boundaries.len) {
+        $panic();
+      }
+      const sub = _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, 0, boundaries.buf[mid]);
       const w = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, sub, font_size).x;
       if (w < click_x) {
         low = mid + 1 | 0;
@@ -16053,11 +17121,19 @@ function _M0FP49LING7167111moon_2degui3src9composite20hit__test__char__pos(ctx, 
       break;
     }
   }
-  const c1 = _M0MPC15array5Array2atGiE(boundaries, low);
+  const _bind = low;
+  if (_bind < 0 || _bind >= boundaries.len) {
+    $panic();
+  }
+  const c1 = boundaries.buf[_bind];
   const w1 = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, 0, c1), font_size).x;
   const d1 = click_x > w1 ? click_x - w1 : w1 - click_x;
   if (low > 0) {
-    const c0 = _M0MPC15array5Array2atGiE(boundaries, low - 1 | 0);
+    const _bind$2 = low - 1 | 0;
+    if (_bind$2 < 0 || _bind$2 >= boundaries.len) {
+      $panic();
+    }
+    const c0 = boundaries.buf[_bind$2];
     const w0 = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, 0, c0), font_size).x;
     const d0 = click_x > w0 ? click_x - w0 : w0 - click_x;
     return d0 <= d1 ? c0 : c1;
@@ -16073,15 +17149,11 @@ function _M0FP49LING7167111moon_2degui3src9composite17is__comment__line(line) {
     if (i < len) {
       let _tmp$2;
       const _tmp$3 = i;
-      const _p = _tmp$3 >>> 0 < line.length ? line.charCodeAt(_tmp$3) : $oob();
-      const _p$2 = 32;
-      if (_p === _p$2) {
+      if ((_tmp$3 >>> 0 < line.length ? line.charCodeAt(_tmp$3) : $oob()) === 32) {
         _tmp$2 = true;
       } else {
         const _tmp$4 = i;
-        const _p$3 = _tmp$4 >>> 0 < line.length ? line.charCodeAt(_tmp$4) : $oob();
-        const _p$4 = 9;
-        _tmp$2 = _p$3 === _p$4;
+        _tmp$2 = (_tmp$4 >>> 0 < line.length ? line.charCodeAt(_tmp$4) : $oob()) === 9;
       }
       _tmp = _tmp$2;
     } else {
@@ -16097,13 +17169,9 @@ function _M0FP49LING7167111moon_2degui3src9composite17is__comment__line(line) {
   if ((i + 1 | 0) < len) {
     let _tmp;
     const _tmp$2 = i;
-    const _p = _tmp$2 >>> 0 < line.length ? line.charCodeAt(_tmp$2) : $oob();
-    const _p$2 = 47;
-    if (_p === _p$2) {
+    if ((_tmp$2 >>> 0 < line.length ? line.charCodeAt(_tmp$2) : $oob()) === 47) {
       const _tmp$3 = i + 1 | 0;
-      const _p$3 = _tmp$3 >>> 0 < line.length ? line.charCodeAt(_tmp$3) : $oob();
-      const _p$4 = 47;
-      _tmp = _p$3 === _p$4;
+      _tmp = (_tmp$3 >>> 0 < line.length ? line.charCodeAt(_tmp$3) : $oob()) === 47;
     } else {
       _tmp = false;
     }
@@ -16113,7 +17181,7 @@ function _M0FP49LING7167111moon_2degui3src9composite17is__comment__line(line) {
   }
 }
 function _M0FP49LING7167111moon_2degui3src9composite21line__col__to__cursor(lines, line, col) {
-  const num_lines = lines.length;
+  const num_lines = lines.len;
   if (num_lines === 0) {
     return 0;
   }
@@ -16123,29 +17191,34 @@ function _M0FP49LING7167111moon_2degui3src9composite21line__col__to__cursor(line
   while (true) {
     const i = _tmp;
     if (i < safe_line) {
-      pos = (pos + _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines, i).length | 0) + 1 | 0;
+      const _tmp$2 = pos;
+      if (i < 0 || i >= lines.len) {
+        $panic();
+      }
+      pos = (_tmp$2 + lines.buf[i].length | 0) + 1 | 0;
       _tmp = i + 1 | 0;
       continue;
     } else {
       break;
     }
   }
-  const line_len = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines, safe_line).length;
+  if (safe_line < 0 || safe_line >= lines.len) {
+    $panic();
+  }
+  const line_len = lines.buf[safe_line].length;
   const safe_col = col < 0 ? 0 : col > line_len ? line_len : col;
   return pos + safe_col | 0;
 }
 function _M0FP49LING7167111moon_2degui3src9composite12split__lines(text) {
-  const lines = [];
+  const lines = new _M0TPB5ArrayGsE([], 0);
   let start = 0;
   const len = text.length;
   let _tmp = 0;
   while (true) {
     const i = _tmp;
     if (i < len) {
-      const _p = i >>> 0 < text.length ? text.charCodeAt(i) : $oob();
-      const _p$2 = 10;
-      if (_p === _p$2) {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(lines, _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, start, i));
+      if ((i >>> 0 < text.length ? text.charCodeAt(i) : $oob()) === 10) {
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(lines, _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, start, i));
         start = i + 1 | 0;
       }
       _tmp = i + 1 | 0;
@@ -16154,7 +17227,7 @@ function _M0FP49LING7167111moon_2degui3src9composite12split__lines(text) {
       break;
     }
   }
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(lines, _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, start, len));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(lines, _M0FP49LING7167111moon_2degui3src9composite13string__slice(text, start, len));
   return lines;
 }
 function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, id_salt, text, size, show_line_numbers, read_only) {
@@ -16171,12 +17244,13 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
   const _rect = _bind._1;
   const _resp = _bind._2;
   if (_resp.hovered) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ctx, "text");
+    const _p = "text";
+    ctx.cursor_icon = _p;
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext19register__focusable(ctx, id);
   if (_resp.pressed || _resp.clicked) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext14request__focus(ctx, id);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(ctx);
+    ctx.last_caret_activity = ctx.time;
   }
   const is_focused = _M0MP49LING7167111moon_2degui3src4core9UIContext10has__focus(ctx, id);
   let cursor_pos = _M0MP49LING7167111moon_2degui3src4core9UIContext22get__text__cursor__pos(ctx, id, text.length);
@@ -16184,7 +17258,7 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
   let current_text = text;
   let lines = _M0FP49LING7167111moon_2degui3src9composite12split__lines(current_text);
   const scale = ctx.style.scale;
-  const ce_style = _M0MP49LING7167111moon_2degui3src9composite15CodeEditorStyle7defaultN6recordS3590;
+  const ce_style = _M0MP49LING7167111moon_2degui3src9composite15CodeEditorStyle7defaultN6recordS6948;
   const code_font_sz = ce_style.font_size * scale;
   const gutter_font_sz = ce_style.gutter_font_size * scale;
   const gutter_w = show_line_numbers ? ce_style.gutter_w * scale : 0;
@@ -16195,7 +17269,7 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
   if ((_resp.hovered || _resp.pressed) && ctx.input.scroll_delta.y !== 0) {
     scroll_y = scroll_y - ctx.input.scroll_delta.y;
   }
-  const total_lines = lines.length;
+  const total_lines = lines.len;
   const content_h = pad_top * 2 + (total_lines + 0) * line_h;
   const max_scroll = content_h > _rect.h ? content_h - _rect.h : 0;
   const code_x = _rect.x + gutter_w + pad_code_x;
@@ -16206,15 +17280,24 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
     click_line = 0;
   } else {
     const l = _M0MPC16double6Double7to__int(my / line_h);
-    click_line = l >= lines.length ? lines.length - 1 | 0 : l;
+    click_line = l >= lines.len ? lines.len - 1 | 0 : l;
   }
   const target_line = click_line < 0 ? 0 : click_line;
-  const line_str = target_line < lines.length ? _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines, target_line) : "";
+  let line_str;
+  if (target_line < lines.len) {
+    const _bind$2 = lines;
+    if (target_line < 0 || target_line >= _bind$2.len) {
+      $panic();
+    }
+    line_str = _bind$2.buf[target_line];
+  } else {
+    line_str = "";
+  }
   const target_col = _M0FP49LING7167111moon_2degui3src9composite20hit__test__char__pos(ctx, line_str, click_x, code_font_sz);
   const hit_cursor = _M0FP49LING7167111moon_2degui3src9composite21line__col__to__cursor(lines, target_line, target_col);
   if (ctx.input.mouse_pressed && (_resp.hovered || _resp.pressed)) {
     _M0MP49LING7167111moon_2degui3src4core9UIContext14request__focus(ctx, id);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(ctx);
+    ctx.last_caret_activity = ctx.time;
     if (ctx.input.modifiers.shift) {
       const _bind$2 = selection_anchor;
       if (_bind$2 === undefined) {
@@ -16297,13 +17380,13 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
       _tmp = _tmp$2;
     }
     if (_tmp) {
-      _M0MP49LING7167111moon_2degui3src4core9UIContext19reset__caret__blink(ctx);
+      ctx.last_caret_activity = ctx.time;
     }
     const shift_held = ctx.input.modifiers.shift;
     const ctrl_held = ctx.input.modifiers.ctrl || ctx.input.modifiers.meta;
     if (ctrl_held && _M0MP49LING7167111moon_2degui3src4core10InputState12key__pressed(ctx.input, 14)) {
       _M0MP49LING7167111moon_2degui3src4core10InputState12consume__key(ctx.input, 14);
-      selection_anchor = _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einnerN6constrS3591;
+      selection_anchor = _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einnerN6constrS6949;
       cursor_pos = current_text.length;
     }
     const _bind$2 = _M0FP49LING7167111moon_2degui3src9composite21cursor__to__line__col(current_text, cursor_pos);
@@ -16399,7 +17482,7 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
           selection_anchor = undefined;
         }
       }
-      if (_cur_line < (lines.length - 1 | 0)) {
+      if (_cur_line < (lines.len - 1 | 0)) {
         cursor_pos = _M0FP49LING7167111moon_2degui3src9composite21line__col__to__cursor(lines, _cur_line + 1 | 0, _cur_col);
       } else {
         cursor_pos = current_text.length;
@@ -16454,7 +17537,12 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
       if (ctrl_held) {
         cursor_pos = current_text.length;
       } else {
-        cursor_pos = _M0FP49LING7167111moon_2degui3src9composite21line__col__to__cursor(lines, _cur_line, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines, _cur_line).length);
+        const _tmp$2 = lines;
+        const _bind$3 = lines;
+        if (_cur_line < 0 || _cur_line >= _bind$3.len) {
+          $panic();
+        }
+        cursor_pos = _M0FP49LING7167111moon_2degui3src9composite21line__col__to__cursor(_tmp$2, _cur_line, _bind$3.buf[_cur_line].length);
       }
     }
     if (!read_only) {
@@ -16655,7 +17743,7 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), gutter_rect, _M0MP49LING7167111moon_2degui3src5color5Color10bg__subtle(), 0);
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(_M0MP49LING7167111moon_2degui3src4core9UIContext7painter(ctx), _M0MP49LING7167111moon_2degui3src4math4Vec23new(_rect.x + gutter_w, _rect.y), _M0MP49LING7167111moon_2degui3src4math4Vec23new(_rect.x + gutter_w, _rect.y + _rect.h), _M0MP49LING7167111moon_2degui3src5color5Color13border__muted(), 1);
   }
-  if (is_focused && (!has_selection && _active_line < lines.length)) {
+  if (is_focused && (!has_selection && _active_line < lines.len)) {
     const active_y = _rect.y + pad_top + (_active_line + 0) * line_h - scroll_y;
     if (active_y + line_h >= _rect.y && active_y <= _rect.y + _rect.h) {
       const wash_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(_rect.x + gutter_w + 1, active_y, _rect.w - gutter_w - 2, line_h);
@@ -16667,8 +17755,12 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
     let _tmp = 0;
     while (true) {
       const idx = _tmp;
-      if (idx < lines.length) {
-        const line_len = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines, idx).length;
+      if (idx < lines.len) {
+        const _bind$3 = lines;
+        if (idx < 0 || idx >= _bind$3.len) {
+          $panic();
+        }
+        const line_len = _bind$3.buf[idx].length;
         const line_start = offset;
         const line_end = offset + line_len | 0;
         offset = line_end + 1 | 0;
@@ -16677,8 +17769,16 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
         if (o_start < o_end) {
           const line_y = _rect.y + pad_top + (idx + 0) * line_h - scroll_y;
           if (line_y + line_h >= _rect.y && line_y <= _rect.y + _rect.h) {
-            const pre = _M0FP49LING7167111moon_2degui3src9composite13string__slice(_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines, idx), 0, o_start - line_start | 0);
-            const sel = _M0FP49LING7167111moon_2degui3src9composite13string__slice(_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines, idx), o_start - line_start | 0, o_end - line_start | 0);
+            const _bind$4 = lines;
+            if (idx < 0 || idx >= _bind$4.len) {
+              $panic();
+            }
+            const pre = _M0FP49LING7167111moon_2degui3src9composite13string__slice(_bind$4.buf[idx], 0, o_start - line_start | 0);
+            const _bind$5 = lines;
+            if (idx < 0 || idx >= _bind$5.len) {
+              $panic();
+            }
+            const sel = _M0FP49LING7167111moon_2degui3src9composite13string__slice(_bind$5.buf[idx], o_start - line_start | 0, o_end - line_start | 0);
             const pre_w = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, pre, code_font_sz).x;
             const sel_w = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, sel, code_font_sz).x;
             const sel_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(code_x + pre_w, line_y, sel_w, line_h);
@@ -16695,9 +17795,13 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
   let _tmp = 0;
   while (true) {
     const idx = _tmp;
-    if (idx < lines.length) {
+    if (idx < lines.len) {
       _L$2: {
-        const line_text = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines, idx);
+        const _bind$3 = lines;
+        if (idx < 0 || idx >= _bind$3.len) {
+          $panic();
+        }
+        const line_text = _bind$3.buf[idx];
         const line_y = _rect.y + pad_top + (idx + 0) * line_h - scroll_y;
         if (line_y + line_h < _rect.y) {
           break _L$2;
@@ -16722,8 +17826,12 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
       break;
     }
   }
-  if (is_focused && (_M0MP49LING7167111moon_2degui3src4core9UIContext18is__caret__visible(ctx) && _active_line < lines.length)) {
-    const active_str = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines, _active_line);
+  if (is_focused && (_M0MP49LING7167111moon_2degui3src4core9UIContext18is__caret__visible(ctx) && _active_line < lines.len)) {
+    const _bind$3 = lines;
+    if (_active_line < 0 || _active_line >= _bind$3.len) {
+      $panic();
+    }
+    const active_str = _bind$3.buf[_active_line];
     const prefix = _M0FP49LING7167111moon_2degui3src9composite13string__slice(active_str, 0, _active_col);
     const prefix_w = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ctx, prefix, code_font_sz).x;
     const caret_x = _rect.x + gutter_w + pad_code_x + prefix_w;
@@ -16750,33 +17858,28 @@ function _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ctx, 
   return { _0: current_text, _1: editor_resp };
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas26build__studio__tree__nodes() {
-  return [_M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("root", "moon-project", [_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("moon_mod", "moon.mod", "📦"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("readme_md", "README.md", "📝"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("src", "src", [_M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("core", "core", [_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("context_mbt", "context.mbt", "📄")], "📁"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("widgets", "widgets", [_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("steps_mbt", "steps.mbt", "📄")], "📁"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("draw", "draw", [_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("mesh_mbt", "mesh.mbt", "📄")], "📁")], "📁")], "📂")];
+  return new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([_M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("root", "moon-project", new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("moon_mod", "moon.mod", "📦"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("readme_md", "README.md", "📝"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("src", "src", new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([_M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("core", "core", new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("context_mbt", "context.mbt", "📄")], 1), "📁"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("widgets", "widgets", new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("steps_mbt", "steps.mbt", "📄")], 1), "📁"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("draw", "draw", new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("mesh_mbt", "mesh.mbt", "📄")], 1), "📁")], 3), "📁")], 3), "📂")], 1);
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas24execute__studio__command(state, cmd) {
-  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine(`$ ${cmd}`, _M0MP49LING7167111moon_2degui3src5color5Color13accent__hover()));
+  _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine(`$ ${cmd}`, _M0MP49LING7167111moon_2degui3src5color5Color13accent__hover()));
   if (cmd === "moon test") {
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Running moon check ...", _M0MP49LING7167111moon_2degui3src5color5Color11text__muted()));
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Finished. moon: ran 4 tasks, now up to date", _M0MP49LING7167111moon_2degui3src5color5Color15text__secondary()));
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Total tests: 335, passed: 335, failed: 0.", _M0MP49LING7167111moon_2degui3src5color5Color7success()));
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("✓ All whitebox & integration test suites passed cleanly.", _M0MP49LING7167111moon_2degui3src5color5Color7success()));
+    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Example output · 391 tests passed on MoonBit 1.0 RC3.", _M0MP49LING7167111moon_2degui3src5color5Color7success()));
     return;
   } else {
     if (cmd === "moon fmt") {
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Running moon fmt ...", _M0MP49LING7167111moon_2degui3src5color5Color11text__muted()));
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Finished. Formatted all MoonBit source blocks cleanly.", _M0MP49LING7167111moon_2degui3src5color5Color7success()));
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Example output · Finished. moon: no work to do", _M0MP49LING7167111moon_2degui3src5color5Color7success()));
       return;
     } else {
       if (cmd === "moon check") {
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Running moon check --target wasm-gc ...", _M0MP49LING7167111moon_2degui3src5color5Color11text__muted()));
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Finished. 11 tasks checked, 0 type errors, 0 warnings.", _M0MP49LING7167111moon_2degui3src5color5Color7success()));
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Example output · No warnings or errors.", _M0MP49LING7167111moon_2degui3src5color5Color7success()));
         return;
       } else {
         if (cmd === "clear") {
-          _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines);
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Terminal log cleared.", _M0MP49LING7167111moon_2degui3src5color5Color11text__muted()));
+          _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(state.terminal_lines);
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Terminal log cleared.", _M0MP49LING7167111moon_2degui3src5color5Color11text__muted()));
           return;
         } else {
-          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Available studio commands: moon test, moon fmt, moon check, clear", _M0MP49LING7167111moon_2degui3src5color5Color11text__muted()));
+          _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Available studio commands: moon test, moon fmt, moon check, clear", _M0MP49LING7167111moon_2degui3src5color5Color11text__muted()));
           return;
         }
       }
@@ -16788,8 +17891,12 @@ function _M0FP49LING7167111moon_2degui8examples6canvas24open__or__activate__file
   let _tmp = 0;
   while (true) {
     const i = _tmp;
-    if (i < state.files.length) {
-      if (_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(state.files, i).id === file_id) {
+    if (i < state.files.len) {
+      const _bind = state.files;
+      if (i < 0 || i >= _bind.len) {
+        $panic();
+      }
+      if (_bind.buf[i].id === file_id) {
         target_idx = i;
         break;
       }
@@ -16806,8 +17913,12 @@ function _M0FP49LING7167111moon_2degui8examples6canvas24open__or__activate__file
   let _tmp$2 = 0;
   while (true) {
     const i = _tmp$2;
-    if (i < state.open_tabs.length) {
-      if (_M0MPC15array5Array2atGiE(state.open_tabs, i) === target_idx) {
+    if (i < state.open_tabs.len) {
+      const _bind = state.open_tabs;
+      if (i < 0 || i >= _bind.len) {
+        $panic();
+      }
+      if (_bind.buf[i] === target_idx) {
         tab_pos = i;
         break;
       }
@@ -16822,53 +17933,53 @@ function _M0FP49LING7167111moon_2degui8examples6canvas24open__or__activate__file
     return;
   } else {
     _M0MPC15array5Array4pushGiE(state.open_tabs, target_idx);
-    state.active_tab = state.open_tabs.length - 1 | 0;
+    state.active_tab = state.open_tabs.len - 1 | 0;
     return;
   }
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas9host__key(name) {
   switch (name) {
     case "Tab": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1629;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7116;
     }
     case "Enter": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1630;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7117;
     }
     case "Escape": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1631;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7118;
     }
     case " ": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1632;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7119;
     }
     case "ArrowUp": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1633;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7120;
     }
     case "ArrowDown": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1634;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7121;
     }
     case "ArrowLeft": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1635;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7122;
     }
     case "ArrowRight": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1636;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7123;
     }
     case "PageUp": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1637;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7124;
     }
     case "PageDown": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1638;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7125;
     }
     case "Home": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1639;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7126;
     }
     case "End": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1640;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7127;
     }
     case "Backspace": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1641;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7128;
     }
     case "Delete": {
-      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS1642;
+      return _M0FP49LING7167111moon_2degui8examples6canvas9host__keyN6constrS7129;
     }
     default: {
       return undefined;
@@ -16876,20 +17987,21 @@ function _M0FP49LING7167111moon_2degui8examples6canvas9host__key(name) {
   }
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas24host__raw__input_2einner(mouse_x, mouse_y, mouse_down, text_input, keys_pressed, keys_released, mod_flags, scroll_dy, mouse_secondary_down) {
-  const mods = _M0MP49LING7167111moon_2degui3src4core9Modifiers3new((mod_flags & 2) !== 0, (mod_flags & 1) !== 0, (mod_flags & 4) !== 0, (mod_flags & 8) !== 0);
-  const events = [];
-  const _bind = keys_pressed.length;
+  const mods = _M0MP49LING7167111moon_2degui3src4core9Modifiers3new((mod_flags & 1) !== 0, (mod_flags & 2) !== 0, (mod_flags & 4) !== 0, (mod_flags & 8) !== 0);
+  const events = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src4core5EventE([], 0);
+  const _bind = keys_pressed.len;
+  const _bind$2 = keys_pressed.buf;
   let _tmp = 0;
   while (true) {
     const _ = _tmp;
     if (_ < _bind) {
-      const name = keys_pressed[_];
-      const _bind$2 = _M0FP49LING7167111moon_2degui8examples6canvas9host__key(name);
-      if (_bind$2 === undefined) {
+      const name = _bind$2[_];
+      const _bind$3 = _M0FP49LING7167111moon_2degui8examples6canvas9host__key(name);
+      if (_bind$3 === undefined) {
       } else {
-        const _Some = _bind$2;
+        const _Some = _bind$3;
         const _key = _Some;
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(events, new _M0DTP49LING7167111moon_2degui3src4core5Event3Key(_key, true, mods));
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(events, new _M0DTP49LING7167111moon_2degui3src4core5Event3Key(_key, true, mods));
       }
       _tmp = _ + 1 | 0;
       continue;
@@ -16897,18 +18009,19 @@ function _M0FP49LING7167111moon_2degui8examples6canvas24host__raw__input_2einner
       break;
     }
   }
-  const _bind$2 = keys_released.length;
+  const _bind$3 = keys_released.len;
+  const _bind$4 = keys_released.buf;
   let _tmp$2 = 0;
   while (true) {
     const _ = _tmp$2;
-    if (_ < _bind$2) {
-      const name = keys_released[_];
-      const _bind$3 = _M0FP49LING7167111moon_2degui8examples6canvas9host__key(name);
-      if (_bind$3 === undefined) {
+    if (_ < _bind$3) {
+      const name = _bind$4[_];
+      const _bind$5 = _M0FP49LING7167111moon_2degui8examples6canvas9host__key(name);
+      if (_bind$5 === undefined) {
       } else {
-        const _Some = _bind$3;
+        const _Some = _bind$5;
         const _key = _Some;
-        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(events, new _M0DTP49LING7167111moon_2degui3src4core5Event3Key(_key, false, mods));
+        _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(events, new _M0DTP49LING7167111moon_2degui3src4core5Event3Key(_key, false, mods));
       }
       _tmp$2 = _ + 1 | 0;
       continue;
@@ -16917,13 +18030,14 @@ function _M0FP49LING7167111moon_2degui8examples6canvas24host__raw__input_2einner
     }
   }
   if (!(text_input === "")) {
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(events, new _M0DTP49LING7167111moon_2degui3src4core5Event9TextInput(text_input));
+    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(events, new _M0DTP49LING7167111moon_2degui3src4core5Event9TextInput(text_input));
   }
   return _M0MP49LING7167111moon_2degui3src4core8RawInput20with__events_2einner(_M0MP49LING7167111moon_2degui3src4math4Vec23new(mouse_x, mouse_y), mouse_down, _M0MP49LING7167111moon_2degui3src4math4Vec23new(0, scroll_dy), events, "", mods, mouse_secondary_down, 0.0166);
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(cur_w, cur_h, mouse_x, mouse_y, mouse_down, scroll_dy, text_input, keys_pressed, keys_released, mod_flags, mouse_secondary_down) {
   if (!_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.initialized) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext10set__theme(_M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx, _M0MP49LING7167111moon_2degui3src4core5Theme11slate__dark());
+    const _p = _M0MP49LING7167111moon_2degui3src4core5Theme11slate__dark();
+    _M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx.theme = _p;
     _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.initialized = true;
   }
   if (_M0MPC15array5Array8containsGsE(keys_pressed, "p") && ((mod_flags & 1) !== 0 || (mod_flags & 8) !== 0)) {
@@ -16935,7 +18049,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(cur
   const scale = _M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx.style.scale;
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, _M0MP49LING7167111moon_2degui3src4math4Rect3new(0, 0, cur_w, cur_h), _M0MP49LING7167111moon_2degui3src5color5Color3hex(1579032), 0);
   const top_bar_h = 36 * scale;
-  const status_bar_h = 24 * scale;
+  const status_bar_h = _M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx.style.control_h_sm * scale;
   const main_h = cur_h - top_bar_h - status_bar_h;
   _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(_M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(0, 0));
   _M0MP49LING7167111moon_2degui3src4core9UIContext21set__available__width(_M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx, cur_w);
@@ -16951,7 +18065,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(cur
     _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(painter, _M0MP49LING7167111moon_2degui3src4math4Vec23new(icon_center.x + 2.5 * scale, icon_center.y - 1.5 * scale), 4.2 * scale, _M0MP49LING7167111moon_2degui3src5color5Color3hex(988970));
     _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(row, _M0MP49LING7167111moon_2degui3src4math4Vec23new(20 * scale, 24 * scale));
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 4 * scale);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(row, "moon-egui", _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS38);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(row, "moon-egui", _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS2318);
     const badge_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(_M0MP49LING7167111moon_2degui3src4core9UIContext6cursor(row).x, _M0MP49LING7167111moon_2degui3src4core9UIContext6cursor(row).y + 3 * scale, 50 * scale, 18 * scale);
     _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, badge_rect, _M0MP49LING7167111moon_2degui3src5color5Color3hex(1976635), 9 * scale);
     _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(painter, badge_rect, _M0MP49LING7167111moon_2degui3src5color5Color3hex(3359061), 1, 9 * scale);
@@ -16959,7 +18073,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(cur
     _M0MP49LING7167111moon_2degui3src4core9UIContext15allocate__space(row, _M0MP49LING7167111moon_2degui3src4math4Vec23new(50 * scale, 24 * scale));
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 16 * scale);
     if (_M0IP49LING7167111moon_2degui3src7widgets6ButtonP49LING7167111moon_2degui3src4core6Widget2ui(_M0MP49LING7167111moon_2degui3src7widgets6Button4size(_M0MP49LING7167111moon_2degui3src7widgets6Button3new("文件"), _M0MP49LING7167111moon_2degui3src4math4Vec23new(0, 24 * scale)), row).clicked) {
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Menu: File -> All open buffers saved.", _M0MP49LING7167111moon_2degui3src5color5Color15text__secondary()));
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.terminal_lines, new _M0TP49LING7167111moon_2degui8examples6canvas12TerminalLine("Menu: File -> All open buffers saved.", _M0MP49LING7167111moon_2degui3src5color5Color15text__secondary()));
     }
     if (_M0IP49LING7167111moon_2degui3src7widgets6ButtonP49LING7167111moon_2degui3src4core6Widget2ui(_M0MP49LING7167111moon_2degui3src7widgets6Button4size(_M0MP49LING7167111moon_2degui3src7widgets6Button3new("编辑"), _M0MP49LING7167111moon_2degui3src4math4Vec23new(0, 24 * scale)), row).clicked) {
       _M0FP49LING7167111moon_2degui8examples6canvas24execute__studio__command(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state, "moon fmt");
@@ -16992,9 +18106,18 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(cur
     _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(left_ctx);
     const nodes = _M0FP49LING7167111moon_2degui8examples6canvas26build__studio__tree__nodes();
     let active_file_id;
-    if (_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.length > 0 && _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab < _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.length) {
-      const f_idx = _M0MPC15array5Array2atGiE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs, _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab);
-      active_file_id = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files, f_idx).id;
+    if (_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.len > 0 && _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab < _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.len) {
+      const _bind = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs;
+      const _bind$2 = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab;
+      if (_bind$2 < 0 || _bind$2 >= _bind.len) {
+        $panic();
+      }
+      const f_idx = _bind.buf[_bind$2];
+      const _bind$3 = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files;
+      if (f_idx < 0 || f_idx >= _bind$3.len) {
+        $panic();
+      }
+      active_file_id = _bind$3.buf[f_idx].id;
     } else {
       active_file_id = undefined;
     }
@@ -17021,9 +18144,17 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(cur
         let _tmp = 0;
         while (true) {
           const t_idx = _tmp;
-          if (t_idx < _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.length) {
-            const f_idx = _M0MPC15array5Array2atGiE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs, t_idx);
-            const file = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files, f_idx);
+          if (t_idx < _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.len) {
+            const _bind = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs;
+            if (t_idx < 0 || t_idx >= _bind.len) {
+              $panic();
+            }
+            const f_idx = _bind.buf[t_idx];
+            const _bind$2 = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files;
+            if (f_idx < 0 || f_idx >= _bind$2.len) {
+              $panic();
+            }
+            const file = _bind$2.buf[f_idx];
             const is_active = t_idx === _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab;
             const tab_title = is_active ? `● ${file.name}` : file.name;
             const tab_btn = _M0IP49LING7167111moon_2degui3src7widgets6ButtonP49LING7167111moon_2degui3src4core6Widget2ui(_M0MP49LING7167111moon_2degui3src7widgets6Button7primary(_M0MP49LING7167111moon_2degui3src7widgets6Button4size(_M0MP49LING7167111moon_2degui3src7widgets6Button3new(tab_title), _M0MP49LING7167111moon_2degui3src4math4Vec23new(0, 24 * scale)), is_active), tab_row);
@@ -17042,21 +18173,47 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(cur
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, _M0MP49LING7167111moon_2degui3src4math4Rect3new(ed_rect.x, breadcrumb_y, ed_rect.w, breadcrumb_h), _M0MP49LING7167111moon_2degui3src5color5Color3hex(2039583), 0);
       _M0MP49LING7167111moon_2degui3src4core7Painter9add__line(painter, _M0MP49LING7167111moon_2degui3src4math4Vec23new(ed_rect.x, breadcrumb_y + breadcrumb_h), _M0MP49LING7167111moon_2degui3src4math4Vec23new(ed_rect.x + ed_rect.w, breadcrumb_y + breadcrumb_h), _M0MP49LING7167111moon_2degui3src5color5Color3hex(2631720), 1);
       _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(ed_ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(ed_rect.x + 12 * scale, breadcrumb_y + 4 * scale));
-      if (_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.length > 0 && _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab < _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.length) {
-        const f_idx = _M0MPC15array5Array2atGiE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs, _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab);
-        const path_str = `moon-project > ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files, f_idx).path}`;
+      if (_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.len > 0 && _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab < _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.len) {
+        const _bind = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs;
+        const _bind$2 = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab;
+        if (_bind$2 < 0 || _bind$2 >= _bind.len) {
+          $panic();
+        }
+        const f_idx = _bind.buf[_bind$2];
+        const _bind$3 = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files;
+        if (f_idx < 0 || f_idx >= _bind$3.len) {
+          $panic();
+        }
+        const path_str = `moon-project > ${_bind$3.buf[f_idx].path}`;
         _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ed_ctx, path_str, _M0MP49LING7167111moon_2degui3src5color5Color15text__secondary());
       }
       const editor_y = breadcrumb_y + breadcrumb_h;
       const editor_h = ed_rect.h - (tab_bar_h + breadcrumb_h);
       _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(ed_ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(ed_rect.x, editor_y));
       _M0MP49LING7167111moon_2degui3src4core9UIContext21set__available__width(ed_ctx, ed_rect.w);
-      if (_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.length > 0 && _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab < _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.length) {
-        const f_idx = _M0MPC15array5Array2atGiE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs, _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab);
-        const current_text = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files, f_idx).content;
-        const _bind = _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ed_ctx, `code_ed_${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files, f_idx).id}`, current_text, _M0MP49LING7167111moon_2degui3src4math4Vec23new(ed_rect.w, editor_h), true, false);
-        const _new_text = _bind._0;
-        _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files, f_idx).content = _new_text;
+      if (_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.len > 0 && _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab < _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs.len) {
+        const _bind = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.open_tabs;
+        const _bind$2 = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.active_tab;
+        if (_bind$2 < 0 || _bind$2 >= _bind.len) {
+          $panic();
+        }
+        const f_idx = _bind.buf[_bind$2];
+        const _bind$3 = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files;
+        if (f_idx < 0 || f_idx >= _bind$3.len) {
+          $panic();
+        }
+        const current_text = _bind$3.buf[f_idx].content;
+        const _bind$4 = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files;
+        if (f_idx < 0 || f_idx >= _bind$4.len) {
+          $panic();
+        }
+        const _bind$5 = _M0FP49LING7167111moon_2degui3src9composite20code__editor_2einner(ed_ctx, `code_ed_${_bind$4.buf[f_idx].id}`, current_text, _M0MP49LING7167111moon_2degui3src4math4Vec23new(ed_rect.w, editor_h), true, false);
+        const _new_text = _bind$5._0;
+        const _bind$6 = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.files;
+        if (f_idx < 0 || f_idx >= _bind$6.len) {
+          $panic();
+        }
+        _bind$6.buf[f_idx].content = _new_text;
         return;
       } else {
         return;
@@ -17091,12 +18248,15 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(cur
       _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(term_ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(term_rect.x + 12 * scale, term_body_y));
       _M0MP49LING7167111moon_2degui3src4core9UIContext21set__available__width(term_ctx, term_rect.w - 24 * scale);
       const lines_to_show = _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.terminal_lines;
-      const start_idx = lines_to_show.length > 8 ? lines_to_show.length - 8 | 0 : 0;
+      const start_idx = lines_to_show.len > 8 ? lines_to_show.len - 8 | 0 : 0;
       let _tmp = start_idx;
       while (true) {
         const l_idx = _tmp;
-        if (l_idx < lines_to_show.length) {
-          const line = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(lines_to_show, l_idx);
+        if (l_idx < lines_to_show.len) {
+          if (l_idx < 0 || l_idx >= lines_to_show.len) {
+            $panic();
+          }
+          const line = lines_to_show.buf[l_idx];
           _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(term_ctx, line.text, line.color);
           _tmp = l_idx + 1 | 0;
           continue;
@@ -17107,22 +18267,26 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(cur
     });
   });
   const status_y = cur_h - status_bar_h;
-  _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, _M0MP49LING7167111moon_2degui3src4math4Rect3new(0, status_y, cur_w, status_bar_h), _M0MP49LING7167111moon_2degui3src5color5Color3hex(31436), 0);
-  _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(_M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(12 * scale, status_y + 4 * scale));
-  _M0MP49LING7167111moon_2degui3src4core9UIContext21set__available__width(_M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx, cur_w - 24 * scale);
+  _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, _M0MP49LING7167111moon_2degui3src4math4Rect3new(0, status_y, cur_w, status_bar_h), _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary(), 0);
+  const inset = _M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx.style.spacing_md * scale;
+  _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(_M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(inset, status_y + _M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx.style.spacing_xs * scale));
+  _M0MP49LING7167111moon_2degui3src4core9UIContext21set__available__width(_M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx, cur_w - inset * 2);
   _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(_M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx, (stat_row) => {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(stat_row, "⎇ main*", _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS38);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(stat_row, 14 * scale);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(stat_row, "✓ 391 / 391 Tests Passed", _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS38);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(stat_row, 14 * scale);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(stat_row, "MoonBit v0.6.0", _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS38);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(stat_row, 14 * scale);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(stat_row, "WebAssembly (wasm-gc)", _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS38);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(stat_row, 14 * scale);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(stat_row, "60 FPS Immediate Mode Canvas", _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS38);
+    const fg = _M0MP49LING7167111moon_2degui3src5color5Color13text__inverse();
+    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(stat_row, "moon-egui v0.6.1", fg);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(stat_row, inset);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(stat_row, "MoonBit 1.0 RC3", fg);
+    const backend_width = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(stat_row, _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einnerN7backendS7158, stat_row.style.font_normal * scale).x;
+    if (_M0MP49LING7167111moon_2degui3src4core9UIContext6cursor(stat_row).x + inset + backend_width <= cur_w - inset) {
+      _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(stat_row, inset);
+      _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(stat_row, _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einnerN7backendS7158, fg);
+      return;
+    } else {
+      return;
+    }
   });
   if (_M0FP49LING7167111moon_2degui8examples6canvas13studio__state.cmd_palette_open) {
-    const cmd_items = [_M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("open_steps", "Open src/widgets/steps.mbt", "File", "Enter"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("open_mesh", "Open src/draw/mesh.mbt", "File", "Enter"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("open_context", "Open src/core/context.mbt", "File", "Enter"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("open_mod", "Open moon.mod", "File", "Enter"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("cmd_test", "Run moon test", "Command", "F5"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("cmd_fmt", "Run moon fmt", "Command", "Shift+Alt+F"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("cmd_check", "Run moon check", "Command", ""), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("cmd_clear", "Clear Terminal", "Terminal", "")];
+    const cmd_items = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite11CommandItemE([_M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("open_steps", "Open src/widgets/steps.mbt", "File", "Enter"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("open_mesh", "Open src/draw/mesh.mbt", "File", "Enter"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("open_context", "Open src/core/context.mbt", "File", "Enter"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("open_mod", "Open moon.mod", "File", "Enter"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("cmd_test", "Run moon test", "Command", "F5"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("cmd_fmt", "Run moon fmt", "Command", "Shift+Alt+F"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("cmd_check", "Run moon check", "Command", ""), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("cmd_clear", "Clear Terminal", "Terminal", "")], 8);
     const pal_resp = _M0FP49LING7167111moon_2degui3src9composite24command__palette_2einner(_M0FP49LING7167111moon_2degui8examples6canvas11studio__ctx, _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.cmd_palette_open, _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.cmd_query, cmd_items, _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.cmd_index, _M0MP49LING7167111moon_2degui3src4math4Vec23new(cur_w, cur_h));
     _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.cmd_palette_open = pal_resp.open;
     _M0FP49LING7167111moon_2degui8examples6canvas13studio__state.cmd_query = pal_resp.query;
@@ -17302,7 +18466,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas17panel__input__tab(ui, st
     _M0FP49LING7167111moon_2degui3src7widgets7tooltip(ui, "输入序号后按回车，选中该节点");
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(ui);
-  const _bind$2 = _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ui, "jump_after", "跳转后", state.jump_after, ["仅选中", "居中", "居中并放大"]);
+  const _bind$2 = _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ui, "jump_after", "跳转后", state.jump_after, new _M0TPB5ArrayGsE(["仅选中", "居中", "居中并放大"], 3));
   const _new_after = _bind$2._0;
   state.jump_after = _new_after;
   _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(ui);
@@ -17330,7 +18494,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas22render__studio__window(c
   const initial = _M0MP49LING7167111moon_2degui3src4math4Vec23new(parked_x > 20 ? parked_x : 20, 70);
   const viewport = _M0MP49LING7167111moon_2degui3src4math4Rect3new(0, 0, cur_w, cur_h);
   _M0FP49LING7167111moon_2degui3src7widgets6window(ctx, "控制面板", initial, _M0MP49LING7167111moon_2degui3src4math4Vec23new(win_w, win_h), (ui) => {
-    const _bind = _M0FP49LING7167111moon_2degui3src7widgets8tab__bar(ui, "panel_tabs", ["视图", "输入"], state.panel_tab);
+    const _bind = _M0FP49LING7167111moon_2degui3src7widgets8tab__bar(ui, "panel_tabs", new _M0TPB5ArrayGsE(["视图", "输入"], 2), state.panel_tab);
     const _new_tab = _bind._0;
     state.panel_tab = _new_tab;
     _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(ui);
@@ -17477,7 +18641,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas19mines__number__font(cell
 }
 function _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld3new(seed) {
   const _bind = [];
-  return new _M0TP49LING7167111moon_2degui8examples6canvas9MineWorld(seed, _M0MPB3Map3MapGmRP49LING7167111moon_2degui8examples6canvas9MineChunkE(new _M0TPB9ArrayViewGUmRP49LING7167111moon_2degui8examples6canvas9MineChunkEE(_bind, 0, 0), _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld3newN6constrS1643), [], 0, 0, 0, 0, undefined);
+  return new _M0TP49LING7167111moon_2degui8examples6canvas9MineWorld(seed, _M0MPB3Map3MapGmRP49LING7167111moon_2degui8examples6canvas9MineChunkE(new _M0TPB9ArrayViewGUmRP49LING7167111moon_2degui8examples6canvas9MineChunkEE(_bind, 0, 0), _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld3newN6constrS7395), new _M0TPB5ArrayGUiiEE([], 0), 0, 0, 0, 0, undefined);
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas20mines__number__color(n) {
   return n === 1 ? _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary() : n === 2 ? _M0MP49LING7167111moon_2degui3src5color5Color7success() : n === 3 ? _M0MP49LING7167111moon_2degui3src5color5Color7warning() : n === 4 ? _M0MP49LING7167111moon_2degui3src5color5Color6danger() : n <= 7 ? _M0MP49LING7167111moon_2degui3src5color5Color12text__strong() : _M0MP49LING7167111moon_2degui3src5color5Color15text__secondary();
@@ -17521,12 +18685,15 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__footer__b
   _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(ctx, (row) => {
     let coords_str;
     if (in_board) {
-      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(12);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "光标: (");
+      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+      const _p = "光标: (";
+      _string_builder.val = `${_string_builder.val}${_p}`;
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, tx);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, ", ");
+      const _p$2 = ", ";
+      _string_builder.val = `${_string_builder.val}${_p$2}`;
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, ty);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, ")");
+      const _p$3 = ")";
+      _string_builder.val = `${_string_builder.val}${_p$3}`;
       coords_str = _string_builder.val;
     } else {
       coords_str = "光标: —";
@@ -17536,12 +18703,15 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__footer__b
     _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(row);
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 6 * scale);
     const on_screen = Math.imul(view_cols, view_rows) | 0;
-    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(15);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "视口: ");
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p = "视口: ";
+    _string_builder.val = `${_string_builder.val}${_p}`;
     _M0MPB13StringBuilder13write__objectGiE(_string_builder, view_cols);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, " × ");
+    const _p$2 = " × ";
+    _string_builder.val = `${_string_builder.val}${_p$2}`;
     _M0MPB13StringBuilder13write__objectGiE(_string_builder, view_rows);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, " = ");
+    const _p$3 = " = ";
+    _string_builder.val = `${_string_builder.val}${_p$3}`;
     _M0MPB13StringBuilder13write__objectGiE(_string_builder, on_screen);
     const view_str = _string_builder.val;
     _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(row, view_str, ctx.theme.text_secondary);
@@ -17549,25 +18719,27 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__footer__b
     _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(row);
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 6 * scale);
     const ratio = on_screen > 0 ? 655360000 / on_screen | 0 : 0;
-    const _string_builder$2 = _M0MPB13StringBuilder21StringBuilder_2einner(33);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder$2, "全场: 25,600 × 25,600 (≈ 1/");
+    const _string_builder$2 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p$4 = "全场: 25,600 × 25,600 (≈ 1/";
+    _string_builder$2.val = `${_string_builder$2.val}${_p$4}`;
     _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, ratio);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder$2, ")");
+    const _p$5 = ")";
+    _string_builder$2.val = `${_string_builder$2.val}${_p$5}`;
     const domain_str = _string_builder$2.val;
     _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(row, domain_str, ctx.theme.text_secondary);
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 6 * scale);
     _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(row);
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 6 * scale);
     let state_str;
-    const _p = st.world;
-    if (_p.queue_head < _p.queue.length) {
+    const _p$6 = st.world;
+    if (_p$6.queue_head < _p$6.queue.len) {
       state_str = "状态: 展开中";
     } else {
       state_str = "状态: 就绪";
     }
     let _tmp;
-    const _p$2 = st.world;
-    if (_p$2.queue_head < _p$2.queue.length) {
+    const _p$7 = st.world;
+    if (_p$7.queue_head < _p$7.queue.len) {
       _tmp = _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary();
     } else {
       _tmp = ctx.theme.text_muted;
@@ -17618,7 +18790,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__footer__b
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 8 * scale);
     _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(row);
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 6 * scale);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(row, _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__footer__barN6legendS682, ctx.theme.text_muted);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(row, _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__footer__barN6legendS7416, ctx.theme.text_muted);
   });
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__header__bar(ctx, st, vp_w, vp_h, top_bar_h) {
@@ -17657,9 +18829,10 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__header__b
       _M0FP49LING7167111moon_2degui8examples6canvas18mines__zoom__about(st, vp_w * 0.5, vp_h * 0.5, 0.83333333333333337);
     }
     const zoom_pct = _M0MPC16double6Double7to__int(_M0MPC16double6Double5round(st.cell / 22 * 100));
-    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(1);
+    const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
     _M0MPB13StringBuilder13write__objectGiE(_string_builder, zoom_pct);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "%");
+    const _p = "%";
+    _string_builder.val = `${_string_builder.val}${_p}`;
     if (_M0FP49LING7167111moon_2degui3src7widgets13button__sized(row, _string_builder.val, _M0MP49LING7167111moon_2degui3src4math4Vec23new(48 * scale, 24 * scale)).clicked) {
       _M0FP49LING7167111moon_2degui8examples6canvas18mines__zoom__about(st, vp_w * 0.5, vp_h * 0.5, 22 / st.cell);
     }
@@ -17673,9 +18846,9 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__header__b
       _M0FP49LING7167111moon_2degui8examples6canvas21mines__centre__camera(st, vp_w, vp_h);
     }
     if (_M0FP49LING7167111moon_2degui3src7widgets13button__sized(row, "重开", _M0MP49LING7167111moon_2degui3src4math4Vec23new(42 * scale, 24 * scale)).clicked) {
-      const _p = st.world;
-      const _p$2 = _p.seed;
-      st.world = _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld3new(BigInt.asUintN(64, BigInt.asUintN(64, _p$2 * 6364136223846793005n) + 1442695040888963407n));
+      const _p$2 = st.world;
+      const _p$3 = _p$2.seed;
+      st.world = _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld3new(BigInt.asUintN(64, BigInt.asUintN(64, _p$3 * 6364136223846793005n) + 1442695040888963407n));
     }
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 6 * scale);
     _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(row);
@@ -17690,25 +18863,28 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__header__b
     }
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 8 * scale);
     const _string_builder$2 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder$2, "翻开: ");
-    const _p = st.world;
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, _p.revealed_count);
+    const _p$2 = "翻开: ";
+    _string_builder$2.val = `${_string_builder$2.val}${_p$2}`;
+    const _p$3 = st.world;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$2, _p$3.revealed_count);
     const rev_str = _string_builder$2.val;
     _M0FP49LING7167111moon_2degui3src7widgets13badge_2einner(row, rev_str, 0, false, false);
-    const _string_builder$3 = _M0MPB13StringBuilder21StringBuilder_2einner(5);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder$3, "旗: ");
-    const _p$2 = st.world;
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$3, _p$2.flagged_count);
+    const _string_builder$3 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+    const _p$4 = "旗: ";
+    _string_builder$3.val = `${_string_builder$3.val}${_p$4}`;
+    const _p$5 = st.world;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$3, _p$5.flagged_count);
     const flag_str = _string_builder$3.val;
     _M0FP49LING7167111moon_2degui3src7widgets13badge_2einner(row, flag_str, 4, false, false);
     const _string_builder$4 = _M0MPB13StringBuilder21StringBuilder_2einner(8);
-    _M0IPB13StringBuilderPB6Logger13write__string(_string_builder$4, "踩雷: ");
-    const _p$3 = st.world;
-    _M0MPB13StringBuilder13write__objectGiE(_string_builder$4, _p$3.hits);
+    const _p$6 = "踩雷: ";
+    _string_builder$4.val = `${_string_builder$4.val}${_p$6}`;
+    const _p$7 = st.world;
+    _M0MPB13StringBuilder13write__objectGiE(_string_builder$4, _p$7.hits);
     const hits_str = _string_builder$4.val;
     let _tmp;
-    const _p$4 = st.world;
-    if (_p$4.hits > 0) {
+    const _p$8 = st.world;
+    if (_p$8.hits > 0) {
       _tmp = 3;
     } else {
       _tmp = 0;
@@ -17797,17 +18973,25 @@ function _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld11is__flagged(se
   const c = _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld5chunk(self, x, y);
   const word = y & 63;
   const bit = x & 63;
-  return BigInt.asUintN(64, BigInt.asUintN(64, BigInt.asUintN(64, BigInt.asUintN(64, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(c.flagged, word)) >> BigInt(bit & 63)) & 1n)) === BigInt.asUintN(64, 1n);
+  const _bind = c.flagged;
+  if (word < 0 || word >= _bind.len) {
+    $panic();
+  }
+  return BigInt.asUintN(64, BigInt.asUintN(64, BigInt.asUintN(64, BigInt.asUintN(64, _bind.buf[word]) >> BigInt(bit & 63)) & 1n)) === BigInt.asUintN(64, 1n);
 }
 function _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld12is__revealed(self, x, y) {
   const c = _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld5chunk(self, x, y);
   const word = y & 63;
   const bit = x & 63;
-  return BigInt.asUintN(64, BigInt.asUintN(64, BigInt.asUintN(64, BigInt.asUintN(64, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(c.revealed, word)) >> BigInt(bit & 63)) & 1n)) === BigInt.asUintN(64, 1n);
+  const _bind = c.revealed;
+  if (word < 0 || word >= _bind.len) {
+    $panic();
+  }
+  return BigInt.asUintN(64, BigInt.asUintN(64, BigInt.asUintN(64, BigInt.asUintN(64, _bind.buf[word]) >> BigInt(bit & 63)) & 1n)) === BigInt.asUintN(64, 1n);
 }
 function _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld7enqueue(self, x, y) {
   if (x >= 0 && (y >= 0 && (x < 25600 && (y < 25600 && (!_M0MP49LING7167111moon_2degui8examples6canvas9MineWorld12is__revealed(self, x, y) && !_M0MP49LING7167111moon_2degui8examples6canvas9MineWorld11is__flagged(self, x, y)))))) {
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(self.queue, { _0: x, _1: y });
+    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(self.queue, { _0: x, _1: y });
     return;
   } else {
     return;
@@ -17817,23 +19001,41 @@ function _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld13set__revealed(
   const c = _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld5chunk(self, x, y);
   const word = y & 63;
   const bit = x & 63;
-  _M0MPC15array5Array3setGmE(c.revealed, word, BigInt.asUintN(64, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(c.revealed, word) | BigInt.asUintN(64, 1n << BigInt(bit & 63))));
+  const _bind = c.revealed;
+  const _bind$2 = c.revealed;
+  if (word < 0 || word >= _bind$2.len) {
+    $panic();
+  }
+  const _bind$3 = BigInt.asUintN(64, _bind$2.buf[word] | BigInt.asUintN(64, 1n << BigInt(bit & 63)));
+  if (word < 0 || word >= _bind.len) {
+    $panic();
+  }
+  _bind.buf[word] = _bind$3;
 }
 function _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld4pump(self, budget) {
   let processed = 0;
   while (true) {
-    if (processed < budget && self.queue_head < self.queue.length) {
-      const _bind = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.queue, self.queue_head);
-      const _x = _bind._0;
-      const _y = _bind._1;
+    if (processed < budget && self.queue_head < self.queue.len) {
+      const _bind = self.queue;
+      const _bind$2 = self.queue_head;
+      if (_bind$2 < 0 || _bind$2 >= _bind.len) {
+        $panic();
+      }
+      const _bind$3 = _bind.buf[_bind$2];
+      const _x = _bind$3._0;
+      const _y = _bind$3._1;
       self.queue_head = self.queue_head + 1 | 0;
-      if (self.queue_head > 8192 && (Math.imul(self.queue_head, 2) | 0) > self.queue.length) {
-        const rest = [];
+      if (self.queue_head > 8192 && (Math.imul(self.queue_head, 2) | 0) > self.queue.len) {
+        const rest = new _M0TPB5ArrayGUiiEE([], 0);
         let _tmp = self.queue_head;
         while (true) {
           const i = _tmp;
-          if (i < self.queue.length) {
-            _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(rest, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(self.queue, i));
+          if (i < self.queue.len) {
+            const _bind$4 = self.queue;
+            if (i < 0 || i >= _bind$4.len) {
+              $panic();
+            }
+            _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(rest, _bind$4.buf[i]);
             _tmp = i + 1 | 0;
             continue;
           } else {
@@ -17892,10 +19094,28 @@ function _M0MP49LING7167111moon_2degui8examples6canvas9MineWorld12set__flagged(s
   const word = y & 63;
   const bit = x & 63;
   if (value) {
-    _M0MPC15array5Array3setGmE(c.flagged, word, BigInt.asUintN(64, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(c.flagged, word) | BigInt.asUintN(64, 1n << BigInt(bit & 63))));
+    const _bind = c.flagged;
+    const _bind$2 = c.flagged;
+    if (word < 0 || word >= _bind$2.len) {
+      $panic();
+    }
+    const _bind$3 = BigInt.asUintN(64, _bind$2.buf[word] | BigInt.asUintN(64, 1n << BigInt(bit & 63)));
+    if (word < 0 || word >= _bind.len) {
+      $panic();
+    }
+    _bind.buf[word] = _bind$3;
     return;
   } else {
-    _M0MPC15array5Array3setGmE(c.flagged, word, BigInt.asUintN(64, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(c.flagged, word) ^ BigInt.asUintN(64, 1n << BigInt(bit & 63))));
+    const _bind = c.flagged;
+    const _bind$2 = c.flagged;
+    if (word < 0 || word >= _bind$2.len) {
+      $panic();
+    }
+    const _bind$3 = BigInt.asUintN(64, _bind$2.buf[word] ^ BigInt.asUintN(64, 1n << BigInt(bit & 63)));
+    if (word < 0 || word >= _bind.len) {
+      $panic();
+    }
+    _bind.buf[word] = _bind$3;
     return;
   }
 }
@@ -18053,7 +19273,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas11mines__step(mouse_x, mou
   }
   const nav_url = _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__header__bar(_M0FP49LING7167111moon_2degui8examples6canvas10mines__ctx, _M0FP49LING7167111moon_2degui8examples6canvas9mines__st, vp_w, vp_h, top_bar_h);
   _M0FP49LING7167111moon_2degui8examples6canvas26render__mines__footer__bar(_M0FP49LING7167111moon_2degui8examples6canvas10mines__ctx, _M0FP49LING7167111moon_2degui8examples6canvas9mines__st, vp_w, vp_h, bottom_bar_h, mouse_x, mouse_y, mouse_down, view_cols, view_rows);
-  return new _M0TP49LING7167111moon_2degui8examples6canvas10MinesFrame(_M0MP49LING7167111moon_2degui3src4core9UIContext10end__frame(_M0FP49LING7167111moon_2degui8examples6canvas10mines__ctx), world.revealed_count, world.flagged_count, world.hits, world.queue_head < world.queue.length, _M0FP49LING7167111moon_2degui8examples6canvas9mines__st.flag_mode, _M0FP49LING7167111moon_2degui8examples6canvas9mines__st.pan_mode, cursor, tx, ty, _M0FP49LING7167111moon_2degui8examples6canvas9mines__st.cell, 25600, col0, row0, view_cols, view_rows, nav_url);
+  return new _M0TP49LING7167111moon_2degui8examples6canvas10MinesFrame(_M0MP49LING7167111moon_2degui3src4core9UIContext10end__frame(_M0FP49LING7167111moon_2degui8examples6canvas10mines__ctx), world.revealed_count, world.flagged_count, world.hits, world.queue_head < world.queue.len, _M0FP49LING7167111moon_2degui8examples6canvas9mines__st.flag_mode, _M0FP49LING7167111moon_2degui8examples6canvas9mines__st.pan_mode, cursor, tx, ty, _M0FP49LING7167111moon_2degui8examples6canvas9mines__st.cell, 25600, col0, row0, view_cols, view_rows, nav_url);
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas23handle__node__hit__test(state, ctx, mouse_down, in_canvas, mwx, mwy, pitch, grid_dim, matrix_world_size) {
   const can_hit_nodes = in_canvas && (!_M0MP49LING7167111moon_2degui3src4core9UIContext21wants__capture__mouse(ctx) && (mwx >= 0 && (mwx < matrix_world_size && (mwy >= 0 && mwy < matrix_world_size))));
@@ -18134,10 +19354,13 @@ function _M0FP49LING7167111moon_2degui8examples6canvas16get__logo__color(dim, co
   const c128 = (Math.imul(col, 128) | 0) / dim | 0;
   const r128 = (Math.imul(row, 128) | 0) / dim | 0;
   const idx = (Math.imul(r128, 128) | 0) + c128 | 0;
-  if (idx < 0 || idx >= _M0FP49LING7167111moon_2degui8examples6canvas15logo__grid__128.length) {
+  if (idx < 0 || idx >= _M0FP49LING7167111moon_2degui8examples6canvas15logo__grid__128.len) {
     return undefined;
   }
-  const val = _M0MPC15array5Array2atGiE(_M0FP49LING7167111moon_2degui8examples6canvas15logo__grid__128, idx);
+  if (idx < 0 || idx >= _M0FP49LING7167111moon_2degui8examples6canvas15logo__grid__128.len) {
+    $panic();
+  }
+  const val = _M0FP49LING7167111moon_2degui8examples6canvas15logo__grid__128.buf[idx];
   if ((val & -16777216) === 0) {
     return undefined;
   } else {
@@ -18302,24 +19525,32 @@ function _M0FP49LING7167111moon_2degui8examples6canvas34render__selected__transf
     _M0MP49LING7167111moon_2degui3src4draw8DrawList19add__circle__stroke(dl, br_pos, 3, h_purple, 1.5);
     let tag_txt;
     if (is_dragged) {
-      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(24);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "拖拽中 #");
+      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+      const _p = "拖拽中 #";
+      _string_builder.val = `${_string_builder.val}${_p}`;
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, sel_id);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, " [列:");
+      const _p$2 = " [列:";
+      _string_builder.val = `${_string_builder.val}${_p$2}`;
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, c);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, ", 行:");
+      const _p$3 = ", 行:";
+      _string_builder.val = `${_string_builder.val}${_p$3}`;
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, r);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "]");
+      const _p$4 = "]";
+      _string_builder.val = `${_string_builder.val}${_p$4}`;
       tag_txt = _string_builder.val;
     } else {
-      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(14);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "#");
+      const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(8);
+      const _p = "#";
+      _string_builder.val = `${_string_builder.val}${_p}`;
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, sel_id);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, " [列:");
+      const _p$2 = " [列:";
+      _string_builder.val = `${_string_builder.val}${_p$2}`;
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, c);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, ", 行:");
+      const _p$3 = ", 行:";
+      _string_builder.val = `${_string_builder.val}${_p$3}`;
       _M0MPB13StringBuilder13write__objectGiE(_string_builder, r);
-      _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "]");
+      const _p$4 = "]";
+      _string_builder.val = `${_string_builder.val}${_p$4}`;
       tag_txt = _string_builder.val;
     }
     const tag_w = (tag_txt.length + 0) * 7 + 16;
@@ -18452,7 +19683,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas30render__benchmark__heade
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 6 * scale);
     _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(row);
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 6 * scale);
-    const dim_options = ["128", "256", "512", "1024"];
+    const dim_options = new _M0TPB5ArrayGsE(["128", "256", "512", "1024"], 4);
     const curr_dim_idx = state.grid_dim === 128 ? 0 : state.grid_dim === 256 ? 1 : state.grid_dim === 512 ? 2 : 3;
     const _bind = _M0FP49LING7167111moon_2degui3src7widgets26segmented__control_2einner(row, "bench_hdr_dim", dim_options, curr_dim_idx, 0, 0);
     const _new_dim_idx = _bind._0;
@@ -18609,6 +19840,10 @@ function _M0FP49LING7167111moon_2degui8examples6canvas4step(mouse_x, mouse_y, mo
   const final_dl = _M0MP49LING7167111moon_2degui3src4core9UIContext10end__frame(_M0FP49LING7167111moon_2degui8examples6canvas3ctx);
   return new _M0TP49LING7167111moon_2degui8examples6canvas11FrameOutput(final_dl, _M0FP49LING7167111moon_2degui8examples6canvas5state.cam_x, _M0FP49LING7167111moon_2degui8examples6canvas5state.cam_y, _M0FP49LING7167111moon_2degui8examples6canvas5state.zoom, _M0FP49LING7167111moon_2degui8examples6canvas5state.grid_dim, _M0FP49LING7167111moon_2degui8examples6canvas5state.visible_cells, _M0FP49LING7167111moon_2degui8examples6canvas5state.selected_id, _M0FP49LING7167111moon_2degui8examples6canvas5state.show_studio, is_vector, _M0FP49LING7167111moon_2degui8examples6canvas3ctx.cursor_icon, nav_url);
 }
+function _M0FP49LING7167111moon_2degui8examples6canvas14host__commands(list) {
+  const _bind = list.commands;
+  return _M0MPC15array10FixedArray11from__arrayGRP49LING7167111moon_2degui3src4draw7DrawCmdE(new _M0TPB9ArrayViewGRP49LING7167111moon_2degui3src4draw7DrawCmdE(_bind.buf, 0, _bind.len));
+}
 function _M0FP49LING7167111moon_2degui8examples6canvas21draw__badge__showcase(ui) {
   _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, "状态胶囊与交互标签 (Badge & Tag)", _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
@@ -18623,7 +19858,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas21draw__badge__showcase(ui
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 8);
     _M0FP49LING7167111moon_2degui3src7widgets13badge_2einner(row, "Danger", 3, false, true);
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 8);
-    _M0FP49LING7167111moon_2degui3src7widgets13badge_2einner(row, "v0.6.0", 4, true, true);
+    _M0FP49LING7167111moon_2degui3src7widgets13badge_2einner(row, "v0.6.1", 4, true, true);
   });
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 14);
   _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(ui, (row) => {
@@ -18673,8 +19908,8 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26draw__bar__chart__showca
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "柱条自适应宽度与间隙，悬停高亮色彩微过渡，顶部即时数值指示胶囊与分类标签。");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 12);
-  const labels = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"];
-  const values = [45, 78, 62, 95, 84, 110, 92, 130];
+  const labels = new _M0TPB5ArrayGsE(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"], 8);
+  const values = new _M0TPB5ArrayGdE([45, 78, 62, 95, 84, 110, 92, 130], 8);
   const chart_w = _M0MP49LING7167111moon_2degui3src4core9UIContext16available__width(ui) > 200 ? _M0MP49LING7167111moon_2degui3src4core9UIContext16available__width(ui) : 480;
   const _bind = _M0FP49LING7167111moon_2degui3src9composite10bar__chart(ui, "gal_bar_main", labels, values, _M0MP49LING7167111moon_2degui3src4math4Vec23new(chart_w, 210), undefined);
   const _hover_bar = _bind._0;
@@ -18683,8 +19918,15 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26draw__bar__chart__showca
   } else {
     const _Some = _hover_bar;
     const _idx = _Some;
-    if (_idx >= 0 && _idx < labels.length) {
-      _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Bar Hovered: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(labels, _idx)} = ${_M0MPC13int3Int18to__string_2einner(_M0MPC16double6Double7to__int(_M0MPC15array5Array2atGdE(values, _idx)), 10)}`;
+    if (_idx >= 0 && _idx < labels.len) {
+      if (_idx < 0 || _idx >= labels.len) {
+        $panic();
+      }
+      const _tmp = labels.buf[_idx];
+      if (_idx < 0 || _idx >= values.len) {
+        $panic();
+      }
+      _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Bar Hovered: ${_tmp} = ${_M0MPC13int3Int18to__string_2einner(_M0MPC16double6Double7to__int(values.buf[_idx]), 10)}`;
       return;
     } else {
       return;
@@ -18696,44 +19938,64 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26draw__breadcrumb__showca
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "横向单行层级导航条，祖先项悬停底色微光与快速回退，超长路径自动折叠。");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 12);
-  const path1 = ["工作区", "moon-egui", "src", "core", "table.mbt"];
+  const path1 = new _M0TPB5ArrayGsE(["工作区", "moon-egui", "src", "core", "table.mbt"], 5);
   const _bind = _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ui, "gal_bc1", path1, "/", 4);
   const _c1 = _bind._0;
   if (_c1 === undefined) {
   } else {
     const _Some = _c1;
     const _idx = _Some;
-    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.breadcrumb_last_clicked = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(path1, _idx);
-    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Navigated to: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(path1, _idx)}`;
+    if (_idx < 0 || _idx >= path1.len) {
+      $panic();
+    }
+    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.breadcrumb_last_clicked = path1.buf[_idx];
+    if (_idx < 0 || _idx >= path1.len) {
+      $panic();
+    }
+    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Navigated to: ${path1.buf[_idx]}`;
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 14);
-  const long_path = ["Root", "Volumes", "ling71671", "Projects", "moon-egui", "examples", "canvas", "gallery.html"];
+  const long_path = new _M0TPB5ArrayGsE(["Root", "Volumes", "ling71671", "Projects", "moon-egui", "examples", "canvas", "gallery.html"], 8);
   const _bind$2 = _M0FP49LING7167111moon_2degui3src7widgets18breadcrumb_2einner(ui, "gal_bc2", long_path, ">", 4);
   const _c2 = _bind$2._0;
   if (_c2 === undefined) {
   } else {
     const _Some = _c2;
     const _idx = _Some;
-    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.breadcrumb_last_clicked = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(long_path, _idx);
-    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Navigated to: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(long_path, _idx)}`;
+    if (_idx < 0 || _idx >= long_path.len) {
+      $panic();
+    }
+    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.breadcrumb_last_clicked = long_path.buf[_idx];
+    if (_idx < 0 || _idx >= long_path.len) {
+      $panic();
+    }
+    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Navigated to: ${long_path.buf[_idx]}`;
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 8);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, `最后点击节点: ${_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.breadcrumb_last_clicked}`);
 }
-function _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcase(ui) {
-  _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, "即时模式按钮与微下沉行程 (Button Suite)", _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
-  _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 10);
-  _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(ui, (row) => {
-    if (_M0FP49LING7167111moon_2degui3src7widgets15button__primary(row, "主要按钮 (Primary)").clicked) {
+function _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcase(ui, bottom) {
+  const style = ui.style;
+  const font = style.font_normal * style.scale;
+  const padding = (style.spacing_sm + style.radius_md) * style.scale;
+  const pair_width = _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ui, _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcaseN7primaryS7887, font).x + _M0MP49LING7167111moon_2degui3src4core9UIContext13measure__text(ui, _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcaseN6normalS7888, font).x + padding * 4 + _M0MP49LING7167111moon_2degui3src4core9UIContext13item__spacing(ui).x;
+  const compact = _M0MP49LING7167111moon_2degui3src4core9UIContext16available__width(ui) < pair_width;
+  const row_height = (style.control_h_md + style.item_spacing.y) * style.scale;
+  const detail_height = (style.control_h_sm + style.spacing_lg) * style.scale;
+  const show_details = bottom - _M0MP49LING7167111moon_2degui3src4core9UIContext6cursor(ui).y >= (row_height + detail_height) * 2;
+  if (show_details) {
+    _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, compact ? "按钮 (Buttons)" : _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcaseN5titleS7886, _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
+    _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, style.spacing_sm * style.scale);
+  }
+  _M0MP49LING7167111moon_2degui3src4core9UIContext19horizontal__wrapped(ui, (row) => {
+    if (_M0FP49LING7167111moon_2degui3src7widgets15button__primary(row, compact ? "主要按钮" : _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcaseN7primaryS7887).clicked) {
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks + 1 | 0;
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Primary Button clicked: ${_M0MPC13int3Int18to__string_2einner(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks, 10)}`;
     }
-    _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 10);
-    if (_M0FP49LING7167111moon_2degui3src7widgets6button(row, "次级按钮 (Normal)", undefined, -1, undefined).clicked) {
+    if (_M0FP49LING7167111moon_2degui3src7widgets6button(row, compact ? "次级按钮" : _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcaseN6normalS7888, undefined, -1, undefined).clicked) {
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks + 1 | 0;
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Normal Button clicked: ${_M0MPC13int3Int18to__string_2einner(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks, 10)}`;
     }
-    _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 10);
     if (_M0FP49LING7167111moon_2degui3src7widgets22button__with__shortcut(row, "保存工程", "⌘S").clicked) {
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks + 1 | 0;
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = "Shortcut Button (⌘S) clicked!";
@@ -18741,11 +20003,16 @@ function _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcase(u
     } else {
       return;
     }
-  });
-  _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 16);
-  _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(ui);
-  _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 8);
-  _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, `累计点击次数: ${_M0MPC13int3Int18to__string_2einner(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks, 10)}`);
+  }, _M0DTPC16option6OptionGdE4None__);
+  if (show_details) {
+    _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(ui);
+  }
+  if (_M0MP49LING7167111moon_2degui3src4core9UIContext6cursor(ui).y + style.control_h_sm * style.scale <= bottom) {
+    _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, `累计点击次数: ${_M0MPC13int3Int18to__string_2einner(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.button_clicks, 10)}`);
+    return;
+  } else {
+    return;
+  }
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas24draw__checkbox__showcase(ui) {
   _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, "复选选项框 (Checkbox Matrix)", _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
@@ -18831,18 +20098,25 @@ function _M0FP49LING7167111moon_2degui8examples6canvas29draw__color__button__sho
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 10);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "点击色块选择主题主色：");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 10);
-  const palette = [_M0MP49LING7167111moon_2degui3src5color5Color3rgb(37, 99, 235), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(16, 185, 129), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(245, 158, 11), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(244, 63, 94), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(100, 116, 139), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(139, 92, 246)];
-  const names = ["Cobalt Blue", "Emerald Green", "Amber Gold", "Rose Coral", "Slate Dark", "Violet Purple"];
+  const palette = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src5color5ColorE([_M0MP49LING7167111moon_2degui3src5color5Color3rgb(37, 99, 235), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(16, 185, 129), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(245, 158, 11), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(244, 63, 94), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(100, 116, 139), _M0MP49LING7167111moon_2degui3src5color5Color3rgb(139, 92, 246)], 6);
+  const names = new _M0TPB5ArrayGsE(["Cobalt Blue", "Emerald Green", "Amber Gold", "Rose Coral", "Slate Dark", "Violet Purple"], 6);
   _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(ui, (row) => {
     let _tmp = 0;
     while (true) {
       const i = _tmp;
-      if (i < palette.length) {
-        const _bind = _M0FP49LING7167111moon_2degui3src7widgets13color__button(row, `pal_${_M0MPC13int3Int18to__string_2einner(i, 10)}`, _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(palette, i));
+      if (i < palette.len) {
+        const _tmp$2 = `pal_${_M0MPC13int3Int18to__string_2einner(i, 10)}`;
+        if (i < 0 || i >= palette.len) {
+          $panic();
+        }
+        const _bind = _M0FP49LING7167111moon_2degui3src7widgets13color__button(row, _tmp$2, palette.buf[i]);
         const _clicked = _bind._0;
         if (_clicked) {
           _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.color_idx = i;
-          _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Selected Color: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(names, i)}`;
+          if (i < 0 || i >= names.len) {
+            $panic();
+          }
+          _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Selected Color: ${names.buf[i]}`;
         }
         _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 12);
         _tmp = i + 1 | 0;
@@ -18855,8 +20129,16 @@ function _M0FP49LING7167111moon_2degui8examples6canvas29draw__color__button__sho
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 16);
   _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(ui);
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 8);
-  const active_col = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(palette, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.color_idx);
-  const active_name = _M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(names, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.color_idx);
+  const _bind = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.color_idx;
+  if (_bind < 0 || _bind >= palette.len) {
+    $panic();
+  }
+  const active_col = palette.buf[_bind];
+  const _bind$2 = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.color_idx;
+  if (_bind$2 < 0 || _bind$2 >= names.len) {
+    $panic();
+  }
+  const active_name = names.buf[_bind$2];
   _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, `当前生效色调: ${active_name}`, active_col);
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas29draw__color__picker__showcase(ui) {
@@ -18877,20 +20159,26 @@ function _M0FP49LING7167111moon_2degui8examples6canvas29draw__color__picker__sho
 function _M0FP49LING7167111moon_2degui8examples6canvas26draw__combo__box__showcase(ui) {
   _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, "下拉单选菜单 (ComboBox)", _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 10);
-  const formats = ["PNG 无损位图", "SVG 矢量图形", "WebP 高效压缩", "PDF 文档格式"];
+  const formats = new _M0TPB5ArrayGsE(["PNG 无损位图", "SVG 矢量图形", "WebP 高效压缩", "PDF 文档格式"], 4);
   const _bind = _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ui, "fmt", "导出格式", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.combo_format, formats);
   const _f = _bind._0;
   if (_f !== _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.combo_format) {
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.combo_format = _f;
-    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Format selected: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(formats, _f)}`;
+    if (_f < 0 || _f >= formats.len) {
+      $panic();
+    }
+    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Format selected: ${formats.buf[_f]}`;
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 12);
-  const spaces = ["sRGB (标准色彩)", "Display P3 (广色域)", "Adobe RGB (专业印刷)"];
+  const spaces = new _M0TPB5ArrayGsE(["sRGB (标准色彩)", "Display P3 (广色域)", "Adobe RGB (专业印刷)"], 3);
   const _bind$2 = _M0FP49LING7167111moon_2degui3src7widgets10combo__box(ui, "color_space", "色彩空间", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.combo_color, spaces);
   const _c = _bind$2._0;
   if (_c !== _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.combo_color) {
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.combo_color = _c;
-    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Color space: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(spaces, _c)}`;
+    if (_c < 0 || _c >= spaces.len) {
+      $panic();
+    }
+    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Color space: ${spaces.buf[_c]}`;
     return;
   } else {
     return;
@@ -18903,7 +20191,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas32draw__command__palette__
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.cmd_open = true;
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = "Command Palette Opened";
   }
-  const commands = [_M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("new_file", "新建工程图纸 (New Canvas)", "文件", "⌘N"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("save", "保存当前工程 (Save Project)", "文件", "⌘S"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("zoom_fit", "全景自适应视图 (Fit All)", "视图", "⌘0"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("theme_light", "切换白瓷工件风格 (Porcelain Theme)", "外观", ""), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("export_svg", "导出矢量 SVG 绘图 (Export Vector)", "导出", "⌘E")];
+  const commands = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite11CommandItemE([_M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("new_file", "新建工程图纸 (New Canvas)", "文件", "⌘N"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("save", "保存当前工程 (Save Project)", "文件", "⌘S"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("zoom_fit", "全景自适应视图 (Fit All)", "视图", "⌘0"), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("theme_light", "切换白瓷工件风格 (Porcelain Theme)", "外观", ""), _M0MP49LING7167111moon_2degui3src9composite11CommandItem11new_2einner("export_svg", "导出矢量 SVG 绘图 (Export Vector)", "导出", "⌘E")], 5);
   const resp = _M0FP49LING7167111moon_2degui3src9composite16command__palette(ui, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.cmd_open, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.cmd_query, commands, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.cmd_idx, undefined);
   _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.cmd_open = resp.open;
   _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.cmd_query = resp.query;
@@ -18962,7 +20250,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__sho
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.ctx_menu_pos = _tmp$2;
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = "Context Menu Opened at Cursor";
   }
-  const items = [_M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem3new("copy", "复制当前组件代码", _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS1644, -1, _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4None__), _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem3new("paste", "粘贴图元属性", _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS1645, -1, _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4None__), _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem9separator(), _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem3new("inspect", "审查图元层级", _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS1646, -1, _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4None__), _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem3new("delete", "重置控件状态", undefined, -1, _M0DTPC16option6OptionGRPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemEE4None__)];
+  const items = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite15ContextMenuItemE([_M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem3new("copy", "复制当前组件代码", _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS7959, -1, undefined), _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem3new("paste", "粘贴图元属性", _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS7960, -1, undefined), _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem9separator(), _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem3new("inspect", "审查图元层级", _M0FP49LING7167111moon_2degui8examples6canvas29draw__context__menu__showcaseN6constrS7961, -1, undefined), _M0MP49LING7167111moon_2degui3src9composite15ContextMenuItem3new("delete", "重置控件状态", undefined, -1, undefined)], 5);
   const resp = _M0FP49LING7167111moon_2degui3src9composite28context__menu__items_2einner(ui, "demo_ctx", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.ctx_menu_open, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.ctx_menu_pos, items, 180, _M0MP49LING7167111moon_2degui3src4math4Vec23new(vp_w, vp_h));
   _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.ctx_menu_open = resp.open;
   const _bind = resp.selected_id;
@@ -19016,7 +20304,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26draw__dock__area__showca
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 10);
   _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(ui, (row) => {
     if (_M0FP49LING7167111moon_2degui3src7widgets13button__sized(row, "重置工作区布局", _M0MP49LING7167111moon_2degui3src4math4Vec23new(110, 26)).clicked) {
-      _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.dock_tree = _M0MP49LING7167111moon_2degui3src9composite8DockTree5split(0, 0.28, _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("explorer", "资源管理器", false), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("outline", "大纲视图", false)], 0), _M0MP49LING7167111moon_2degui3src9composite8DockTree5split(1, 0.62, _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("canvas", "CAD 视口", false), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("shader", "着色器源码", true)], 0), _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("console", "运行日志 (Output)", true), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("terminal", "终端 (Terminal)", true)], 0)));
+      _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.dock_tree = _M0MP49LING7167111moon_2degui3src9composite8DockTree5split(0, 0.28, _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner(new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite7DockTabE([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("explorer", "资源管理器", false), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("outline", "大纲视图", false)], 2), 0), _M0MP49LING7167111moon_2degui3src9composite8DockTree5split(1, 0.62, _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner(new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite7DockTabE([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("canvas", "CAD 视口", false), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("shader", "着色器源码", true)], 2), 0), _M0MP49LING7167111moon_2degui3src9composite8DockTree12leaf_2einner(new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite7DockTabE([_M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("console", "运行日志 (Output)", true), _M0MP49LING7167111moon_2degui3src9composite7DockTab11new_2einner("terminal", "终端 (Terminal)", true)], 2), 0)));
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = "DockArea Layout Reset";
     }
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 10);
@@ -19339,7 +20627,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas28draw__node__editor__show
   } else {
     const _Some = _bind;
     const _conn = _Some;
-    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns, _conn);
+    _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns, _conn);
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `New Connection: ${_conn.from_node}:${_conn.from_port} -> ${_conn.to_node}:${_conn.to_port}`;
   }
   const _bind$2 = resp.dragged_node;
@@ -19358,17 +20646,35 @@ function _M0FP49LING7167111moon_2degui8examples6canvas28draw__node__editor__show
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 10);
   _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(ui, (row) => {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext5label(row, `当前节点数: ${_M0MPC13int3Int18to__string_2einner(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items.length, 10)} | 拓扑连线数: ${_M0MPC13int3Int18to__string_2einner(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns.length, 10)}`);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext5label(row, `当前节点数: ${_M0MPC13int3Int18to__string_2einner(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items.len, 10)} | 拓扑连线数: ${_M0MPC13int3Int18to__string_2einner(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns.len, 10)}`);
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 16);
     if (_M0FP49LING7167111moon_2degui3src7widgets13button__sized(row, "重置拓扑", _M0MP49LING7167111moon_2degui3src4math4Vec23new(80, 24)).clicked) {
-      if (_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items.length >= 3) {
-        _M0MP49LING7167111moon_2degui3src9composite8NodeItem8set__pos(_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items, 0), _M0MP49LING7167111moon_2degui3src4math4Vec23new(30, 40));
-        _M0MP49LING7167111moon_2degui3src9composite8NodeItem8set__pos(_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items, 1), _M0MP49LING7167111moon_2degui3src4math4Vec23new(240, 40));
-        _M0MP49LING7167111moon_2degui3src9composite8NodeItem8set__pos(_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items, 2), _M0MP49LING7167111moon_2degui3src4math4Vec23new(450, 70));
+      if (_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items.len >= 3) {
+        const _bind$3 = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items;
+        if (0 >= _bind$3.len) {
+          $panic();
+        }
+        const _p = _bind$3.buf[0];
+        const _p$2 = _M0MP49LING7167111moon_2degui3src4math4Vec23new(30, 40);
+        _p.pos = _p$2;
+        const _bind$4 = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items;
+        if (1 >= _bind$4.len) {
+          $panic();
+        }
+        const _p$3 = _bind$4.buf[1];
+        const _p$4 = _M0MP49LING7167111moon_2degui3src4math4Vec23new(240, 40);
+        _p$3.pos = _p$4;
+        const _bind$5 = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_items;
+        if (2 >= _bind$5.len) {
+          $panic();
+        }
+        const _p$5 = _bind$5.buf[2];
+        const _p$6 = _M0MP49LING7167111moon_2degui3src4math4Vec23new(450, 70);
+        _p$5.pos = _p$6;
       }
-      _M0MPC15array5Array5clearGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns);
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns, _M0MP49LING7167111moon_2degui3src9composite14NodeConnection3new("audio_src", "out_wav", "dsp_filter", "in_audio"));
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns, _M0MP49LING7167111moon_2degui3src9composite14NodeConnection3new("dsp_filter", "out_filtered", "sink_out", "in_sink"));
+      _M0MPC15array5Array5clearGRP49LING7167111moon_2degui3src4core5EventE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns);
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns, _M0MP49LING7167111moon_2degui3src9composite14NodeConnection3new("audio_src", "out_wav", "dsp_filter", "in_audio"));
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.node_conns, _M0MP49LING7167111moon_2degui3src9composite14NodeConnection3new("dsp_filter", "out_filtered", "sink_out", "in_sink"));
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = "Topology Reset to Default";
       return;
     } else {
@@ -19425,14 +20731,14 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20draw__plot__showcase(ui)
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "支持折线 (Line)、散点 (Scatter) 与面积 (Area) 多系列同图混排，网格辅助线、数值刻度、准心十字光标与数据浮窗。");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 12);
-  const line_pts = [_M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(0, 15), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(20, 42), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(40, 35), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(60, 78), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(80, 60), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(100, 92), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(120, 85), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(140, 110)];
-  const scatter_pts = [_M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(10, 25), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(30, 50), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(50, 45), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(70, 85), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(90, 70), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(110, 98), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(130, 90)];
-  const area_pts = [_M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(0, 8), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(20, 20), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(40, 18), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(60, 35), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(80, 30), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(100, 48), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(120, 42), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(140, 55)];
+  const line_pts = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite9PlotPointE([_M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(0, 15), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(20, 42), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(40, 35), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(60, 78), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(80, 60), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(100, 92), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(120, 85), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(140, 110)], 8);
+  const scatter_pts = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite9PlotPointE([_M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(10, 25), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(30, 50), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(50, 45), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(70, 85), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(90, 70), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(110, 98), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(130, 90)], 7);
+  const area_pts = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite9PlotPointE([_M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(0, 8), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(20, 20), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(40, 18), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(60, 35), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(80, 30), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(100, 48), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(120, 42), _M0MP49LING7167111moon_2degui3src9composite9PlotPoint3new(140, 55)], 8);
   const s_area = _M0MP49LING7167111moon_2degui3src9composite10PlotSeries12area_2einner("Baseline", area_pts, _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
   const s_line = _M0MP49LING7167111moon_2degui3src9composite10PlotSeries12line_2einner("Throughput", line_pts, _M0MP49LING7167111moon_2degui3src5color5Color7success());
   const s_scatter = _M0MP49LING7167111moon_2degui3src9composite10PlotSeries15scatter_2einner("Samples", scatter_pts, _M0MP49LING7167111moon_2degui3src5color5Color7warning());
   const plot_w = _M0MP49LING7167111moon_2degui3src4core9UIContext16available__width(ui) > 200 ? _M0MP49LING7167111moon_2degui3src4core9UIContext16available__width(ui) : 480;
-  const _bind = _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ui, "gal_plot_main", [s_area, s_line, s_scatter], _M0MP49LING7167111moon_2degui3src4math4Vec23new(plot_w, 220), true, true, true);
+  const _bind = _M0FP49LING7167111moon_2degui3src9composite12plot_2einner(ui, "gal_plot_main", new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite10PlotSeriesE([s_area, s_line, s_scatter], 3), _M0MP49LING7167111moon_2degui3src4math4Vec23new(plot_w, 220), true, true, true);
   const _hover_pt = _bind._0;
   if (_hover_pt === undefined) {
     return;
@@ -19531,7 +20837,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcase(u
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 14);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "1. 交互式评级 (支持半星与实时悬停预览):");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
-  const _bind = _M0FP49LING7167111moon_2degui3src7widgets14rating_2einner(ui, "gallery_rating_main", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.rating_val, 5, true, false, _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS1647, _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS1648);
+  const _bind = _M0FP49LING7167111moon_2degui3src7widgets14rating_2einner(ui, "gallery_rating_main", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.rating_val, 5, true, false, _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS8079, _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS8080);
   const _r_val = _bind._0;
   if (_r_val !== _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.rating_val) {
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.rating_val = _r_val;
@@ -19540,7 +20846,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcase(u
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 16);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "2. 只读展示模式 (Read-Only Display):");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
-  _M0FP49LING7167111moon_2degui3src7widgets14rating_2einner(ui, "gallery_rating_ro", 4, 5, true, true, _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS1649, _M0DTPC16option6OptionGdE4None__);
+  _M0FP49LING7167111moon_2degui3src7widgets14rating_2einner(ui, "gallery_rating_ro", 4, 5, true, true, _M0FP49LING7167111moon_2degui8examples6canvas22draw__rating__showcaseN6constrS8081, _M0DTPC16option6OptionGdE4None__);
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 16);
   _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(ui);
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 8);
@@ -19551,7 +20857,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas26draw__rich__text__showca
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "支持单词自适应折行、行内代码块质感与悬停柔和下划线超链接。");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 12);
-  const spans = [_M0MP49LING7167111moon_2degui3src9composite8TextSpan6normal("当前运行环境为"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan4code("MoonBit Wasm"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan4bold("即时模式渲染管线。"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan6normal("它直接向原生 HTML5 Canvas 提交绘制指令。欲了解更多细节，请访问"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan4link("MoonBit 官方主页", "https://www.moonbitlang.cn"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan6normal("或查看"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan4link("API 手册", "https://docs.moonbitlang.com"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan6normal("。")];
+  const spans = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TextSpanE([_M0MP49LING7167111moon_2degui3src9composite8TextSpan6normal("当前运行环境为"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan4code("MoonBit Wasm"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan4bold("即时模式渲染管线。"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan6normal("它直接向原生 HTML5 Canvas 提交绘制指令。欲了解更多细节，请访问"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan4link("MoonBit 官方主页", "https://www.moonbitlang.cn"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan6normal("或查看"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan4link("API 手册", "https://docs.moonbitlang.com"), _M0MP49LING7167111moon_2degui3src9composite8TextSpan6normal("。")], 8);
   const resp = _M0FP49LING7167111moon_2degui3src9composite18rich__text_2einner(ui, "gal_rt", spans, _M0MP49LING7167111moon_2degui3src4core9UIContext16available__width(ui));
   const _bind = resp.clicked_url;
   if (_bind === undefined) {
@@ -19597,12 +20903,15 @@ function _M0FP49LING7167111moon_2degui8examples6canvas34draw__segmented__control
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "微凹浅灰底槽 + 悬浮纯白瓷药丸，支持鼠标点击与左右方向键轮转选项。");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 12);
-  const views = ["日视图 (Day)", "周视图 (Week)", "月视图 (Month)", "年趋势 (Year)"];
+  const views = new _M0TPB5ArrayGsE(["日视图 (Day)", "周视图 (Week)", "月视图 (Month)", "年趋势 (Year)"], 4);
   const _bind = _M0FP49LING7167111moon_2degui3src7widgets26segmented__control_2einner(ui, "gal_seg", views, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.segmented_sel, 34, 480);
   const _sel = _bind._0;
   if (_sel !== _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.segmented_sel) {
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.segmented_sel = _sel;
-    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Segment Selected: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(views, _sel)}`;
+    if (_sel < 0 || _sel >= views.len) {
+      $panic();
+    }
+    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Segment Selected: ${views.buf[_sel]}`;
     return;
   } else {
     return;
@@ -19637,10 +20946,10 @@ function _M0FP49LING7167111moon_2degui8examples6canvas25draw__sparkline__showcas
     const _bind = _M0FP49LING7167111moon_2degui3src9composite9sparkline(row, "spk_cpu", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.sparkline_data, _M0MP49LING7167111moon_2degui3src4math4Vec23new(140, 42), undefined, -1, -1);
     const _h1 = _bind._0;
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 16);
-    const _bind$2 = _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(row, "spk_fps", [58, 59, 60, 60, 59, 60, 60, 60, 59, 60], _M0MP49LING7167111moon_2degui3src4math4Vec23new(140, 42), _M0MP49LING7167111moon_2degui3src5color5Color7success(), true, true);
+    const _bind$2 = _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(row, "spk_fps", new _M0TPB5ArrayGdE([58, 59, 60, 60, 59, 60, 60, 60, 59, 60], 10), _M0MP49LING7167111moon_2degui3src4math4Vec23new(140, 42), _M0MP49LING7167111moon_2degui3src5color5Color7success(), true, true);
     const _h2 = _bind$2._0;
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 16);
-    const _bind$3 = _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(row, "spk_mem", [120, 125, 130, 140, 142, 138, 145, 150], _M0MP49LING7167111moon_2degui3src4math4Vec23new(140, 42), _M0MP49LING7167111moon_2degui3src5color5Color7warning(), true, true);
+    const _bind$3 = _M0FP49LING7167111moon_2degui3src9composite17sparkline_2einner(row, "spk_mem", new _M0TPB5ArrayGdE([120, 125, 130, 140, 142, 138, 145, 150], 8), _M0MP49LING7167111moon_2degui3src4math4Vec23new(140, 42), _M0MP49LING7167111moon_2degui3src5color5Color7warning(), true, true);
     const _h3 = _bind$3._0;
     if (_h1 === undefined) {
       if (_h2 === undefined) {
@@ -19730,13 +21039,15 @@ function _M0FP49LING7167111moon_2degui8examples6canvas31draw__spring__physics__s
   const current_puck = _M0MP49LING7167111moon_2degui3src4math4Vec23new(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.spring_puck_x, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.spring_puck_y);
   const puck_hit_rect = _M0MP49LING7167111moon_2degui3src4math4Rect3new(current_puck.x - 14 - 6, current_puck.y - 14 - 6, 40, 40);
   if (_M0MP49LING7167111moon_2degui3src4core9UIContext11is__hovered(ui, puck_hit_rect)) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ui, "pointer");
+    const _p = "pointer";
+    ui.cursor_icon = _p;
     if (ui.input.mouse_pressed) {
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.spring_dragging = true;
     }
   }
   if (_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.spring_dragging) {
-    _M0MP49LING7167111moon_2degui3src4core9UIContext17set__cursor__icon(ui, "pointer");
+    const _p = "pointer";
+    ui.cursor_icon = _p;
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.spring_puck_x = mouse_pos.x;
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.spring_puck_y = mouse_pos.y;
     _M0MP49LING7167111moon_2degui3src4math8Spring2D5reset(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.spring_model, mouse_pos);
@@ -19756,7 +21067,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas31draw__spring__physics__s
   _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(p, _M0MP49LING7167111moon_2degui3src4math4Vec23new(puck_center.x, puck_center.y + 2), 14, _M0MP49LING7167111moon_2degui3src5color5Color6shadow());
   const puck_color = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.spring_dragging ? _M0MP49LING7167111moon_2degui3src5color5Color13accent__hover() : _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary();
   _M0MP49LING7167111moon_2degui3src4core7Painter11add__circle(p, puck_center, 14, puck_color);
-  _M0MP49LING7167111moon_2degui3src4core7Painter19add__circle__stroke(p, puck_center, 14, _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS38, 2);
+  _M0MP49LING7167111moon_2degui3src4core7Painter19add__circle__stroke(p, puck_center, 14, _M0MP49LING7167111moon_2degui3src5color5Color5whiteN6recordS2318, 2);
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 8);
   const is_settled = _M0MP49LING7167111moon_2degui3src4math8Spring2D19is__settled_2einner(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.spring_model, 0.001, 0.001);
   const settle_status = is_settled ? "状态: 动能平衡已归位 (Settled at equilibrium point)" : "状态: 简谐振荡衰减中 (Oscillating with spring-damper physics)";
@@ -19769,7 +21080,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcase(
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 14);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "1. 整数离散计数器 (0 ~ 50 项):");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
-  const _bind = _M0FP49LING7167111moon_2degui3src7widgets15stepper_2einner(ui, "gallery_step_count", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.stepper_count, 1, _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS1650, _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS1651, 0, "", " 项", _M0DTPC16option6OptionGdE4None__);
+  const _bind = _M0FP49LING7167111moon_2degui3src7widgets15stepper_2einner(ui, "gallery_step_count", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.stepper_count, 1, _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS8151, _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS8152, 0, "", " 项", _M0DTPC16option6OptionGdE4None__);
   const _cnt = _bind._0;
   if (_cnt !== _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.stepper_count) {
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.stepper_count = _cnt;
@@ -19778,7 +21089,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcase(
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 16);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "2. 浮点增益微调 (-24.0 ~ +24.0 dB):");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
-  const _bind$2 = _M0FP49LING7167111moon_2degui3src7widgets15stepper_2einner(ui, "gallery_step_gain", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.stepper_gain, 0.5, _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS1652, _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS1653, 1, "Gain: ", " dB", _M0DTPC16option6OptionGdE4None__);
+  const _bind$2 = _M0FP49LING7167111moon_2degui3src7widgets15stepper_2einner(ui, "gallery_step_gain", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.stepper_gain, 0.5, _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS8153, _M0FP49LING7167111moon_2degui8examples6canvas23draw__stepper__showcaseN6constrS8154, 1, "Gain: ", " dB", _M0DTPC16option6OptionGdE4None__);
   const _gain = _bind$2._0;
   if (_gain !== _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.stepper_gain) {
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.stepper_gain = _gain;
@@ -19796,26 +21107,37 @@ function _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcase(ui
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 14);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "1. 任务向导步骤流 (支持点击与左右键切换):");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 8);
-  const items1 = [_M0MP49LING7167111moon_2degui3src7widgets8StepItem11new_2einner("1. 账号认证", "企业凭证校验"), _M0MP49LING7167111moon_2degui3src7widgets8StepItem11new_2einner("2. 资源配额", "选择算力节点"), _M0MP49LING7167111moon_2degui3src7widgets8StepItem11new_2einner("3. 编译发布", "构建 Wasm 产物"), _M0MP49LING7167111moon_2degui3src7widgets8StepItem11new_2einner("4. 运行上线", "服务健康检查")];
-  const _bind = _M0FP49LING7167111moon_2degui3src7widgets13steps_2einner(ui, "gallery_steps_wizard", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current, items1, true, _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcaseN6constrS1654);
+  const items1 = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets8StepItemE([_M0MP49LING7167111moon_2degui3src7widgets8StepItem11new_2einner("1. 账号认证", "企业凭证校验"), _M0MP49LING7167111moon_2degui3src7widgets8StepItem11new_2einner("2. 资源配额", "选择算力节点"), _M0MP49LING7167111moon_2degui3src7widgets8StepItem11new_2einner("3. 编译发布", "构建 Wasm 产物"), _M0MP49LING7167111moon_2degui3src7widgets8StepItem11new_2einner("4. 运行上线", "服务健康检查")], 4);
+  const _bind = _M0FP49LING7167111moon_2degui3src7widgets13steps_2einner(ui, "gallery_steps_wizard", _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current, items1, true, _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcaseN6constrS8160);
   const _idx1 = _bind._0;
   if (_idx1 !== _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current) {
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current = _idx1;
-    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Step switched to: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(items1, _idx1).title}`;
+    if (_idx1 < 0 || _idx1 >= items1.len) {
+      $panic();
+    }
+    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Step switched to: ${items1.buf[_idx1].title}`;
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 16);
   _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(ui, (row) => {
     if (_M0FP49LING7167111moon_2degui3src7widgets13button__sized(row, "上一步", _M0MP49LING7167111moon_2degui3src4math4Vec23new(80, 26)).clicked) {
       if (_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current > 0) {
         _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current - 1 | 0;
-        _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Prev step: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(items1, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current).title}`;
+        const _bind$2 = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current;
+        if (_bind$2 < 0 || _bind$2 >= items1.len) {
+          $panic();
+        }
+        _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Prev step: ${items1.buf[_bind$2].title}`;
       }
     }
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 10);
     if (_M0FP49LING7167111moon_2degui3src7widgets22button__primary__sized(row, "下一步", _M0MP49LING7167111moon_2degui3src4math4Vec23new(80, 26)).clicked) {
-      if (_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current < (items1.length - 1 | 0)) {
+      if (_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current < (items1.len - 1 | 0)) {
         _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current + 1 | 0;
-        _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Next step: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(items1, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current).title}`;
+        const _bind$2 = _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.steps_current;
+        if (_bind$2 < 0 || _bind$2 >= items1.len) {
+          $panic();
+        }
+        _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Next step: ${items1.buf[_bind$2].title}`;
         return;
       } else {
         return;
@@ -19827,8 +21149,8 @@ function _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcase(ui
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 18);
   _M0MP49LING7167111moon_2degui3src4core9UIContext5label(ui, "2. 显式状态节点 (Explicit Status with Error):");
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 8);
-  const items2 = [_M0MP49LING7167111moon_2degui3src7widgets8StepItem20with__status_2einner("代码扫描", 2, ""), _M0MP49LING7167111moon_2degui3src7widgets8StepItem20with__status_2einner("单元测试", 2, ""), _M0MP49LING7167111moon_2degui3src7widgets8StepItem20with__status_2einner("安全审计", 3, "存在潜在依赖告警"), _M0MP49LING7167111moon_2degui3src7widgets8StepItem20with__status_2einner("镜像打包", 0, "")];
-  _M0FP49LING7167111moon_2degui3src7widgets13steps_2einner(ui, "gallery_steps_explicit", 2, items2, false, _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcaseN6constrS1655);
+  const items2 = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src7widgets8StepItemE([_M0MP49LING7167111moon_2degui3src7widgets8StepItem20with__status_2einner("代码扫描", 2, ""), _M0MP49LING7167111moon_2degui3src7widgets8StepItem20with__status_2einner("单元测试", 2, ""), _M0MP49LING7167111moon_2degui3src7widgets8StepItem20with__status_2einner("安全审计", 3, "存在潜在依赖告警"), _M0MP49LING7167111moon_2degui3src7widgets8StepItem20with__status_2einner("镜像打包", 0, "")], 4);
+  _M0FP49LING7167111moon_2degui3src7widgets13steps_2einner(ui, "gallery_steps_explicit", 2, items2, false, _M0FP49LING7167111moon_2degui8examples6canvas21draw__steps__showcaseN6constrS8161);
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas27draw__svg__export__showcase(ui) {
   _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, "几何矢量无损 SVG 导出器 (SvgExporter)", _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
@@ -19872,12 +21194,15 @@ function _M0FP49LING7167111moon_2degui8examples6canvas27draw__svg__export__showc
 function _M0FP49LING7167111moon_2degui8examples6canvas24draw__tab__bar__showcase(ui) {
   _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, "分段式导航标签栏 (TabBar)", _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 8);
-  const tabs = ["规范概览 Overview", "内核性能 Metrics", "运行日志 Logs"];
+  const tabs = new _M0TPB5ArrayGsE(["规范概览 Overview", "内核性能 Metrics", "运行日志 Logs"], 3);
   const _bind = _M0FP49LING7167111moon_2degui3src7widgets8tab__bar(ui, "demo_tab", tabs, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.tab_selected);
   const _cur = _bind._0;
   if (_cur !== _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.tab_selected) {
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.tab_selected = _cur;
-    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Tab switched: ${_M0MPC15array5Array2atGRP49LING7167111moon_2degui8examples6canvas10StudioFileE(tabs, _cur)}`;
+    if (_cur < 0 || _cur >= tabs.len) {
+      $panic();
+    }
+    _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = `Tab switched: ${tabs.buf[_cur]}`;
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 14);
   _M0MP49LING7167111moon_2degui3src4core9UIContext9separator(ui);
@@ -19980,25 +21305,25 @@ function _M0FP49LING7167111moon_2degui8examples6canvas21draw__toast__showcase(ui
   _M0MP49LING7167111moon_2degui3src4core9UIContext10horizontal(ui, (row) => {
     if (_M0FP49LING7167111moon_2degui3src7widgets13button__sized(row, "触发信息通知", _M0MP49LING7167111moon_2degui3src4math4Vec23new(104, 28)).clicked) {
       const t = _M0MP49LING7167111moon_2degui3src7widgets5Toast12info_2einner("工程提示", "Canvas 2D 光栅化管线就绪", 4);
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.toasts, t);
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.toasts, t);
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = "Triggered: Info Toast";
     }
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 8);
     if (_M0FP49LING7167111moon_2degui3src7widgets13button__sized(row, "触发成功通知", _M0MP49LING7167111moon_2degui3src4math4Vec23new(104, 28)).clicked) {
       const t = _M0MP49LING7167111moon_2degui3src7widgets5Toast15success_2einner("编译完成", "Wasm 内核输出 0 警告", 4);
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.toasts, t);
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.toasts, t);
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = "Triggered: Success Toast";
     }
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 8);
     if (_M0FP49LING7167111moon_2degui3src7widgets13button__sized(row, "触发警告通知", _M0MP49LING7167111moon_2degui3src4math4Vec23new(104, 28)).clicked) {
       const t = _M0MP49LING7167111moon_2degui3src7widgets5Toast15warning_2einner("内存警告", "视口包含超过 65,536 节点", 4);
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.toasts, t);
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.toasts, t);
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = "Triggered: Warning Toast";
     }
     _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(row, 8);
     if (_M0FP49LING7167111moon_2degui3src7widgets13button__sized(row, "触发错误通知", _M0MP49LING7167111moon_2degui3src4math4Vec23new(104, 28)).clicked) {
       const t = _M0MP49LING7167111moon_2degui3src7widgets5Toast14danger_2einner("连接中断", "WebSocket 帧丢失", 4);
-      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui8examples6canvas12TerminalLineE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.toasts, t);
+      _M0MPC15array5Array4pushGRP49LING7167111moon_2degui3src4core5EventE(_M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.toasts, t);
       _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.status_text = "Triggered: Danger Toast";
       return;
     } else {
@@ -20075,7 +21400,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas23draw__tooltip__showcase(
 function _M0FP49LING7167111moon_2degui8examples6canvas26draw__tree__view__showcase(ui) {
   _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, "分层引导线资产树 (Hierarchy TreeView)", _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
   _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 6);
-  const tree_data = [_M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("src", "src", [], "folder"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("assets", "assets", [_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("logo_png", "logo.png", "img"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("shader_wgsl", "shader.wgsl", "code"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("theme_json", "theme.json", "json")], "folder"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("moon_mod", "moon.mod", "doc"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("readme_md", "README.md", "doc")];
+  const tree_data = new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([_M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("src", "src", new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([], 0), "folder"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode11new_2einner("assets", "assets", new _M0TPB5ArrayGRP49LING7167111moon_2degui3src9composite8TreeNodeE([_M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("logo_png", "logo.png", "img"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("shader_wgsl", "shader.wgsl", "code"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("theme_json", "theme.json", "json")], 3), "folder"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("moon_mod", "moon.mod", "doc"), _M0MP49LING7167111moon_2degui3src9composite8TreeNode12leaf_2einner("readme_md", "README.md", "doc")], 4);
   const tree_resp = _M0FP49LING7167111moon_2degui3src9composite18tree__view_2einner(ui, "gallery_tree", tree_data, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.tree_selected, _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.tree_expanded, 16, 0, _M0MP49LING7167111moon_2degui3src4math4Vec23new(_M0MP49LING7167111moon_2degui3src4core9UIContext16available__width(ui), 290));
   _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.tree_expanded = tree_resp.expanded_ids;
   const _bind = tree_resp.selected_id;
@@ -20127,12 +21452,14 @@ function _M0FP49LING7167111moon_2degui8examples6canvas22draw__window__showcase(u
     } else {
       return;
     }
-  }, _M0FP49LING7167111moon_2degui8examples6canvas22draw__window__showcaseN6constrS1656, _M0MP49LING7167111moon_2degui3src4math4Rect3new(0, 0, vp_w, vp_h));
+  }, _M0FP49LING7167111moon_2degui8examples6canvas22draw__window__showcaseN6constrS8243, _M0MP49LING7167111moon_2degui3src4math4Rect3new(0, 0, vp_w, vp_h));
 }
-function _M0FP49LING7167111moon_2degui8examples6canvas24draw__component__preview(ui, comp_id, cur_w, cur_h) {
+function _M0FP49LING7167111moon_2degui8examples6canvas24draw__component__preview(ui, comp_id, card) {
+  const cur_w = card.w;
+  const cur_h = card.h;
   switch (comp_id) {
     case "button": {
-      _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcase(ui);
+      _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcase(ui, _M0MP49LING7167111moon_2degui3src4math4Rect3max(card).y);
       return;
     }
     case "text_edit": {
@@ -20310,7 +21637,7 @@ function _M0FP49LING7167111moon_2degui8examples6canvas24draw__component__preview
     default: {
       _M0MP49LING7167111moon_2degui3src4core9UIContext14label__colored(ui, `MoonBit 原生组件: ${comp_id}`, _M0MP49LING7167111moon_2degui3src5color5Color15accent__primary());
       _M0MP49LING7167111moon_2degui3src4core9UIContext6spacer(ui, 10);
-      _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcase(ui);
+      _M0FP49LING7167111moon_2degui8examples6canvas22draw__button__showcase(ui, _M0MP49LING7167111moon_2degui3src4math4Rect3max(card).y);
       return;
     }
   }
@@ -20324,8 +21651,8 @@ function _M0FP49LING7167111moon_2degui8examples6canvas21gallery__step_2einner(co
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.active_comp_id = comp_id;
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.cmd_open = false;
     _M0FP49LING7167111moon_2degui8examples6canvas14gallery__state.ctx_menu_open = false;
-    _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
-    _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS1579);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext20set__open__combo__id(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
+    _M0MP49LING7167111moon_2degui3src4core9UIContext19set__open__menu__id(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, _M0MP49LING7167111moon_2degui3src4core2Id4zeroN6recordS2723);
   }
   _M0MP49LING7167111moon_2degui3src4core9UIContext12begin__frame(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, raw);
   const painter = _M0MP49LING7167111moon_2degui3src4core9UIContext7painter(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx);
@@ -20337,9 +21664,11 @@ function _M0FP49LING7167111moon_2degui8examples6canvas21gallery__step_2einner(co
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, _M0MP49LING7167111moon_2degui3src4math4Rect3new(pad_x, 26, card_w, card_h), _M0MP49LING7167111moon_2degui3src5color5Color6shadow(), 8);
   _M0MP49LING7167111moon_2degui3src4core7Painter9add__rect(painter, card_rect, _M0MP49LING7167111moon_2degui3src5color5Color10bg__window(), 8);
   _M0MP49LING7167111moon_2degui3src4core7Painter17add__rect__stroke(painter, card_rect, _M0MP49LING7167111moon_2degui3src5color5Color15border__default(), 1, 8);
-  _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(pad_x + 20, 42));
-  _M0MP49LING7167111moon_2degui3src4core9UIContext21set__available__width(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, card_w - 40);
-  _M0FP49LING7167111moon_2degui8examples6canvas24draw__component__preview(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, comp_id, card_w, card_h);
+  const style = _M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx.style;
+  const content = _M0MP49LING7167111moon_2degui3src4math4Rect6shrink(card_rect, (style.spacing_lg + style.spacing_xs) * style.scale);
+  _M0MP49LING7167111moon_2degui3src4core9UIContext11set__cursor(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, _M0MP49LING7167111moon_2degui3src4math4Vec23new(content.x, content.y));
+  _M0MP49LING7167111moon_2degui3src4core9UIContext21set__available__width(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, content.w);
+  _M0FP49LING7167111moon_2degui8examples6canvas24draw__component__preview(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx, comp_id, card_rect);
   return _M0MP49LING7167111moon_2degui3src4core9UIContext10end__frame(_M0FP49LING7167111moon_2degui8examples6canvas12gallery__ctx);
 }
 function _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__cursor() {
@@ -20350,34 +21679,5 @@ function _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__status() {
   return s === "" ? "Ready" : s;
 }
 (() => {
-  const frame = _M0FP49LING7167111moon_2degui8examples6canvas4step(580, 270, false, 0, 0, 1, -1, 920, 540, "", [], [], 0);
-  _M0FP49LING7167111moon_2degui8examples6canvas11mines__step(0, 0, false, false, 0, 0, 0, -1, 920, 540);
-  _M0FP49LING7167111moon_2degui8examples6canvas21gallery__step_2einner("knob", 0, 0, false, 0, 800, 600, "", [], [], 0, false);
-  _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__status();
-  _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__cursor();
-  _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(1200, 800, 0, 0, false, 0, "", [], [], 0, false);
-  _M0FP49LING7167111moon_2degui8examples6canvas19get__studio__cursor();
-  const _string_builder = _M0MPB13StringBuilder21StringBuilder_2einner(47);
-  _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, "Benchmark initialized, total commands: ");
-  const _p = frame.draw_list;
-  _M0MPB13StringBuilder13write__objectGiE(_string_builder, _p.commands.length);
-  _M0IPB13StringBuilderPB6Logger13write__string(_string_builder, ", zoom: ");
-  _M0MPB13StringBuilder13write__objectGdE(_string_builder, frame.zoom);
-  _M0FPB7printlnGsE(_string_builder.val);
+  _M0FP49LING7167111moon_2degui8examples6canvas21install__canvas__host((x, y, down, dx, dy, zoom, mode, w, h, text, pressed, released, mods) => _M0FP49LING7167111moon_2degui8examples6canvas4step(x, y, down, dx, dy, zoom, mode, w, h, text, _M0MPC15array5Array18from__fixed__arrayGsE(pressed), _M0MPC15array5Array18from__fixed__arrayGsE(released), mods), (id, x, y, down, scroll, w, h, text, pressed, released, mods, secondary) => _M0FP49LING7167111moon_2degui8examples6canvas21gallery__step_2einner(id, x, y, down, scroll, w, h, text, _M0MPC15array5Array18from__fixed__arrayGsE(pressed), _M0MPC15array5Array18from__fixed__arrayGsE(released), mods, secondary), (w, h, x, y, down, scroll, text, pressed, released, mods, secondary) => _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner(w, h, x, y, down, scroll, text, _M0MPC15array5Array18from__fixed__arrayGsE(pressed), _M0MPC15array5Array18from__fixed__arrayGsE(released), mods, secondary), _M0FP49LING7167111moon_2degui8examples6canvas11mines__step, _M0FP49LING7167111moon_2degui8examples6canvas14host__commands, _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__status, _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__cursor, _M0FP49LING7167111moon_2degui8examples6canvas19get__studio__cursor);
 })();
-
-
-if (typeof window !== 'undefined') window.moon_step = _M0FP49LING7167111moon_2degui8examples6canvas4step;
-if (typeof globalThis !== 'undefined') globalThis.moon_step = _M0FP49LING7167111moon_2degui8examples6canvas4step;
-if (typeof window !== 'undefined') window.moon_gallery_step = _M0FP49LING7167111moon_2degui8examples6canvas21gallery__step_2einner;
-if (typeof globalThis !== 'undefined') globalThis.moon_gallery_step = _M0FP49LING7167111moon_2degui8examples6canvas21gallery__step_2einner;
-if (typeof window !== 'undefined') window.moon_mines_step = _M0FP49LING7167111moon_2degui8examples6canvas11mines__step;
-if (typeof globalThis !== 'undefined') globalThis.moon_mines_step = _M0FP49LING7167111moon_2degui8examples6canvas11mines__step;
-if (typeof window !== 'undefined') window.moon_studio_step = _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner;
-if (typeof globalThis !== 'undefined') globalThis.moon_studio_step = _M0FP49LING7167111moon_2degui8examples6canvas20studio__step_2einner;
-if (typeof window !== 'undefined') window.moon_studio_cursor = _M0FP49LING7167111moon_2degui8examples6canvas19get__studio__cursor;
-if (typeof globalThis !== 'undefined') globalThis.moon_studio_cursor = _M0FP49LING7167111moon_2degui8examples6canvas19get__studio__cursor;
-if (typeof window !== 'undefined') window.moon_gallery_status = _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__status;
-if (typeof globalThis !== 'undefined') globalThis.moon_gallery_status = _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__status;
-if (typeof window !== 'undefined') window.moon_gallery_cursor = _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__cursor;
-if (typeof globalThis !== 'undefined') globalThis.moon_gallery_cursor = _M0FP49LING7167111moon_2degui8examples6canvas20get__gallery__cursor;
