@@ -21,7 +21,7 @@ fn handle_node_hit_test(
   mwx : Double,
   mwy : Double,
   pitch : Double,
-  grid_dim : Int,
+  grid_dim : Int32,
   matrix_world_size : Double,
 ) -> Unit {
   let can_hit_nodes = in_canvas &&
@@ -76,8 +76,8 @@ fn calc_culling_bounds(
   cv_w : Double,
   cv_h : Double,
   pitch : Double,
-  grid_dim : Int,
-) -> (Int, Int, Int, Int, Int, Double, Double, Double, Double) {
+  grid_dim : Int32,
+) -> (Int32, Int32, Int32, Int32, Int32, Double, Double, Double, Double) {
   let half_vw = cv_w * 0.5 / state.zoom
   let half_vh = cv_h * 0.5 / state.zoom
   let min_wx = state.cam_x - half_vw
@@ -126,16 +126,16 @@ fn render_matrix_nodes(
   cv_h : Double,
   sc_x : Double,
   sc_y : Double,
-  grid_dim : Int,
+  grid_dim : Int32,
   pitch : Double,
   cell_size : Double,
   mwx : Double,
   mwy : Double,
-  c_start : Int,
-  c_end : Int,
-  r_start : Int,
-  r_end : Int,
-  total_vis : Int,
+  c_start : Int32,
+  c_end : Int32,
+  r_start : Int32,
+  r_end : Int32,
+  total_vis : Int32,
   matrix_world_size : Double,
 ) -> Bool {
   dl.push_clip(@math.Rect::new(cv_x, cv_y, cv_w, cv_h))
@@ -322,7 +322,7 @@ fn render_selected_transform_frame(
   sc_y : Double,
   pitch : Double,
   cell_size : Double,
-  grid_dim : Int,
+  grid_dim : Int32,
 ) -> Unit {
   if state.selected_id >= 0 {
     dl.push_clip(@math.Rect::new(cv_x, cv_y, cv_w, cv_h))

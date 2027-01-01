@@ -15,7 +15,7 @@
 ///|
 fn apply_switch_mode(
   state : BenchmarkState,
-  switch_mode : Int,
+  switch_mode : Int32,
   vp_w : Double,
   vp_h : Double,
 ) -> Unit {

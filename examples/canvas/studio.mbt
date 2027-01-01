@@ -15,7 +15,11 @@
 ///|
 /// Jump to a node by index and optionally reframe the camera on it. Called when
 /// the jump field commits, so a typed index drives the same state a click does.
-fn apply_node_jump(state : BenchmarkState, index : Int, after : Int) -> Unit {
+fn apply_node_jump(
+  state : BenchmarkState,
+  index : Int32,
+  after : Int32,
+) -> Unit {
   let total = state.grid_dim * state.grid_dim
   if index < 0 || index >= total {
     return

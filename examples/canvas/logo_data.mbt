@@ -1,7 +1,7 @@
 ///| Official MoonBit Logo 128x128 Scalable Master Palette
 
 ///|
-let logo_grid_128 : Array[Int] = [
+let logo_grid_128 : Array[Int32] = [
   0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000,
   0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000,
   0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000,
@@ -2346,7 +2346,7 @@ let logo_grid_128 : Array[Int] = [
 ]
 
 ///|
-pub fn get_logo_color(dim : Int, col : Int, row : Int) -> @color.Color? {
+pub fn get_logo_color(dim : Int32, col : Int32, row : Int32) -> @color.Color? {
   if col < 0 || col >= dim || row < 0 || row >= dim {
     return None
   }

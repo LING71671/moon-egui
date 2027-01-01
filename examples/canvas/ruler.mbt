@@ -196,7 +196,7 @@ fn render_ruler_projections(
   sc_y : Double,
   pitch : Double,
   cell_size : Double,
-  grid_dim : Int,
+  grid_dim : Int32,
 ) -> Unit {
   if state.selected_id >= 0 {
     let sel_id = state.selected_id

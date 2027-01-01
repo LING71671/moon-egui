@@ -14,7 +14,7 @@
 
 ///|
 pub struct BenchmarkState {
-  mut grid_dim : Int // 128, 256, 512, 1024
+  mut grid_dim : Int32 // 128, 256, 512, 1024
   mut wave_pulse : Bool
   mut magnetic_repel : Bool
   mut ripple_active : Bool
@@ -22,7 +22,7 @@ pub struct BenchmarkState {
   mut ripple_cy : Double
   mut ripple_progress : Double
   mut frame_tick : Double
-  mut click_count : Int
+  mut click_count : Int32
 
   // Infinite Canvas Camera State
   mut cam_x : Double
@@ -30,16 +30,16 @@ pub struct BenchmarkState {
   mut zoom : Double
 
   // Node Selection & Inspector State
-  mut selected_id : Int
-  mut selected_col : Int
-  mut selected_row : Int
+  mut selected_id : Int32
+  mut selected_col : Int32
+  mut selected_row : Int32
 
   // Drag & Interaction State
-  mut drag_mode : Int // 0: 漫游画布 (Pan), 1: 拖拽物体 (Drag)
+  mut drag_mode : Int32 // 0: 漫游画布 (Pan), 1: 拖拽物体 (Drag)
   mut item_drag_dx : Double
   mut item_drag_dy : Double
   mut is_dragging_item : Bool
-  mut visible_cells : Int
+  mut visible_cells : Int32
 
   // In-Canvas Floating IMGUI Window State. The panel position and drag state
   // are owned by the UI context (UIContext::window), not by the app.
@@ -47,9 +47,9 @@ pub struct BenchmarkState {
 
   // Control panel contents: the open tab, the node-jump field and what happens
   // after a jump.
-  mut panel_tab : Int
+  mut panel_tab : Int32
   mut jump_text : String
-  mut jump_after : Int
+  mut jump_after : Int32
   mut show_grid : Bool
 }
 
@@ -95,7 +95,7 @@ fn d_abs(val : Double) -> Double {
 }
 
 ///|
-pub fn get_grid_dim() -> Int {
+pub fn get_grid_dim() -> Int32 {
   state.grid_dim
 }
 
@@ -115,7 +115,7 @@ pub fn get_cam_y() -> Double {
 }
 
 ///|
-pub fn get_selected_id() -> Int {
+pub fn get_selected_id() -> Int32 {
   state.selected_id
 }
 
@@ -130,7 +130,7 @@ pub fn is_magnetic_repel() -> Bool {
 }
 
 ///|
-pub fn get_visible_cells() -> Int {
+pub fn get_visible_cells() -> Int32 {
   state.visible_cells
 }
 
