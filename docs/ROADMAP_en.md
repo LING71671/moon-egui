@@ -118,6 +118,14 @@ Rooted in MoonBit's language strengths and drawing from mature immediate-mode GU
 
 ---
 
+### Milestone 11 · MoonBit 1.0 RC3 compatibility and v0.6.1 (2027-01-01)
+
+- [x] Restore `.ui(ctx)` calls on 17 widget types and refresh generated interfaces.
+- [x] Build and pass 391/391 tests on each of Wasm, Wasm-GC and JavaScript.
+- [x] Rebuild the 42 gallery examples and verify Canvas drawing, keyboard input and narrow previews.
+
+---
+
 ## 2. Future Work
 
 - **Multi-Backend Maturation**: Deepen WebGL / WebGPU custom shader pipelines and texture atlas support;

@@ -43,7 +43,7 @@ When building interactive user interfaces within WebAssembly and HTML5 Canvas en
 ### Key Features
 
 - **Immediate-Mode Ergonomics**: UI is declared frame-by-frame with zero lifecycle callbacks or two-way synchronization. Handling user interactions is as simple as `if @widgets.button(ctx, "Save").clicked { ... }`.
-- **Zero FFI Dependencies**: 100% pure MoonBit with a headless core decoupled from host runtimes. Installable in one command (`moon add ling71671/moon-egui`).
+- **Zero FFI Dependencies**: 100% pure MoonBit with a headless core decoupled from host runtimes. Installable in one command (`moon add LING71671/moon-egui@0.6.1`).
 - **Microsecond Frame Pipeline**: Viewport spatial culling and command batching keep per-frame kernel cost at ~0.1ms, maintaining a locked 60 FPS.
 - **Production-Ready Widgets**: Movable windows with z-ordering and viewport clamping, tab bars, keyboard-driven text inputs, click-outside-dismiss combo boxes, and tooltips.
 
@@ -56,25 +56,31 @@ When building interactive user interfaces within WebAssembly and HTML5 Canvas en
 moon add LING71671/moon-egui
 
 # Or pin to an exact version
-moon add LING71671/moon-egui@0.6.0
+moon add LING71671/moon-egui@0.6.1
 ```
 
 Import the layers you need in your `moon.pkg`: `src/core` is the bare immediate-mode runtime, `src/widgets` adds the standard controls, and `src/composite` the advanced components.
 
-```json
-{
-  "import": [
-    "LING71671/moon-egui/src/core",
-    "LING71671/moon-egui/src/widgets",
-    "LING71671/moon-egui/src/composite",
-    "LING71671/moon-egui/src/draw",
-    "LING71671/moon-egui/src/math",
-    "LING71671/moon-egui/src/color"
-  ]
+```moonbit
+import {
+  "LING71671/moon-egui/src/core",
+  "LING71671/moon-egui/src/widgets",
+  "LING71671/moon-egui/src/composite",
+  "LING71671/moon-egui/src/draw",
+  "LING71671/moon-egui/src/math",
+  "LING71671/moon-egui/src/color",
 }
 ```
 
 ---
+
+## Compatibility and local verification
+
+Verified on Windows on 2027-01-01 with MoonBit 1.0 RC3 (`moonc v1.0.0-rc3+59b6157b9`, `moon` and `moonrun 0.1.20261218` at `6ec65ea`). All 391 tests passed on each of Wasm, Wasm-GC, and JavaScript. In MoonBit 1.0, use qualified trait calls when a type does not explicitly expose a method.
+
+Run `moon test --target wasm`, `moon test --target wasm-gc`, and `moon test --target js` to check the library. Run `moon run cmd/main` for the headless example.
+
+The browser demos use the JavaScript target and HTML5 Canvas 2D. Rebuild with `sh scripts/build_demo.sh` or `pwsh scripts/build_demo.ps1`, then run `node scripts/test_demo.mjs` to verify drawing commands and keyboard input across the JavaScript boundary.
 
 ## Live Demos
 
@@ -177,7 +183,7 @@ fn update_ui(ctx : @core.UIContext, state : AppState) {
   - **Global Application Menu Bar**: `menu_bar`, `menu`, `menu_item`, `menu_separator` featuring isolated foreground layer projection, desktop-grade Hover-to-Switch transitions, and outside-click dismissal;
   - **Free-Floating Windows**: `window` supporting title-bar drag repositioning, dynamic Z-Index elevation, local coordinate scoping, and scissor clipping;
   - **Advanced Containers**: `splitter` (bidirectional draggable divider), `table` (high-performance virtualized data table with resizable columns), `collapsing_header` (tree groupings with persistent open memory), `scroll_area` (wheel and thumb draggable viewport scrolling), `tab_bar` (tab navigation), `dialog` (modal confirmation dialog with focus trap).
-- **Headless & Automated Testing**: Core logic produces pure `DrawCmd` streams without browser bindings, backed by 380 automated headless unit and integration tests (100% passing).
+- **Headless testing** — The core produces `DrawCmd` streams without browser bindings. The suite includes 391 unit and integration tests.
 - **Canvas 2D Host Driver**: Lightweight JavaScript bridge and 60 FPS rendering pipeline, coupled with O(1) viewport spatial culling and adaptive LOD architecture.
 
 ### Planned & In Roadmap
@@ -202,6 +208,7 @@ fn update_ui(ctx : @core.UIContext, state : AppState) {
 - [x] **Milestone 8: Hardware-Accelerated Rendering & Production Scenarios** (Delivered): WebGL 2.0 batched geometry pipeline (`mesh.mbt`), CAD/node/audio/studio multi-scenario showcases.
 - [x] **Milestone 9: Verification, Benchmarking & Release v0.5.5** (Delivered): 380 automated unit and integration tests (100% passing), Wasm-GC compatibility, published `v0.5.5`.
 - [x] **Milestone 10: Universal Keyboard Accessibility, Pure Canvas Dogfooding & Release v0.6.0** (Delivered): 391 automated unit and integration tests (100% passing), universal keyboard navigation across all 16 surfaces (`FEAT-A11Y-01`), 100% pure canvas interactive showcases, cubic Bezier curves, published `v0.6.0`.
+- [x] **Milestone 11 · MoonBit 1.0 RC3 compatibility (v0.6.1)** — 42 gallery examples, 391 tests passing on each of Wasm, Wasm-GC and JavaScript, plus a browser bundle regression check.
 
 > For full milestone metrics and acceptance criteria, see **[ROADMAP.md](docs/ROADMAP.md)** ([English](docs/ROADMAP_en.md)).
 

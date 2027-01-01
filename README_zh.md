@@ -56,25 +56,31 @@
 moon add LING71671/moon-egui
 
 # 或指定锁定版本
-moon add LING71671/moon-egui@0.6.0
+moon add LING71671/moon-egui@0.6.1
 ```
 
 安装后在 `moon.pkg` 中按需引入分层包：只做自绘 HUD 时引入 `src/core`（纯即时模式运行时），需要内置控件时再叠加 `src/widgets`（标准控件）与 `src/composite`（高级组件）。
 
-```json
-{
-  "import": [
-    "LING71671/moon-egui/src/core",
-    "LING71671/moon-egui/src/widgets",
-    "LING71671/moon-egui/src/composite",
-    "LING71671/moon-egui/src/draw",
-    "LING71671/moon-egui/src/math",
-    "LING71671/moon-egui/src/color"
-  ]
+```moonbit
+import {
+  "LING71671/moon-egui/src/core",
+  "LING71671/moon-egui/src/widgets",
+  "LING71671/moon-egui/src/composite",
+  "LING71671/moon-egui/src/draw",
+  "LING71671/moon-egui/src/math",
+  "LING71671/moon-egui/src/color",
 }
 ```
 
 ---
+
+## 兼容性与本地验证
+
+2027-01-01 在 Windows 上使用 MoonBit 1.0 RC3 验证，编译器为 `moonc v1.0.0-rc3+59b6157b9`，`moon` 和 `moonrun` 均为 `0.1.20261218 (6ec65ea)`。Wasm、Wasm-GC 和 JavaScript 三个目标各通过 391 项测试。在 MoonBit 1.0 中，类型未显式提供方法时，请使用 trait 限定调用。
+
+使用 `moon test --target wasm`、`moon test --target wasm-gc` 和 `moon test --target js` 检查库。使用 `moon run cmd/main` 运行无界面示例。
+
+浏览器示例使用 JavaScript 编译目标和 HTML5 Canvas 2D。运行 `sh scripts/build_demo.sh` 或 `pwsh scripts/build_demo.ps1` 重新构建，再运行 `node scripts/test_demo.mjs` 验证网页与 MoonBit 之间的绘制指令和键盘输入。
 
 ## 在线演示 (Live Demos)
 
@@ -176,7 +182,7 @@ fn update_ui(ctx : @core.UIContext, state : AppState) {
   - **全局顶层菜单栏**：`menu_bar`, `menu`, `menu_item`, `menu_separator`，具备前台图层投影隔离、桌面级 Hover-to-Switch 随动流转与外部点击安全闭合；
   - **自由浮动视窗**：`window` 支持标题栏拖拽位移、动态 Z-Index 置顶管理、内容局部坐标系与 Scissor 视口裁剪；
   - **高级容器**：`splitter`（双向可拖拽分栏器）、`table`（高性能数据表格与列宽拖拽）、`collapsing_header`（树形折叠分组）、`scroll_area`（滚轮与滑块交互视口滚动）、`tab_bar`（标签导航）、`dialog`（模态确认对话框与焦点陷阱）。
-- **无头纯算与高覆盖测试**：核心图元与组件逻辑完全脱离浏览器，内置 380 项自动化无头白盒与黑盒测试（100% 通过）。
+- **无界面测试** — 核心绘制指令和组件逻辑可脱离浏览器运行，测试套件包含 391 项单元和集成测试。
 - **Canvas 2D 宿主驱动器**：轻量 JavaScript 桥接层与 60 FPS 渲染管线，结合 O(1) 视口边界裁剪与自适应 LOD 架构。
 
 ### 规划与演进中特性 (Planned / In Roadmap)
@@ -201,6 +207,7 @@ fn update_ui(ctx : @core.UIContext, state : AppState) {
 - [x] **里程碑 8：高性能渲染管线探索与应用范例**（已交付）：WebGL 2.0 顶点合批渲染后端探索 (`src/draw/mesh.mbt`)、CAD/节点/音频/IDE 多场景参考演示。
 - [x] **里程碑 9：工程化验证、基准评测与正式发布**（已交付）：380 项自动化无头单元测试（100% 通过）、Wasm-GC 编译支持、正式发布 `v0.5.5`。
 - [x] **里程碑 10：全量无障碍键盘可达、100% 纯 Canvas 自举与正式发布**（已交付）：391 项自动化无头单元测试（100% 通过）、全量 16 个交互表面无障碍支持（`FEAT-A11Y-01`）、全场景消除 DOM 模拟、正式发布 `v0.6.0`。
+- [x] **里程碑 11 · MoonBit 1.0 RC3 兼容性（v0.6.1）** — 展厅收录 42 个示例，Wasm、Wasm-GC 和 JavaScript 各通过 391 项测试，新增浏览器构建产物的回归检查。
 
 > 完整攻坚指标与详细验收准则请参阅 **[ROADMAP.md](docs/ROADMAP.md)** ([English](docs/ROADMAP_en.md))。
 

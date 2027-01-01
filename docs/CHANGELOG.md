@@ -11,6 +11,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.1] - 2027-01-01
+
+### Added
+- CI now checks, builds and tests Wasm, Wasm-GC and JavaScript. A separate Node.js check exercises the generated Canvas bundle, keyboard navigation and narrow previews.
+
+### Fixed
+- Restored `.ui(ctx)` calls for 17 widget types under MoonBit 1.0 RC3 by explicitly exposing the trait method. This resolves the 11 compilation errors in Studio.
+- Passed keyboard events and draw commands across the JavaScript boundary using `FixedArray`. Corrected Ctrl and Shift handling, Space activation and text rendering in the Wiki inspector.
+- Wrapped the gallery buttons and adjusted site navigation on narrow screens.
+
+### Changed
+- Updated MoonBit syntax and generated interfaces for RC3. The widgets package now imports the draw package only for whitebox tests.
+- The Canvas executable registers its browser callbacks directly. All three build scripts copy the compiler output without matching internal function names.
+
 ## [0.6.0] - 2026-09-29
 
 ### Added
