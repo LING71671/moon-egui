@@ -1,23 +1,24 @@
 ///|
+#derive(Eq, Debug, Default)
 pub struct Color {
-  r : Int
-  g : Int
-  b : Int
-  a : Int
-} derive(Eq, Debug, Default)
+  r : Int32
+  g : Int32
+  b : Int32
+  a : Int32
+}
 
 ///|
-pub fn Color::rgb(r : Int, g : Int, b : Int) -> Color {
+pub fn Color::rgb(r : Int32, g : Int32, b : Int32) -> Color {
   { r, g, b, a: 255, }
 }
 
 ///|
-pub fn Color::rgba(r : Int, g : Int, b : Int, a : Int) -> Color {
+pub fn Color::rgba(r : Int32, g : Int32, b : Int32, a : Int32) -> Color {
   { r, g, b, a, }
 }
 
 ///|
-pub fn Color::hex(code : Int) -> Color {
+pub fn Color::hex(code : Int32) -> Color {
   let r = (code >> 16) & 0xFF
   let g = (code >> 8) & 0xFF
   let b = code & 0xFF
@@ -25,7 +26,7 @@ pub fn Color::hex(code : Int) -> Color {
 }
 
 ///|
-pub fn Color::hex_alpha(code : Int) -> Color {
+pub fn Color::hex_alpha(code : Int32) -> Color {
   let r = (code >> 24) & 0xFF
   let g = (code >> 16) & 0xFF
   let b = (code >> 8) & 0xFF
@@ -34,7 +35,7 @@ pub fn Color::hex_alpha(code : Int) -> Color {
 }
 
 ///|
-pub fn Color::with_alpha(self : Color, a : Int) -> Color {
+pub fn Color::with_alpha(self : Color, a : Int32) -> Color {
   { r: self.r, g: self.g, b: self.b, a, }
 }
 
