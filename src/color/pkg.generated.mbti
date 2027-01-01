@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "LING71671/moon-egui/src/color"
 
 import {
@@ -10,12 +10,13 @@ import {
 // Errors
 
 // Types and methods
+#derive(Default, Eq, @debug.Debug)
 pub struct Color {
-  r : Int
-  g : Int
-  b : Int
-  a : Int
-} derive(Default, Eq, @debug.Debug)
+  r : Int32
+  g : Int32
+  b : Int32
+  a : Int32
+}
 pub fn Color::accent_deep() -> Self
 pub fn Color::accent_highlight() -> Self
 pub fn Color::accent_hover() -> Self
@@ -56,8 +57,8 @@ pub fn Color::fader_tick() -> Self
 pub fn Color::fader_track_bg() -> Self
 pub fn Color::grid_line() -> Self
 pub fn Color::guideline_wash(Self) -> Self
-pub fn Color::hex(Int) -> Self
-pub fn Color::hex_alpha(Int) -> Self
+pub fn Color::hex(Int32) -> Self
+pub fn Color::hex_alpha(Int32) -> Self
 pub fn Color::lerp(Self, Self, Double) -> Self
 pub fn Color::mines_grid() -> Self
 pub fn Color::mines_ground() -> Self
@@ -66,8 +67,8 @@ pub fn Color::pill_active_bg() -> Self
 pub fn Color::pill_active_border() -> Self
 pub fn Color::pill_ambient_shadow() -> Self
 pub fn Color::plot_crosshair() -> Self
-pub fn Color::rgb(Int, Int, Int) -> Self
-pub fn Color::rgba(Int, Int, Int, Int) -> Self
+pub fn Color::rgb(Int32, Int32, Int32) -> Self
+pub fn Color::rgba(Int32, Int32, Int32, Int32) -> Self
 pub fn Color::shadow() -> Self
 pub fn Color::shadow_ambient() -> Self
 pub fn Color::shadow_key() -> Self
@@ -89,7 +90,7 @@ pub fn Color::tree_row_selected() -> Self
 pub fn Color::warning() -> Self
 pub fn Color::wash_hover() -> Self
 pub fn Color::white() -> Self
-pub fn Color::with_alpha(Self, Int) -> Self
+pub fn Color::with_alpha(Self, Int32) -> Self
 
 // Type aliases
 

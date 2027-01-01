@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "LING71671/moon-egui/src/math"
 
 import {
@@ -15,12 +15,13 @@ pub fn sin(Double) -> Double
 // Errors
 
 // Types and methods
+#derive(Default, Eq, @debug.Debug)
 pub struct Rect {
   x : Double
   y : Double
   w : Double
   h : Double
-} derive(Default, Eq, @debug.Debug)
+}
 pub fn Rect::center(Self) -> Vec2
 pub fn Rect::contains(Self, Vec2) -> Bool
 pub fn Rect::expand(Self, Double) -> Self
@@ -34,12 +35,13 @@ pub fn Rect::shrink(Self, Double) -> Self
 pub fn Rect::size(Self) -> Vec2
 pub fn Rect::translate(Self, Vec2) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct Spring {
   config : SpringConfig
   mut current : Double
   mut target : Double
   mut velocity : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn Spring::is_settled(Self, tolerance? : Double, velocity_tolerance? : Double) -> Bool
 pub fn Spring::new(Double, config? : SpringConfig) -> Self
 pub fn Spring::reset(Self, Double) -> Unit
@@ -49,10 +51,11 @@ pub fn Spring::target_value(Self) -> Double
 pub fn Spring::value(Self) -> Double
 pub fn Spring::velocity_value(Self) -> Double
 
+#derive(Eq, @debug.Debug)
 pub struct Spring2D {
   x : Spring
   y : Spring
-} derive(Eq, @debug.Debug)
+}
 pub fn Spring2D::is_settled(Self, tolerance? : Double, velocity_tolerance? : Double) -> Bool
 pub fn Spring2D::new(Vec2, config? : SpringConfig) -> Self
 pub fn Spring2D::reset(Self, Vec2) -> Unit
@@ -61,21 +64,23 @@ pub fn Spring2D::step(Self, Double) -> Unit
 pub fn Spring2D::target_value(Self) -> Vec2
 pub fn Spring2D::value(Self) -> Vec2
 
+#derive(Default, Eq, @debug.Debug)
 pub struct SpringConfig {
   stiffness : Double
   damping : Double
   mass : Double
-} derive(Default, Eq, @debug.Debug)
+}
 pub fn SpringConfig::bouncy() -> Self
 pub fn SpringConfig::default_spring() -> Self
 pub fn SpringConfig::gentle() -> Self
 pub fn SpringConfig::new(Double, Double, mass? : Double) -> Self
 pub fn SpringConfig::stiff() -> Self
 
+#derive(Default, Eq, @debug.Debug)
 pub struct Vec2 {
   x : Double
   y : Double
-} derive(Default, Eq, @debug.Debug)
+}
 pub fn Vec2::add(Self, Self) -> Self
 pub fn Vec2::dot(Self, Self) -> Double
 pub fn Vec2::from_polar(Double, Double) -> Self

@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "LING71671/moon-egui/src/composite"
 
 import {
@@ -10,7 +10,7 @@ import {
 }
 
 // Values
-pub fn bar_chart(@core.UIContext, String, Array[String], Array[Double], size? : @math.Vec2, bar_color? : @color.Color) -> (Int?, @core.Response)
+pub fn bar_chart(@core.UIContext, String, Array[String], Array[Double], size? : @math.Vec2, bar_color? : @color.Color) -> (Int32?, @core.Response)
 
 pub fn code_editor(@core.UIContext, String, String, size? : @math.Vec2, show_line_numbers? : Bool, read_only? : Bool) -> (String, @core.Response)
 
@@ -18,33 +18,33 @@ pub fn color_picker(@core.UIContext, String, @color.Color, show_alpha? : Bool) -
 
 pub fn color_picker_button(@core.UIContext, String, @color.Color, show_alpha? : Bool) -> (@color.Color, @core.Response)
 
-pub fn command_palette(@core.UIContext, Bool, String, Array[CommandItem], selected_index? : Int, viewport_size? : @math.Vec2) -> CommandPaletteResponse
+pub fn command_palette(@core.UIContext, Bool, String, Array[CommandItem], selected_index? : Int32, viewport_size? : @math.Vec2) -> CommandPaletteResponse
 
 pub fn context_menu(@core.UIContext, String, Bool, @math.Vec2, (@core.UIContext) -> Unit, menu_width? : Double, viewport_size? : @math.Vec2) -> ContextMenuResponse
 
 pub fn context_menu_items(@core.UIContext, String, Bool, @math.Vec2, Array[ContextMenuItem], menu_width? : Double, viewport_size? : @math.Vec2) -> ContextMenuResponse
 
-pub fn delete_next_char(String, Int) -> String
+pub fn delete_next_char(String, Int32) -> String
 
-pub fn delete_prev_char(String, Int) -> (String, Int)
+pub fn delete_prev_char(String, Int32) -> (String, Int32)
 
 pub fn dock_area(@core.UIContext, String, @math.Vec2, DockTree, (@core.UIContext, String, @math.Rect) -> Unit) -> DockResponse
 
 pub fn fader(@core.UIContext, String, String, Double, min_val? : Double, max_val? : Double, step? : Double, default_val? : Double, unit? : String, show_ticks? : Bool, size? : @math.Vec2) -> (Double, @core.Response)
 
-pub fn fader_int(@core.UIContext, String, String, Int, min_val? : Int, max_val? : Int, step? : Int, default_val? : Int, unit? : String, show_ticks? : Bool, size? : @math.Vec2) -> (Int, @core.Response)
+pub fn fader_int(@core.UIContext, String, String, Int32, min_val? : Int32, max_val? : Int32, step? : Int32, default_val? : Int32, unit? : String, show_ticks? : Bool, size? : @math.Vec2) -> (Int32, @core.Response)
 
-pub fn hsv_to_rgb(Double, Double, Double) -> (Int, Int, Int)
+pub fn hsv_to_rgb(Double, Double, Double) -> (Int32, Int32, Int32)
 
 pub fn hyperlink(@core.UIContext, String, String) -> (Bool, @core.Response)
 
-pub fn is_cjk_char(Int) -> Bool
+pub fn is_cjk_char(Int32) -> Bool
 
-pub fn is_cjk_closing_punct(Int) -> Bool
+pub fn is_cjk_closing_punct(Int32) -> Bool
 
 pub fn knob(@core.UIContext, String, String, Double, min_val? : Double, max_val? : Double, step? : Double, default_val? : Double, unit? : String, radius? : Double, bipolar? : Bool) -> (Double, @core.Response)
 
-pub fn knob_int(@core.UIContext, String, String, Int, min_val? : Int, max_val? : Int, step? : Int, default_val? : Int, unit? : String, radius? : Double, bipolar? : Bool) -> (Int, @core.Response)
+pub fn knob_int(@core.UIContext, String, String, Int32, min_val? : Int32, max_val? : Int32, step? : Int32, default_val? : Int32, unit? : String, radius? : Double, bipolar? : Bool) -> (Int32, @core.Response)
 
 pub fn menu(@core.UIContext, String, (@core.UIContext) -> Unit) -> Unit
 
@@ -54,23 +54,23 @@ pub fn menu_item(@core.UIContext, String, shortcut? : String, disabled? : Bool) 
 
 pub fn menu_separator(@core.UIContext) -> Unit
 
-pub fn next_char_boundary(String, Int) -> Int
+pub fn next_char_boundary(String, Int32) -> Int32
 
 pub fn node_editor(@core.UIContext, String, @math.Vec2, Array[NodeItem], Array[NodeConnection], custom_style? : NodeEditorStyle?, selected_node? : String?) -> NodeEditorResponse
 
 pub fn plot(@core.UIContext, String, Array[PlotSeries], size? : @math.Vec2, show_grid? : Bool, show_crosshair? : Bool, show_legend? : Bool) -> (@math.Vec2?, @core.Response)
 
-pub fn prev_char_boundary(String, Int) -> Int
+pub fn prev_char_boundary(String, Int32) -> Int32
 
-pub fn rgb_to_hsv(Int, Int, Int) -> (Double, Double, Double)
+pub fn rgb_to_hsv(Int32, Int32, Int32) -> (Double, Double, Double)
 
 pub fn rich_text(@core.UIContext, String, Array[TextSpan], wrap_width? : Double) -> RichTextResponse
 
-pub fn sparkline(@core.UIContext, String, Array[Double], size? : @math.Vec2, color? : @color.Color, fill? : Bool, show_hover? : Bool) -> (Int?, @core.Response)
+pub fn sparkline(@core.UIContext, String, Array[Double], size? : @math.Vec2, color? : @color.Color, fill? : Bool, show_hover? : Bool) -> (Int32?, @core.Response)
 
-pub fn string_slice(String, Int, Int) -> String
+pub fn string_slice(String, Int32, Int32) -> String
 
-pub fn table(@core.UIContext, String, @math.Vec2, Array[TableColumn], Int, (@core.UIContext, Int, Int, @math.Rect) -> Unit, row_height? : Double, header_height? : Double, selected_row? : Int, sort_column? : String, sort_direction? : TableSortDirection) -> TableResponse
+pub fn table(@core.UIContext, String, @math.Vec2, Array[TableColumn], Int32, (@core.UIContext, Int32, Int32, @math.Rect) -> Unit, row_height? : Double, header_height? : Double, selected_row? : Int32, sort_column? : String, sort_direction? : TableSortDirection) -> TableResponse
 
 pub fn tree_view(@core.UIContext, String, Array[TreeNode], selected_id? : String?, expanded_ids? : Array[String], indent_step? : Double, item_height? : Double, size? : @math.Vec2) -> TreeViewResponse
 
@@ -86,16 +86,17 @@ pub struct BarChart {
 }
 pub fn BarChart::bar_color(Self, @color.Color) -> Self
 pub fn BarChart::new(String, Array[String], Array[Double]) -> Self
-pub fn BarChart::show(Self, @core.UIContext) -> (Int?, @core.Response)
+pub fn BarChart::show(Self, @core.UIContext) -> (Int32?, @core.Response)
 pub fn BarChart::size(Self, @math.Vec2) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct CodeEditor {
   id_salt : String
   text : String
   size : @math.Vec2?
   show_line_numbers : Bool
   read_only : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn CodeEditor::from_ref(String, @ref.Ref[String]) -> CodeEditorRef
 pub fn CodeEditor::new(String, String) -> Self
 pub fn CodeEditor::read_only(Self, Bool) -> Self
@@ -110,32 +111,37 @@ pub struct CodeEditorRef {
   show_line_numbers : Bool
   read_only : Bool
 }
+pub fn CodeEditorRef::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for CodeEditorRef
 
+#derive(Eq, @debug.Debug)
 pub struct CodeEditorStyle {
   font_size : Double
   gutter_font_size : Double
   line_h : Double
   gutter_w : Double
   radius : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn CodeEditorStyle::default() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct CommandItem {
   id : String
   title : String
   category : String
   shortcut : String
-} derive(Eq, @debug.Debug)
+}
 pub fn CommandItem::new(String, String, category? : String, shortcut? : String) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct CommandPaletteResponse {
   open : Bool
   selected_id : String?
   query : String
-  selected_index : Int
-} derive(Eq, @debug.Debug)
+  selected_index : Int32
+}
 
+#derive(Eq, @debug.Debug)
 pub struct ContextMenuItem {
   id : String
   label : String
@@ -143,17 +149,18 @@ pub struct ContextMenuItem {
   disabled : Bool
   is_separator : Bool
   children : Array[ContextMenuItem]
-} derive(Eq, @debug.Debug)
+}
 pub fn ContextMenuItem::new(String, String, shortcut? : String, disabled? : Bool, children? : Array[Self]) -> Self
 pub fn ContextMenuItem::separator() -> Self
 pub fn ContextMenuItem::submenu(String, String, Array[Self], disabled? : Bool) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct ContextMenuResponse {
   open : Bool
   selected_id : String?
   pos : @math.Vec2
   size : @math.Vec2
-} derive(Eq, @debug.Debug)
+}
 
 pub struct DockArea {
   id_salt : String
@@ -163,47 +170,54 @@ pub struct DockArea {
 }
 pub fn DockArea::new(String, @math.Vec2, DockTree, (@core.UIContext, String, @math.Rect) -> Unit) -> Self
 pub fn DockArea::show(Self, @core.UIContext) -> DockResponse
+pub fn DockArea::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for DockArea
 
+#derive(Eq, @debug.Debug)
 pub(all) enum DockNode {
-  Leaf(Array[DockTab], Int)
+  Leaf(Array[DockTab], Int32)
   Split(DockSplitDirection, Double, DockNode, DockNode)
   Empty
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct DockResponse {
   resp : @core.Response
   active_tab_changed : (String, String)?
   tab_closed : String?
   ratio_changed : Bool
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub(all) enum DockSplitDirection {
   Horizontal
   Vertical
-} derive(Eq, @debug.Debug)
+}
 pub fn DockSplitDirection::horizontal() -> Self
 pub fn DockSplitDirection::vertical() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct DockTab {
   id : String
   title : String
   closable : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn DockTab::new(String, String, closable? : Bool) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct DockTree {
   mut root : DockNode
-} derive(Eq, @debug.Debug)
+}
 pub fn DockTree::close_tab(Self, String) -> Bool
 pub fn DockTree::empty() -> Self
-pub fn DockTree::find_tab(Self, String) -> (DockTab, Int)?
-pub fn DockTree::leaf(Array[DockTab], active_tab? : Int) -> Self
+pub fn DockTree::find_tab(Self, String) -> (DockTab, Int32)?
+pub fn DockTree::leaf(Array[DockTab], active_tab? : Int32) -> Self
 pub fn DockTree::new(DockNode) -> Self
 pub fn DockTree::root(Self) -> DockNode
 pub fn DockTree::set_active_tab(Self, String) -> Bool
 pub fn DockTree::split(DockSplitDirection, Double, Self, Self) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct Fader {
   id_salt : String
   label : String
@@ -215,7 +229,7 @@ pub struct Fader {
   unit : String
   show_ticks : Bool
   size : @math.Vec2?
-} derive(Eq, @debug.Debug)
+}
 pub fn Fader::default_val(Self, Double) -> Self
 pub fn Fader::from_ref(String, String, @ref.Ref[Double]) -> FaderRef
 pub fn Fader::max(Self, Double) -> Self
@@ -237,9 +251,11 @@ pub fn FaderRef::min(Self, Double) -> Self
 pub fn FaderRef::show_ticks(Self, Bool) -> Self
 pub fn FaderRef::size(Self, @math.Vec2) -> Self
 pub fn FaderRef::step(Self, Double) -> Self
+pub fn FaderRef::ui(Self, @core.UIContext) -> @core.Response
 pub fn FaderRef::unit(Self, String) -> Self
 pub impl @core.Widget for FaderRef
 
+#derive(Eq, @debug.Debug)
 pub struct FaderStyle {
   width : Double
   height : Double
@@ -247,9 +263,10 @@ pub struct FaderStyle {
   cap_w : Double
   cap_h : Double
   cap_radius : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn FaderStyle::default() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct Knob {
   id_salt : String
   label : String
@@ -261,7 +278,7 @@ pub struct Knob {
   unit : String
   radius : Double
   bipolar : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn Knob::bipolar(Self, Bool) -> Self
 pub fn Knob::default_val(Self, Double) -> Self
 pub fn Knob::from_ref(String, String, @ref.Ref[Double]) -> KnobRef
@@ -283,22 +300,26 @@ pub fn KnobRef::max(Self, Double) -> Self
 pub fn KnobRef::min(Self, Double) -> Self
 pub fn KnobRef::radius(Self, Double) -> Self
 pub fn KnobRef::step(Self, Double) -> Self
+pub fn KnobRef::ui(Self, @core.UIContext) -> @core.Response
 pub fn KnobRef::unit(Self, String) -> Self
 pub impl @core.Widget for KnobRef
 
+#derive(Eq, @debug.Debug)
 pub struct KnobStyle {
   radius : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn KnobStyle::default() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct NodeConnection {
   from_node : String
   from_port : String
   to_node : String
   to_port : String
-} derive(Eq, @debug.Debug)
+}
 pub fn NodeConnection::new(String, String, String, String) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct NodeEditor {
   id_salt : String
   size : @math.Vec2
@@ -306,12 +327,13 @@ pub struct NodeEditor {
   connections : Array[NodeConnection]
   custom_style : NodeEditorStyle?
   selected_node : String?
-} derive(Eq, @debug.Debug)
+}
 pub fn NodeEditor::new(String, @math.Vec2, Array[NodeItem], Array[NodeConnection]) -> Self
 pub fn NodeEditor::selected_node(Self, String?) -> Self
 pub fn NodeEditor::show(Self, @core.UIContext) -> NodeEditorResponse
 pub fn NodeEditor::style(Self, NodeEditorStyle) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct NodeEditorResponse {
   rect : @math.Rect
   nodes : Array[NodeItem]
@@ -320,8 +342,9 @@ pub struct NodeEditorResponse {
   dragged_node : String?
   new_connection : NodeConnection?
   changed : Bool
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct NodeEditorStyle {
   node_min_w : Double
   node_header_h : Double
@@ -330,9 +353,10 @@ pub struct NodeEditorStyle {
   card_radius : Double
   wire_width : Double
   grid_size : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn NodeEditorStyle::default() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct NodeItem {
   id : String
   title : String
@@ -341,23 +365,25 @@ pub struct NodeItem {
   inputs : Array[NodePort]
   outputs : Array[NodePort]
   accent_color : @color.Color?
-} derive(Eq, @debug.Debug)
+}
 pub fn NodeItem::new(String, String, @math.Vec2, inputs? : Array[NodePort], outputs? : Array[NodePort], accent_color? : @color.Color, size? : @math.Vec2) -> Self
 pub fn NodeItem::set_pos(Self, @math.Vec2) -> Unit
 
+#derive(Eq, @debug.Debug)
 pub struct NodePort {
   id : String
   name : String
   kind : NodePortKind
   color : @color.Color?
-} derive(Eq, @debug.Debug)
+}
 pub fn NodePort::input(String, String, color? : @color.Color) -> Self
 pub fn NodePort::output(String, String, color? : @color.Color) -> Self
 
+#derive(Eq, @debug.Debug)
 pub enum NodePortKind {
   Input
   Output
-} derive(Eq, @debug.Debug)
+}
 
 pub struct Plot {
   id_salt : String
@@ -374,28 +400,32 @@ pub fn Plot::show_grid(Self, Bool) -> Self
 pub fn Plot::show_legend(Self, Bool) -> Self
 pub fn Plot::size(Self, @math.Vec2) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct PlotPoint {
   x : Double
   y : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn PlotPoint::new(Double, Double) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct PlotSeries {
   name : String
   points : Array[PlotPoint]
   color : @color.Color
   kind : PlotSeriesKind
-} derive(Eq, @debug.Debug)
+}
 pub fn PlotSeries::area(String, Array[PlotPoint], color? : @color.Color) -> Self
 pub fn PlotSeries::line(String, Array[PlotPoint], color? : @color.Color) -> Self
 pub fn PlotSeries::scatter(String, Array[PlotPoint], color? : @color.Color) -> Self
 
+#derive(Eq, @debug.Debug)
 pub enum PlotSeriesKind {
   Line
   Scatter
   Area
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct PlotStyle {
   default_w : Double
   default_h : Double
@@ -406,14 +436,16 @@ pub struct PlotStyle {
   bar_chart_default_w : Double
   bar_chart_default_h : Double
   bar_chart_gap : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn PlotStyle::default() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct RichTextResponse {
   clicked_url : String?
   resp : @core.Response
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct Sparkline {
   id_salt : String
   values : Array[Double]
@@ -421,11 +453,11 @@ pub struct Sparkline {
   color : @color.Color
   fill : Bool
   show_hover : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn Sparkline::color(Self, @color.Color) -> Self
 pub fn Sparkline::fill(Self, Bool) -> Self
 pub fn Sparkline::new(String, Array[Double]) -> Self
-pub fn Sparkline::show(Self, @core.UIContext) -> (Int?, @core.Response)
+pub fn Sparkline::show(Self, @core.UIContext) -> (Int32?, @core.Response)
 pub fn Sparkline::show_hover(Self, Bool) -> Self
 pub fn Sparkline::size(Self, @math.Vec2) -> Self
 
@@ -433,85 +465,93 @@ pub struct Table {
   id_salt : String
   size : @math.Vec2
   columns : Array[TableColumn]
-  row_count : Int
-  render_cell : (@core.UIContext, Int, Int, @math.Rect) -> Unit
+  row_count : Int32
+  render_cell : (@core.UIContext, Int32, Int32, @math.Rect) -> Unit
   row_height : Double
   header_height : Double
-  selected_row : Int
+  selected_row : Int32
   sort_column : String
   sort_direction : TableSortDirection
 }
 pub fn Table::header_height(Self, Double) -> Self
-pub fn Table::new(String, @math.Vec2, Array[TableColumn], Int, (@core.UIContext, Int, Int, @math.Rect) -> Unit) -> Self
+pub fn Table::new(String, @math.Vec2, Array[TableColumn], Int32, (@core.UIContext, Int32, Int32, @math.Rect) -> Unit) -> Self
 pub fn Table::row_height(Self, Double) -> Self
-pub fn Table::selected_row(Self, Int) -> Self
+pub fn Table::selected_row(Self, Int32) -> Self
 pub fn Table::show(Self, @core.UIContext) -> TableResponse
 pub fn Table::sort_column(Self, String) -> Self
 pub fn Table::sort_direction(Self, TableSortDirection) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct TableColumn {
   id : String
   title : String
   mut width : Double
   min_width : Double
   sortable : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn TableColumn::new(String, String, Double, min_width? : Double, sortable? : Bool) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct TableResponse {
   sort_changed : Bool
   sort_column : String
   sort_direction : TableSortDirection
-  hovered_row : Int?
-  clicked_row : Int?
-} derive(Eq, @debug.Debug)
+  hovered_row : Int32?
+  clicked_row : Int32?
+}
 
+#derive(Eq, @debug.Debug)
 pub(all) enum TableSortDirection {
   Ascending
   Descending
   NoSort
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct TableStyle {
   header_h : Double
   row_h : Double
   radius : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn TableStyle::default() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct TextSpan {
   text : String
   kind : TextSpanKind
-} derive(Eq, @debug.Debug)
+}
 pub fn TextSpan::bold(String) -> Self
 pub fn TextSpan::code(String) -> Self
 pub fn TextSpan::link(String, String) -> Self
 pub fn TextSpan::normal(String) -> Self
 
+#derive(Eq, @debug.Debug)
 pub(all) enum TextSpanKind {
   Normal
   Bold
   Code
   Link(String)
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct TreeNode {
   id : String
   label : String
   icon : String
   children : Array[TreeNode]
-} derive(Eq, @debug.Debug)
+}
 pub fn TreeNode::is_leaf(Self) -> Bool
 pub fn TreeNode::leaf(String, String, icon? : String) -> Self
 pub fn TreeNode::new(String, String, children? : Array[Self], icon? : String) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct TreeViewResponse {
   selected_id : String?
   expanded_ids : Array[String]
   clicked_id : String?
   toggled_id : String?
   response : @core.Response
-} derive(Eq, @debug.Debug)
+}
 
 // Type aliases
 pub using @core {type Event}

@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "LING71671/moon-egui/src/widgets"
 
 import {
@@ -12,7 +12,7 @@ import {
 // Values
 pub fn badge(@core.UIContext, String, kind? : BadgeKind, dot? : Bool, pill? : Bool) -> @core.Response
 
-pub fn breadcrumb(@core.UIContext, String, Array[String], separator? : String, max_visible? : Int) -> (Int?, @core.Response)
+pub fn breadcrumb(@core.UIContext, String, Array[String], separator? : String, max_visible? : Int32) -> (Int32?, @core.Response)
 
 pub fn button(@core.UIContext, String, shortcut? : String, primary? : Bool, size? : @math.Vec2) -> @core.Response
 
@@ -30,29 +30,29 @@ pub fn collapsing_header(@core.UIContext, String, String, Bool, (@core.UIContext
 
 pub fn color_button(@core.UIContext, String, @color.Color) -> (Bool, @core.Response)
 
-pub fn combo_box(@core.UIContext, String, String, Int, Array[String]) -> (Int, @core.Response)
+pub fn combo_box(@core.UIContext, String, String, Int32, Array[String]) -> (Int32, @core.Response)
 
 pub fn dialog(@core.UIContext, String, String, String, kind? : DialogKind, confirm_label? : String, cancel_label? : String, width? : Double, viewport_size? : @math.Vec2) -> DialogResult
 
 pub fn drag_value(@core.UIContext, String, Double, speed? : Double, min? : Double, max? : Double) -> (Double, @core.Response)
 
-pub fn on_hover_text(@core.Response, @core.UIContext, String, placement? : TooltipPlacement, delay_frames? : Int) -> @core.Response
+pub fn on_hover_text(@core.Response, @core.UIContext, String, placement? : TooltipPlacement, delay_frames? : Int32) -> @core.Response
 
-pub fn pagination(@core.UIContext, String, Int, Int, item_size? : Double, spacing? : Double, show_prev_next? : Bool) -> (Int, @core.Response)
+pub fn pagination(@core.UIContext, String, Int32, Int32, item_size? : Double, spacing? : Double, show_prev_next? : Bool) -> (Int32, @core.Response)
 
 pub fn progress_bar(@core.UIContext, Double, text? : String) -> @core.Response
 
 pub fn radio(@core.UIContext, String, Bool) -> (Bool, @core.Response)
 
-pub fn rating(@core.UIContext, String, Double, max_stars? : Int, allow_half? : Bool, read_only? : Bool, star_size? : Double, spacing? : Double) -> (Double, @core.Response)
+pub fn rating(@core.UIContext, String, Double, max_stars? : Int32, allow_half? : Bool, read_only? : Bool, star_size? : Double, spacing? : Double) -> (Double, @core.Response)
 
 pub fn scroll_area(@core.UIContext, String, @math.Vec2, (@core.UIContext) -> Unit) -> Unit
 
-pub fn segmented_control(@core.UIContext, String, Array[String], Int, height? : Double, width? : Double) -> (Int, @core.Response)
+pub fn segmented_control(@core.UIContext, String, Array[String], Int32, height? : Double, width? : Double) -> (Int32, @core.Response)
 
 pub fn slider(@core.UIContext, String, Double, Double, Double, step? : Double) -> (Double, @core.Response)
 
-pub fn slider_int(@core.UIContext, String, Int, Int, Int, step? : Int) -> (Int, @core.Response)
+pub fn slider_int(@core.UIContext, String, Int32, Int32, Int32, step? : Int32) -> (Int32, @core.Response)
 
 pub fn spinner(@core.UIContext, size? : Double, color? : @color.Color, stroke_width? : Double) -> @core.Response
 
@@ -62,11 +62,11 @@ pub fn split_horizontal(@core.UIContext, String, Double, @math.Vec2, (@core.UICo
 
 pub fn split_vertical(@core.UIContext, String, Double, @math.Vec2, (@core.UIContext, @math.Rect) -> Unit, (@core.UIContext, @math.Rect) -> Unit, min_ratio? : Double, max_ratio? : Double, min_px? : Double) -> Double
 
-pub fn stepper(@core.UIContext, String, Double, step? : Double, min? : Double, max? : Double, precision? : Int, prefix? : String, suffix? : String, width? : Double) -> (Double, @core.Response)
+pub fn stepper(@core.UIContext, String, Double, step? : Double, min? : Double, max? : Double, precision? : Int32, prefix? : String, suffix? : String, width? : Double) -> (Double, @core.Response)
 
-pub fn steps(@core.UIContext, String, Int, Array[StepItem], clickable? : Bool, width? : Double) -> (Int, @core.Response)
+pub fn steps(@core.UIContext, String, Int32, Array[StepItem], clickable? : Bool, width? : Double) -> (Int32, @core.Response)
 
-pub fn tab_bar(@core.UIContext, String, Array[String], Int) -> (Int, @core.Response)
+pub fn tab_bar(@core.UIContext, String, Array[String], Int32) -> (Int32, @core.Response)
 
 pub fn tag(@core.UIContext, String, String, kind? : BadgeKind, closable? : Bool) -> (Bool, @core.Response)
 
@@ -82,67 +82,74 @@ pub fn toggle(@core.UIContext, String, Bool) -> (Bool, @core.Response)
 
 pub fn tooltip(@core.UIContext, String) -> Unit
 
-pub fn tooltip_for(@core.UIContext, String, @math.Rect, Bool, String, placement? : TooltipPlacement, delay_frames? : Int) -> Bool
+pub fn tooltip_for(@core.UIContext, String, @math.Rect, Bool, String, placement? : TooltipPlacement, delay_frames? : Int32) -> Bool
 
-pub fn virtual_list(@core.UIContext, String, Int, Double, item_height? : Double, (Int, @math.Rect) -> Unit) -> VirtualListResponse
+pub fn virtual_list(@core.UIContext, String, Int32, Double, item_height? : Double, (Int32, @math.Rect) -> Unit) -> VirtualListResponse
 
 pub fn window(@core.UIContext, String, @math.Vec2, @math.Vec2, (@core.UIContext) -> Unit, id_salt? : String, constrain_to? : @math.Rect) -> @core.Response
 
 // Errors
 
 // Types and methods
+#derive(Eq, @debug.Debug)
 pub struct Badge {
   text : String
   kind : BadgeKind
   dot : Bool
   pill : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn Badge::dot(Self, Bool) -> Self
 pub fn Badge::kind(Self, BadgeKind) -> Self
 pub fn Badge::new(String) -> Self
 pub fn Badge::pill(Self, Bool) -> Self
+pub fn Badge::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for Badge
 
+#derive(Eq, @debug.Debug)
 pub(all) enum BadgeKind {
   Default
   Success
   Warning
   Danger
   Info
-} derive(Eq, @debug.Debug)
+}
 pub fn BadgeKind::danger() -> Self
 pub fn BadgeKind::default() -> Self
 pub fn BadgeKind::info() -> Self
 pub fn BadgeKind::success() -> Self
 pub fn BadgeKind::warning() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct Breadcrumb {
   id_salt : String
   items : Array[String]
   separator : String
-  max_visible : Int
-} derive(Eq, @debug.Debug)
-pub fn Breadcrumb::max_visible(Self, Int) -> Self
+  max_visible : Int32
+}
+pub fn Breadcrumb::max_visible(Self, Int32) -> Self
 pub fn Breadcrumb::new(String, Array[String]) -> Self
 pub fn Breadcrumb::separator(Self, String) -> Self
-pub fn Breadcrumb::show(Self, @core.UIContext) -> (Int?, @core.Response)
+pub fn Breadcrumb::show(Self, @core.UIContext) -> (Int32?, @core.Response)
 
+#derive(Eq, @debug.Debug)
 pub struct Button {
   text : String
   shortcut : String
   primary : Bool
   size : @math.Vec2
-} derive(Eq, @debug.Debug)
+}
 pub fn Button::new(String) -> Self
 pub fn Button::primary(Self, Bool) -> Self
 pub fn Button::shortcut(Self, String) -> Self
 pub fn Button::size(Self, @math.Vec2) -> Self
+pub fn Button::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for Button
 
+#derive(Eq, @debug.Debug)
 pub struct Checkbox {
   text : String
   checked : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn Checkbox::from_ref(String, @ref.Ref[Bool]) -> CheckboxRef
 pub fn Checkbox::new(String, Bool) -> Self
 pub fn Checkbox::show(Self, @core.UIContext) -> (Bool, @core.Response)
@@ -151,27 +158,31 @@ pub struct CheckboxRef {
   text : String
   target : @ref.Ref[Bool]
 }
+pub fn CheckboxRef::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for CheckboxRef
 
+#derive(Eq, @debug.Debug)
 pub struct CollapsingHeader {
   id_salt : String
   title : String
   default_open : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn CollapsingHeader::default_open(Self, Bool) -> Self
 pub fn CollapsingHeader::new(String, String) -> Self
 pub fn CollapsingHeader::show(Self, @core.UIContext, (@core.UIContext) -> Unit) -> @core.Response
 
+#derive(Eq, @debug.Debug)
 pub struct ComboBox {
   id_salt : String
   label : String
-  selected_index : Int
+  selected_index : Int32
   options : Array[String]
-} derive(Eq, @debug.Debug)
+}
 pub fn ComboBox::label(Self, String) -> Self
-pub fn ComboBox::new(String, Int, Array[String]) -> Self
-pub fn ComboBox::show(Self, @core.UIContext) -> (Int, @core.Response)
+pub fn ComboBox::new(String, Int32, Array[String]) -> Self
+pub fn ComboBox::show(Self, @core.UIContext) -> (Int32, @core.Response)
 
+#derive(Eq, @debug.Debug)
 pub struct Dialog {
   id_salt : String
   title : String
@@ -180,7 +191,7 @@ pub struct Dialog {
   confirm_label : String
   cancel_label : String
   width : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn Dialog::cancel_label(Self, String) -> Self
 pub fn Dialog::confirm_label(Self, String) -> Self
 pub fn Dialog::kind(Self, DialogKind) -> Self
@@ -188,87 +199,98 @@ pub fn Dialog::new(String, String, String) -> Self
 pub fn Dialog::show(Self, @core.UIContext) -> DialogResult
 pub fn Dialog::width(Self, Double) -> Self
 
+#derive(Eq, @debug.Debug)
 pub(all) enum DialogKind {
   Info
   Warning
   Danger
   Confirm
-} derive(Eq, @debug.Debug)
+}
 pub fn DialogKind::confirm() -> Self
 pub fn DialogKind::danger() -> Self
 pub fn DialogKind::info() -> Self
 pub fn DialogKind::warning() -> Self
 
+#derive(Eq, @debug.Debug)
 pub(all) enum DialogResult {
   Confirmed
   Cancelled
   Open
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct Label {
   text : String
   color : @color.Color?
-} derive(Eq, @debug.Debug)
+}
 pub fn Label::color(Self, @color.Color) -> Self
 pub fn Label::new(String) -> Self
+pub fn Label::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for Label
 
+#derive(Eq, @debug.Debug)
 pub struct Pagination {
   id_salt : String
-  current_page : Int
-  total_pages : Int
+  current_page : Int32
+  total_pages : Int32
   item_size : Double?
   spacing : Double?
   show_prev_next : Bool
-} derive(Eq, @debug.Debug)
-pub fn Pagination::from_ref(String, @ref.Ref[Int], Int) -> PaginationRef
+}
+pub fn Pagination::from_ref(String, @ref.Ref[Int32], Int32) -> PaginationRef
 pub fn Pagination::item_size(Self, Double) -> Self
-pub fn Pagination::new(String, Int, Int) -> Self
-pub fn Pagination::show(Self, @core.UIContext) -> (Int, @core.Response)
+pub fn Pagination::new(String, Int32, Int32) -> Self
+pub fn Pagination::show(Self, @core.UIContext) -> (Int32, @core.Response)
 pub fn Pagination::show_prev_next(Self, Bool) -> Self
 pub fn Pagination::spacing(Self, Double) -> Self
 
+#derive(Eq, @debug.Debug)
 pub(all) enum PaginationItem {
-  Page(Int)
+  Page(Int32)
   Ellipsis
-} derive(Eq, @debug.Debug)
+}
 
 pub struct PaginationRef {
   pagination : Pagination
-  target : @ref.Ref[Int]
+  target : @ref.Ref[Int32]
 }
 pub fn PaginationRef::item_size(Self, Double) -> Self
 pub fn PaginationRef::show_prev_next(Self, Bool) -> Self
 pub fn PaginationRef::spacing(Self, Double) -> Self
+pub fn PaginationRef::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for PaginationRef
 
+#derive(Eq, @debug.Debug)
 pub struct ProgressBar {
   fraction : Double
   text : String
-} derive(Eq, @debug.Debug)
+}
 pub fn ProgressBar::new(Double) -> Self
 pub fn ProgressBar::text(Self, String) -> Self
+pub fn ProgressBar::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for ProgressBar
 
+#derive(Eq, @debug.Debug)
 pub struct Radio {
   label : String
   selected : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn Radio::new(String, Bool) -> Self
 pub fn Radio::show(Self, @core.UIContext) -> (Bool, @core.Response)
 
+#derive(Eq, @debug.Debug)
 pub struct Rating {
   id_salt : String
   value : Double
-  max_stars : Int
+  max_stars : Int32
   allow_half : Bool
   read_only : Bool
   star_size : Double?
   spacing : Double?
-} derive(Eq, @debug.Debug)
+}
 pub fn Rating::allow_half(Self, Bool) -> Self
 pub fn Rating::from_ref(String, @ref.Ref[Double]) -> RatingRef
-pub fn Rating::max_stars(Self, Int) -> Self
+pub fn Rating::max_stars(Self, Int32) -> Self
 pub fn Rating::new(String, Double) -> Self
 pub fn Rating::read_only(Self, Bool) -> Self
 pub fn Rating::show(Self, @core.UIContext) -> (Double, @core.Response)
@@ -280,43 +302,49 @@ pub struct RatingRef {
   target : @ref.Ref[Double]
 }
 pub fn RatingRef::allow_half(Self, Bool) -> Self
-pub fn RatingRef::max_stars(Self, Int) -> Self
+pub fn RatingRef::max_stars(Self, Int32) -> Self
 pub fn RatingRef::read_only(Self, Bool) -> Self
 pub fn RatingRef::spacing(Self, Double) -> Self
 pub fn RatingRef::star_size(Self, Double) -> Self
+pub fn RatingRef::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for RatingRef
 
+#derive(Eq, @debug.Debug)
 pub struct ScrollArea {
   id_salt : String
   size : @math.Vec2
-} derive(Eq, @debug.Debug)
+}
 pub fn ScrollArea::new(String, @math.Vec2) -> Self
 pub fn ScrollArea::show(Self, @core.UIContext, (@core.UIContext) -> Unit) -> Unit
 
+#derive(Eq, @debug.Debug)
 pub struct SegmentedControl {
   id_salt : String
   options : Array[String]
-  selected_index : Int
+  selected_index : Int32
   height : Double
   width : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn SegmentedControl::height(Self, Double) -> Self
-pub fn SegmentedControl::new(String, Array[String], Int) -> Self
-pub fn SegmentedControl::show(Self, @core.UIContext) -> (Int, @core.Response)
+pub fn SegmentedControl::new(String, Array[String], Int32) -> Self
+pub fn SegmentedControl::show(Self, @core.UIContext) -> (Int32, @core.Response)
 pub fn SegmentedControl::width(Self, Double) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct Separator {
-} derive(Eq, @debug.Debug)
+}
 pub fn Separator::new() -> Self
+pub fn Separator::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for Separator
 
+#derive(Eq, @debug.Debug)
 pub struct Slider {
   label : String
   value : Double
   min : Double
   max : Double
   step : Double?
-} derive(Eq, @debug.Debug)
+}
 pub fn Slider::from_ref(String, @ref.Ref[Double], Double, Double) -> SliderRef
 pub fn Slider::new(String, Double, Double, Double) -> Self
 pub fn Slider::show(Self, @core.UIContext) -> (Double, @core.Response)
@@ -330,8 +358,10 @@ pub struct SliderRef {
   step : Double?
 }
 pub fn SliderRef::step(Self, Double) -> Self
+pub fn SliderRef::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for SliderRef
 
+#derive(Eq, @debug.Debug)
 pub struct Splitter {
   id_salt : String
   split_ratio : Double
@@ -340,7 +370,7 @@ pub struct Splitter {
   max_ratio : Double
   min_px : Double
   vertical : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn Splitter::horizontal(String, Double, @math.Vec2) -> Self
 pub fn Splitter::max_ratio(Self, Double) -> Self
 pub fn Splitter::min_px(Self, Double) -> Self
@@ -348,37 +378,40 @@ pub fn Splitter::min_ratio(Self, Double) -> Self
 pub fn Splitter::show(Self, @core.UIContext, (@core.UIContext, @math.Rect) -> Unit, (@core.UIContext, @math.Rect) -> Unit) -> Double
 pub fn Splitter::vertical(String, Double, @math.Vec2) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct StepItem {
   title : String
   description : String
   status : StepStatus?
-} derive(Eq, @debug.Debug)
+}
 pub fn StepItem::new(String, description? : String) -> Self
 pub fn StepItem::with_status(String, StepStatus, description? : String) -> Self
 
+#derive(Eq, @debug.Debug)
 pub(all) enum StepStatus {
   Wait
   Process
   Finish
   Error
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct Stepper {
   id_salt : String
   value : Double
   step : Double
   min : Double?
   max : Double?
-  precision : Int
+  precision : Int32
   prefix : String
   suffix : String
   width : Double?
-} derive(Eq, @debug.Debug)
+}
 pub fn Stepper::from_ref(String, @ref.Ref[Double]) -> StepperRef
 pub fn Stepper::max(Self, Double) -> Self
 pub fn Stepper::min(Self, Double) -> Self
 pub fn Stepper::new(String, Double) -> Self
-pub fn Stepper::precision(Self, Int) -> Self
+pub fn Stepper::precision(Self, Int32) -> Self
 pub fn Stepper::prefix(Self, String) -> Self
 pub fn Stepper::range(Self, Double, Double) -> Self
 pub fn Stepper::show(Self, @core.UIContext) -> (Double, @core.Response)
@@ -392,49 +425,54 @@ pub struct StepperRef {
 }
 pub fn StepperRef::max(Self, Double) -> Self
 pub fn StepperRef::min(Self, Double) -> Self
-pub fn StepperRef::precision(Self, Int) -> Self
+pub fn StepperRef::precision(Self, Int32) -> Self
 pub fn StepperRef::prefix(Self, String) -> Self
 pub fn StepperRef::range(Self, Double, Double) -> Self
 pub fn StepperRef::step(Self, Double) -> Self
 pub fn StepperRef::suffix(Self, String) -> Self
+pub fn StepperRef::ui(Self, @core.UIContext) -> @core.Response
 pub fn StepperRef::width(Self, Double) -> Self
 pub impl @core.Widget for StepperRef
 
+#derive(Eq, @debug.Debug)
 pub struct Steps {
   id_salt : String
-  current : Int
+  current : Int32
   items : Array[StepItem]
   clickable : Bool
   width : Double?
-} derive(Eq, @debug.Debug)
+}
 pub fn Steps::clickable(Self, Bool) -> Self
-pub fn Steps::from_ref(String, @ref.Ref[Int], Array[StepItem]) -> StepsRef
-pub fn Steps::new(String, Int, Array[StepItem]) -> Self
-pub fn Steps::show(Self, @core.UIContext) -> (Int, @core.Response)
+pub fn Steps::from_ref(String, @ref.Ref[Int32], Array[StepItem]) -> StepsRef
+pub fn Steps::new(String, Int32, Array[StepItem]) -> Self
+pub fn Steps::show(Self, @core.UIContext) -> (Int32, @core.Response)
 pub fn Steps::width(Self, Double) -> Self
 
 pub struct StepsRef {
   steps : Steps
-  target : @ref.Ref[Int]
+  target : @ref.Ref[Int32]
 }
 pub fn StepsRef::clickable(Self, Bool) -> Self
+pub fn StepsRef::ui(Self, @core.UIContext) -> @core.Response
 pub fn StepsRef::width(Self, Double) -> Self
 pub impl @core.Widget for StepsRef
 
+#derive(Eq, @debug.Debug)
 pub struct TabBar {
   id_str : String
   tabs : Array[String]
-  selected_idx : Int
-} derive(Eq, @debug.Debug)
-pub fn TabBar::new(String, Array[String], Int) -> Self
-pub fn TabBar::show(Self, @core.UIContext) -> (Int, @core.Response)
+  selected_idx : Int32
+}
+pub fn TabBar::new(String, Array[String], Int32) -> Self
+pub fn TabBar::show(Self, @core.UIContext) -> (Int32, @core.Response)
 
+#derive(Eq, @debug.Debug)
 pub struct TextEdit {
   id_salt : String
   text : String
   placeholder : String
   size : @math.Vec2
-} derive(Eq, @debug.Debug)
+}
 pub fn TextEdit::from_ref(String, @ref.Ref[String]) -> TextEditRef
 pub fn TextEdit::new(String, String) -> Self
 pub fn TextEdit::placeholder(Self, String) -> Self
@@ -448,8 +486,10 @@ pub struct TextEditRef {
 }
 pub fn TextEditRef::placeholder(Self, String) -> Self
 pub fn TextEditRef::size(Self, @math.Vec2) -> Self
+pub fn TextEditRef::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for TextEditRef
 
+#derive(Eq, @debug.Debug)
 pub struct Toast {
   id : String
   title : String
@@ -457,35 +497,39 @@ pub struct Toast {
   kind : ToastKind
   mut elapsed : Double
   duration : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn Toast::danger(String, message? : String, duration? : Double) -> Self
 pub fn Toast::info(String, message? : String, duration? : Double) -> Self
 pub fn Toast::new(String, String, message? : String, kind? : ToastKind, duration? : Double) -> Self
 pub fn Toast::success(String, message? : String, duration? : Double) -> Self
 pub fn Toast::warning(String, message? : String, duration? : Double) -> Self
 
+#derive(Eq, @debug.Debug)
 pub(all) enum ToastAnchor {
   TopRight
   BottomRight
   BottomCenter
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub(all) enum ToastKind {
   Info
   Success
   Warning
   Danger
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct ToastResponse {
   active_toasts : Array[Toast]
   dismissed_id : String?
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct Toggle {
   text : String
   checked : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn Toggle::from_ref(String, @ref.Ref[Bool]) -> ToggleRef
 pub fn Toggle::new(String, Bool) -> Self
 pub fn Toggle::show(Self, @core.UIContext) -> (Bool, @core.Response)
@@ -494,67 +538,74 @@ pub struct ToggleRef {
   text : String
   target : @ref.Ref[Bool]
 }
+pub fn ToggleRef::ui(Self, @core.UIContext) -> @core.Response
 pub impl @core.Widget for ToggleRef
 
+#derive(Eq, @debug.Debug)
 pub struct Tooltip {
   text : String
   mut placement_val : TooltipPlacement
   mut custom_style : TooltipStyle?
-  mut delay_frames_val : Int
-} derive(Eq, @debug.Debug)
-pub fn Tooltip::delay(Self, Int) -> Self
+  mut delay_frames_val : Int32
+}
+pub fn Tooltip::delay(Self, Int32) -> Self
 pub fn Tooltip::new(String) -> Self
 pub fn Tooltip::placement(Self, TooltipPlacement) -> Self
 pub fn Tooltip::show(Self, @core.UIContext) -> Unit
 pub fn Tooltip::show_for(Self, @core.UIContext, @core.Id, @math.Rect, Bool) -> Bool
 pub fn Tooltip::style(Self, TooltipStyle) -> Self
 
+#derive(Eq, @debug.Debug)
 pub(all) enum TooltipPlacement {
   Top
   Bottom
   Left
   Right
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct TooltipStyle {
   padding_x : Double
   padding_y : Double
   corner_radius : Double
   font_size : Double
   offset : Double
-  delay_frames : Int
-} derive(Eq, @debug.Debug)
+  delay_frames : Int32
+}
 pub fn TooltipStyle::default_for(@core.WidgetStyle) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct VirtualList {
   id_salt : String
-  total_items : Int
+  total_items : Int32
   height : Double
   mut width_val : Double?
   mut item_height_val : Double
-  mut overscan_val : Int
-} derive(Eq, @debug.Debug)
+  mut overscan_val : Int32
+}
 pub fn VirtualList::item_height(Self, Double) -> Self
-pub fn VirtualList::new(String, Int, Double) -> Self
-pub fn VirtualList::overscan(Self, Int) -> Self
-pub fn VirtualList::render(Self, @core.UIContext, (Int, @math.Rect) -> Unit) -> VirtualListResponse
+pub fn VirtualList::new(String, Int32, Double) -> Self
+pub fn VirtualList::overscan(Self, Int32) -> Self
+pub fn VirtualList::render(Self, @core.UIContext, (Int32, @math.Rect) -> Unit) -> VirtualListResponse
 pub fn VirtualList::width(Self, Double) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct VirtualListResponse {
   rect : @math.Rect
   scroll_offset : Double
-  first_visible : Int
-  last_visible : Int
+  first_visible : Int32
+  last_visible : Int32
   hovered : Bool
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct Window {
   title : String
   pos : @math.Vec2
   size : @math.Vec2
   id_salt : String?
   constrain_to : @math.Rect?
-} derive(Eq, @debug.Debug)
+}
 pub fn Window::constrain_to(Self, @math.Rect) -> Self
 pub fn Window::id_salt(Self, String) -> Self
 pub fn Window::new(String, @math.Vec2, @math.Vec2) -> Self

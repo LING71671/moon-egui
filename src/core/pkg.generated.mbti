@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "LING71671/moon-egui/src/core"
 
 import {
@@ -10,35 +10,37 @@ import {
 }
 
 // Values
-pub fn delete_next_char(String, Int) -> String
+pub fn delete_next_char(String, Int32) -> String
 
-pub fn delete_prev_char(String, Int) -> (String, Int)
+pub fn delete_prev_char(String, Int32) -> (String, Int32)
 
-pub fn is_cjk_char(Int) -> Bool
+pub fn is_cjk_char(Int32) -> Bool
 
-pub fn is_cjk_closing_punct(Int) -> Bool
+pub fn is_cjk_closing_punct(Int32) -> Bool
 
-pub fn is_leading_surrogate(Int) -> Bool
+pub fn is_leading_surrogate(Int32) -> Bool
 
-pub fn is_trailing_surrogate(Int) -> Bool
+pub fn is_trailing_surrogate(Int32) -> Bool
 
 pub fn measure_text_size(String, Double) -> @math.Vec2
 
-pub fn next_char_boundary(String, Int) -> Int
+pub fn next_char_boundary(String, Int32) -> Int32
 
-pub fn prev_char_boundary(String, Int) -> Int
+pub fn prev_char_boundary(String, Int32) -> Int32
 
-pub fn string_slice(String, Int, Int) -> String
+pub fn string_slice(String, Int32, Int32) -> String
 
 // Errors
 
 // Types and methods
+#derive(Eq, @debug.Debug)
 pub(all) enum Event {
   Key(Key, Bool, Modifiers)
   TextInput(String)
   PointerWheel(@math.Vec2)
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct FocusManager {
   mut hot_id : Id
   mut active_id : Id
@@ -49,7 +51,7 @@ pub struct FocusManager {
   focusable_ids : Array[Id]
   mut wants_capture_mouse : Bool
   mut prev_wants_capture_mouse : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn FocusManager::active_id(Self) -> Id
 pub fn FocusManager::begin_frame(Self) -> Unit
 pub fn FocusManager::clear_focusable(Self) -> Unit
@@ -72,29 +74,32 @@ pub fn FocusManager::set_wants_capture_mouse(Self, Bool) -> Unit
 pub fn FocusManager::surrender_focus(Self, Id) -> Unit
 pub fn FocusManager::wants_capture_mouse(Self) -> Bool
 
+#derive(Default, Eq, Hash, @debug.Debug)
 pub struct Id {
   val : UInt64
-} derive(Default, Eq, Hash, @debug.Debug)
+}
 pub fn Id::combine(Self, Self) -> Self
-pub fn Id::from_int(Int) -> Self
+pub fn Id::from_int(Int32) -> Self
 pub fn Id::from_string(String) -> Self
 pub fn Id::is_valid(Self) -> Bool
 pub fn Id::new(UInt64) -> Self
-pub fn Id::with_int(UInt64, Int) -> Self
+pub fn Id::with_int(UInt64, Int32) -> Self
 pub fn Id::with_seed(UInt64, String) -> Self
 pub fn Id::with_tag(Self, String) -> Self
 pub fn Id::zero() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct IdStack {
   stack : Array[UInt64]
-} derive(Eq, @debug.Debug)
+}
 pub fn IdStack::current_seed(Self) -> UInt64
 pub fn IdStack::derive_id(Self, String) -> Id
-pub fn IdStack::derive_int(Self, Int) -> Id
+pub fn IdStack::derive_int(Self, Int32) -> Id
 pub fn IdStack::new() -> Self
 pub fn IdStack::pop(Self) -> Unit
 pub fn IdStack::push(Self, String) -> Unit
 
+#derive(Default, Eq, @debug.Debug)
 pub struct InputState {
   mut mouse_pos : @math.Vec2
   mut mouse_prev_pos : @math.Vec2
@@ -115,7 +120,7 @@ pub struct InputState {
   mut text_input : String
   mut modifiers : Modifiers
   events : Array[Event]
-} derive(Default, Eq, @debug.Debug)
+}
 pub fn InputState::consume_key(Self, Key) -> Unit
 pub fn InputState::dt(Self) -> Double
 pub fn InputState::events(Self) -> Array[Event]
@@ -137,6 +142,7 @@ pub fn InputState::scroll_delta(Self) -> @math.Vec2
 pub fn InputState::text_input(Self) -> String
 pub fn InputState::update(Self, RawInput) -> Unit
 
+#derive(Eq, Hash, @debug.Debug)
 pub(all) enum Key {
   Backspace
   Delete
@@ -188,18 +194,19 @@ pub(all) enum Key {
   Num7
   Num8
   Num9
-} derive(Eq, Hash, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct LayerManager {
   mut draw_list : @draw.DrawList
   fg_draw_list : @draw.DrawList
   mut fg_saved_draw_list : @draw.DrawList
   clip_stack : Array[@math.Rect]
   fg_saved_clip_stack : Array[@math.Rect]
-  mut foreground_depth : Int
+  mut foreground_depth : Int32
   blocking_rects : Array[@math.Rect]
   prev_blocking_rects : Array[@math.Rect]
-} derive(Eq, @debug.Debug)
+}
 pub fn LayerManager::begin_foreground(Self) -> Unit
 pub fn LayerManager::begin_frame(Self) -> Unit
 pub fn LayerManager::block_hover(Self, @math.Rect) -> Unit
@@ -215,19 +222,21 @@ pub fn LayerManager::pop_clip(Self) -> Unit
 pub fn LayerManager::push_clip(Self, @math.Rect) -> Unit
 pub fn LayerManager::set_draw_list(Self, @draw.DrawList) -> Unit
 
+#derive(Eq, @debug.Debug)
 pub enum LayoutDirection {
   TopDown
   LeftToRight
   LeftToRightWrapped
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct LayoutEngine {
   layout_stack : Array[LayoutScope]
   mut cursor : @math.Vec2
   mut available_width : Double
   mut item_spacing : @math.Vec2
-  mut auto_id_counter : Int
-} derive(Eq, @debug.Debug)
+  mut auto_id_counter : Int32
+}
 pub fn LayoutEngine::allocate_rect(Self, @math.Vec2) -> @math.Rect
 pub fn LayoutEngine::available_width(Self) -> Double
 pub fn LayoutEngine::begin_frame(Self, Double) -> Unit
@@ -236,13 +245,14 @@ pub fn LayoutEngine::cursor(Self) -> @math.Vec2
 pub fn LayoutEngine::item_spacing(Self) -> @math.Vec2
 pub fn LayoutEngine::layout_stack(Self) -> Array[LayoutScope]
 pub fn LayoutEngine::new() -> Self
-pub fn LayoutEngine::next_auto_id_counter(Self) -> Int
+pub fn LayoutEngine::next_auto_id_counter(Self) -> Int32
 pub fn LayoutEngine::pop_scope(Self) -> LayoutScope?
 pub fn LayoutEngine::push_scope(Self, LayoutScope) -> Unit
 pub fn LayoutEngine::set_available_width(Self, Double) -> Unit
 pub fn LayoutEngine::set_cursor(Self, @math.Vec2) -> Unit
 pub fn LayoutEngine::set_item_spacing(Self, @math.Vec2) -> Unit
 
+#derive(Eq, @debug.Debug)
 pub struct LayoutScope {
   dir : LayoutDirection
   start_x : Double
@@ -250,53 +260,56 @@ pub struct LayoutScope {
   mut max_cross_size : Double
   mut current_row_h : Double
   wrap_width : Double
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct Memory {
-  integers : @hashmap.HashMap[Id, Int]
+  integers : @hashmap.HashMap[Id, Int32]
   doubles : @hashmap.HashMap[Id, Double]
   booleans : @hashmap.HashMap[Id, Bool]
   strings : @hashmap.HashMap[Id, String]
   ids : @hashmap.HashMap[Id, Id]
-  last_accessed : @hashmap.HashMap[Id, Int]
+  last_accessed : @hashmap.HashMap[Id, Int32]
   sub_keys : @hashmap.HashMap[Id, Array[Id]]
-} derive(Eq, @debug.Debug)
+}
 pub fn Memory::get_bool(Self, Id, tag? : String) -> Bool?
 pub fn Memory::get_bool_or_default(Self, Id, Bool, tag? : String) -> Bool
 pub fn Memory::get_double(Self, Id, tag? : String) -> Double?
 pub fn Memory::get_double_or_default(Self, Id, Double, tag? : String) -> Double
 pub fn Memory::get_id(Self, Id, tag? : String) -> Id?
-pub fn Memory::get_int(Self, Id, tag? : String) -> Int?
-pub fn Memory::get_int_or_default(Self, Id, Int, tag? : String) -> Int
+pub fn Memory::get_int(Self, Id, tag? : String) -> Int32?
+pub fn Memory::get_int_or_default(Self, Id, Int32, tag? : String) -> Int32
 pub fn Memory::get_string(Self, Id, tag? : String) -> String?
 pub fn Memory::get_string_or_default(Self, Id, String, tag? : String) -> String
 pub fn Memory::new() -> Self
-pub fn Memory::prune_stale(Self, Int, Int) -> Unit
+pub fn Memory::prune_stale(Self, Int32, Int32) -> Unit
 pub fn Memory::remove(Self, Id) -> Unit
 pub fn Memory::remove_sub_key(Self, Id, String) -> Unit
-pub fn Memory::set_bool(Self, Id, Bool, tag? : String, frame? : Int) -> Unit
-pub fn Memory::set_double(Self, Id, Double, tag? : String, frame? : Int) -> Unit
-pub fn Memory::set_id(Self, Id, Id, tag? : String, frame? : Int) -> Unit
-pub fn Memory::set_int(Self, Id, Int, tag? : String, frame? : Int) -> Unit
-pub fn Memory::set_string(Self, Id, String, tag? : String, frame? : Int) -> Unit
-pub fn Memory::touch(Self, Id, Int) -> Unit
+pub fn Memory::set_bool(Self, Id, Bool, tag? : String, frame? : Int32) -> Unit
+pub fn Memory::set_double(Self, Id, Double, tag? : String, frame? : Int32) -> Unit
+pub fn Memory::set_id(Self, Id, Id, tag? : String, frame? : Int32) -> Unit
+pub fn Memory::set_int(Self, Id, Int32, tag? : String, frame? : Int32) -> Unit
+pub fn Memory::set_string(Self, Id, String, tag? : String, frame? : Int32) -> Unit
+pub fn Memory::touch(Self, Id, Int32) -> Unit
 
+#derive(Default, Eq, @debug.Debug)
 pub struct Modifiers {
   ctrl : Bool
   shift : Bool
   alt : Bool
   meta : Bool
-} derive(Default, Eq, @debug.Debug)
+}
 pub fn Modifiers::ctrl() -> Self
 pub fn Modifiers::new(Bool, Bool, Bool, Bool) -> Self
 pub fn Modifiers::none() -> Self
 pub fn Modifiers::shift() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct Painter {
   draw_list : @draw.DrawList
   clip_rect : @math.Rect?
   offset : @math.Vec2
-} derive(Eq, @debug.Debug)
+}
 pub fn Painter::add_bezier_curve(Self, @math.Vec2, @math.Vec2, @math.Vec2, @math.Vec2, @color.Color, Double) -> Unit
 pub fn Painter::add_circle(Self, @math.Vec2, Double, @color.Color) -> Unit
 pub fn Painter::add_circle_stroke(Self, @math.Vec2, Double, @color.Color, Double) -> Unit
@@ -304,7 +317,7 @@ pub fn Painter::add_line(Self, @math.Vec2, @math.Vec2, @color.Color, Double) -> 
 pub fn Painter::add_linear_gradient(Self, @math.Rect, @math.Vec2, @math.Vec2, @color.Color, @color.Color, Double) -> Unit
 pub fn Painter::add_rect(Self, @math.Rect, @color.Color, Double) -> Unit
 pub fn Painter::add_rect_stroke(Self, @math.Rect, @color.Color, Double, Double) -> Unit
-pub fn Painter::add_text(Self, @math.Vec2, String, Double, @color.Color, font_family? : String, font_weight? : Int) -> Unit
+pub fn Painter::add_text(Self, @math.Vec2, String, Double, @color.Color, font_family? : String, font_weight? : Int32) -> Unit
 pub fn Painter::append(Self, @draw.DrawList) -> Unit
 pub fn Painter::clip_rect(Self) -> @math.Rect?
 pub fn Painter::new(@draw.DrawList, clip_rect? : @math.Rect?, offset? : @math.Vec2) -> Self
@@ -313,6 +326,7 @@ pub fn Painter::pop_clip(Self) -> Unit
 pub fn Painter::push_clip(Self, @math.Rect) -> Unit
 pub fn Painter::sub_painter(Self, @math.Vec2, sub_clip? : @math.Rect?) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct RawInput {
   mouse_pos : @math.Vec2
   mouse_down : Bool
@@ -322,11 +336,12 @@ pub struct RawInput {
   text_input : String
   modifiers : Modifiers
   mouse_secondary_down : Bool
-} derive(Eq, @debug.Debug)
+}
 pub fn RawInput::from_mouse(@math.Vec2, Bool, mouse_secondary_down? : Bool, dt? : Double) -> Self
 pub fn RawInput::new() -> Self
 pub fn RawInput::with_events(@math.Vec2, Bool, @math.Vec2, Array[Event], String, Modifiers, mouse_secondary_down? : Bool, dt? : Double) -> Self
 
+#derive(Default, Eq, @debug.Debug)
 pub struct Response {
   id : Id
   rect : @math.Rect
@@ -338,7 +353,7 @@ pub struct Response {
   gained_focus : Bool
   lost_focus : Bool
   secondary_clicked : Bool
-} derive(Default, Eq, @debug.Debug)
+}
 pub fn Response::clicked(Self) -> Bool
 pub fn Response::dragged(Self) -> Bool
 pub fn Response::gained_focus(Self) -> Bool
@@ -352,6 +367,7 @@ pub fn Response::rect(Self) -> @math.Rect
 pub fn Response::secondary_clicked(Self) -> Bool
 pub fn Response::with_focus(Id, @math.Rect, Bool, Bool, Bool, Bool, Bool, Bool, Bool, secondary_clicked? : Bool) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct Theme {
   name : String
   bg_app : @color.Color
@@ -382,11 +398,12 @@ pub struct Theme {
   warning : @color.Color
   success : @color.Color
   shadow : @color.Color
-} derive(Eq, @debug.Debug)
+}
 pub fn Theme::high_contrast() -> Self
 pub fn Theme::slate_dark() -> Self
 pub fn Theme::studio_light() -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct UIContext {
   input : InputState
   id_stack : IdStack
@@ -399,10 +416,10 @@ pub struct UIContext {
   mut theme : Theme
   mut cursor_icon : String
   mut time : Double
-  mut frame_counter : Int
+  mut frame_counter : Int32
   mut last_caret_activity : Double
-  text_measure_cache : @hashmap.HashMap[(String, Int), Double]
-} derive(Eq, @debug.Debug)
+  text_measure_cache : @hashmap.HashMap[(String, Int32), Double]
+}
 pub fn UIContext::active_id(Self) -> Id
 pub fn UIContext::active_submenu_id(Self) -> String
 pub fn[W : Widget] UIContext::add(Self, W) -> Response
@@ -426,11 +443,11 @@ pub fn UIContext::fg_painter(Self) -> Painter
 pub fn UIContext::focus(Self) -> FocusManager
 pub fn UIContext::focusable_ids(Self) -> Array[Id]
 pub fn UIContext::focused_id(Self) -> Id
-pub fn UIContext::frame_counter(Self) -> Int
+pub fn UIContext::frame_counter(Self) -> Int32
 pub fn UIContext::get_scroll_content_height(Self, Id) -> Double
 pub fn UIContext::get_scroll_offset(Self, Id) -> Double
-pub fn UIContext::get_text_cursor_pos(Self, Id, Int) -> Int
-pub fn UIContext::get_text_selection_anchor(Self, Id) -> Int?
+pub fn UIContext::get_text_cursor_pos(Self, Id, Int32) -> Int32
+pub fn UIContext::get_text_selection_anchor(Self, Id) -> Int32?
 pub fn UIContext::get_window_pos(Self, Id, @math.Vec2) -> @math.Vec2
 pub fn UIContext::has_focus(Self, Id) -> Bool
 pub fn UIContext::horizontal(Self, (Self) -> Unit) -> Unit
@@ -456,7 +473,7 @@ pub fn UIContext::painter(Self) -> Painter
 pub fn UIContext::pop_clip(Self) -> Unit
 pub fn UIContext::pop_id(Self) -> Unit
 pub fn UIContext::prev_focused_id(Self) -> Id
-pub fn UIContext::prune_stale_state(Self, Int) -> Unit
+pub fn UIContext::prune_stale_state(Self, Int32) -> Unit
 pub fn UIContext::push_clip(Self, @math.Rect) -> Unit
 pub fn UIContext::push_id(Self, String) -> Unit
 pub fn UIContext::raise_window(Self, Id) -> Unit
@@ -480,8 +497,8 @@ pub fn UIContext::set_open_menu_id(Self, Id) -> Unit
 pub fn UIContext::set_scroll_content_height(Self, Id, Double) -> Unit
 pub fn UIContext::set_scroll_offset(Self, Id, Double) -> Unit
 pub fn UIContext::set_style(Self, WidgetStyle) -> Unit
-pub fn UIContext::set_text_cursor_pos(Self, Id, Int) -> Unit
-pub fn UIContext::set_text_selection_anchor(Self, Id, Int?) -> Unit
+pub fn UIContext::set_text_cursor_pos(Self, Id, Int32) -> Unit
+pub fn UIContext::set_text_selection_anchor(Self, Id, Int32?) -> Unit
 pub fn UIContext::set_theme(Self, Theme) -> Unit
 pub fn UIContext::set_time(Self, Double) -> Unit
 pub fn UIContext::set_wants_capture_mouse(Self, Bool) -> Unit
@@ -494,9 +511,10 @@ pub fn UIContext::time(Self) -> Double
 pub fn UIContext::vertical(Self, (Self) -> Unit) -> Unit
 pub fn UIContext::wants_capture_mouse(Self) -> Bool
 pub fn UIContext::window_batch(Self, Id) -> @draw.DrawList
-pub fn UIContext::window_z(Self, Id) -> Int
+pub fn UIContext::window_z(Self, Id) -> Int32
 pub fn UIContext::windows(Self) -> WindowManager
 
+#derive(Eq, @debug.Debug)
 pub struct WidgetStyle {
   scale : Double
   elevation : Double
@@ -521,20 +539,21 @@ pub struct WidgetStyle {
   radius_lg : Double
   radius_xl : Double
   caret_blink_interval : Double
-} derive(Eq, @debug.Debug)
+}
 pub fn WidgetStyle::default() -> Self
 pub fn WidgetStyle::scaled(Self, Double) -> Self
 
+#derive(Eq, @debug.Debug)
 pub struct WindowManager {
   positions : @hashmap.HashMap[Id, @math.Vec2]
   batches : Array[(Id, @draw.DrawList)]
   drawn : Array[Id]
   focus : Array[Id]
-  mut active_z : Int
-  rects : Array[(@math.Rect, Int)]
-  prev_rects : Array[(@math.Rect, Int)]
-} derive(Eq, @debug.Debug)
-pub fn WindowManager::active_z(Self) -> Int
+  mut active_z : Int32
+  rects : Array[(@math.Rect, Int32)]
+  prev_rects : Array[(@math.Rect, Int32)]
+}
+pub fn WindowManager::active_z(Self) -> Int32
 pub fn WindowManager::batch(Self, Id) -> @draw.DrawList
 pub fn WindowManager::begin_frame(Self) -> Unit
 pub fn WindowManager::flush_to(Self, @draw.DrawList) -> Unit
@@ -544,10 +563,10 @@ pub fn WindowManager::mark_drawn(Self, Id) -> Unit
 pub fn WindowManager::new() -> Self
 pub fn WindowManager::prune_stale(Self) -> Unit
 pub fn WindowManager::raise_window(Self, Id) -> Unit
-pub fn WindowManager::record_rect(Self, @math.Rect, Int) -> Unit
-pub fn WindowManager::set_active_z(Self, Int) -> Unit
+pub fn WindowManager::record_rect(Self, @math.Rect, Int32) -> Unit
+pub fn WindowManager::set_active_z(Self, Int32) -> Unit
 pub fn WindowManager::set_pos(Self, Id, @math.Vec2) -> Unit
-pub fn WindowManager::window_z(Self, Id) -> Int
+pub fn WindowManager::window_z(Self, Id) -> Int32
 
 // Type aliases
 

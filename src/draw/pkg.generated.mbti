@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "LING71671/moon-egui/src/draw"
 
 import {
@@ -12,22 +12,24 @@ import {
 // Errors
 
 // Types and methods
+#derive(Eq, @debug.Debug)
 pub enum DrawCmd {
   Rect(@math.Rect, @color.Color, Double)
   RectStroke(@math.Rect, @color.Color, Double, Double)
   Circle(@math.Vec2, Double, @color.Color)
   CircleStroke(@math.Vec2, Double, @color.Color, Double)
   Line(@math.Vec2, @math.Vec2, @color.Color, Double)
-  Text(@math.Vec2, String, Double, @color.Color, String, Int)
+  Text(@math.Vec2, String, Double, @color.Color, String, Int32)
   Clip(@math.Rect)
   ResetClip
   LinearGradient(@math.Rect, @math.Vec2, @math.Vec2, @color.Color, @color.Color, Double)
   BezierCurve(@math.Vec2, @math.Vec2, @math.Vec2, @math.Vec2, @color.Color, Double)
-} derive(Eq, @debug.Debug)
+}
 
+#derive(Eq, @debug.Debug)
 pub struct DrawList {
   commands : Array[DrawCmd]
-} derive(Eq, @debug.Debug)
+}
 pub fn DrawList::add_bezier_curve(Self, @math.Vec2, @math.Vec2, @math.Vec2, @math.Vec2, @color.Color, Double) -> Unit
 pub fn DrawList::add_circle(Self, @math.Vec2, Double, @color.Color) -> Unit
 pub fn DrawList::add_circle_stroke(Self, @math.Vec2, Double, @color.Color, Double) -> Unit
@@ -35,13 +37,13 @@ pub fn DrawList::add_line(Self, @math.Vec2, @math.Vec2, @color.Color, Double) ->
 pub fn DrawList::add_linear_gradient(Self, @math.Rect, @math.Vec2, @math.Vec2, @color.Color, @color.Color, Double) -> Unit
 pub fn DrawList::add_rect(Self, @math.Rect, @color.Color, Double) -> Unit
 pub fn DrawList::add_rect_stroke(Self, @math.Rect, @color.Color, Double, Double) -> Unit
-pub fn DrawList::add_text(Self, @math.Vec2, String, Double, @color.Color, font_family? : String, font_weight? : Int) -> Unit
+pub fn DrawList::add_text(Self, @math.Vec2, String, Double, @color.Color, font_family? : String, font_weight? : Int32) -> Unit
 pub fn DrawList::append(Self, Self) -> Unit
 pub fn DrawList::clear(Self) -> Unit
 pub fn DrawList::commands(Self) -> Array[DrawCmd]
-pub fn DrawList::get_command(Self, Int) -> DrawCmd?
+pub fn DrawList::get_command(Self, Int32) -> DrawCmd?
 pub fn DrawList::is_empty(Self) -> Bool
-pub fn DrawList::len(Self) -> Int
+pub fn DrawList::len(Self) -> Int32
 pub fn DrawList::new() -> Self
 pub fn DrawList::pop_clip(Self) -> Unit
 pub fn DrawList::push(Self, DrawCmd) -> Unit
@@ -49,32 +51,35 @@ pub fn DrawList::push_clip(Self, @math.Rect) -> Unit
 pub fn DrawList::to_mesh(Self) -> Mesh
 pub fn DrawList::to_svg(Self, Double, Double, background? : @color.Color) -> String
 
+#derive(Eq, @debug.Debug)
 pub struct Mesh {
   vertices : Array[Vertex]
-  indices : Array[Int]
-} derive(Eq, @debug.Debug)
-pub fn Mesh::add_quad(Self, Int, Int, Int, Int) -> Unit
-pub fn Mesh::add_triangle(Self, Int, Int, Int) -> Unit
-pub fn Mesh::add_vertex(Self, Vertex) -> Int
+  indices : Array[Int32]
+}
+pub fn Mesh::add_quad(Self, Int32, Int32, Int32, Int32) -> Unit
+pub fn Mesh::add_triangle(Self, Int32, Int32, Int32) -> Unit
+pub fn Mesh::add_vertex(Self, Vertex) -> Int32
 pub fn Mesh::clear(Self) -> Unit
-pub fn Mesh::index_count(Self) -> Int
+pub fn Mesh::index_count(Self) -> Int32
 pub fn Mesh::new() -> Self
-pub fn Mesh::tessellate_circle(Self, @math.Vec2, Double, @color.Color, segments? : Int) -> Unit
+pub fn Mesh::tessellate_circle(Self, @math.Vec2, Double, @color.Color, segments? : Int32) -> Unit
 pub fn Mesh::tessellate_draw_list(Self, DrawList) -> Unit
 pub fn Mesh::tessellate_line(Self, @math.Vec2, @math.Vec2, @color.Color, Double) -> Unit
 pub fn Mesh::tessellate_rect(Self, @math.Rect, @color.Color, Double) -> Unit
 pub fn Mesh::tessellate_rect_stroke(Self, @math.Rect, @color.Color, Double, corner_radius? : Double) -> Unit
-pub fn Mesh::vertex_count(Self) -> Int
+pub fn Mesh::vertex_count(Self) -> Int32
 pub fn Mesh::write_vertex_floats(Self, Array[Double]) -> Unit
 
+#derive(Eq, @debug.Debug)
 pub struct SvgExporter {
   width : Double
   height : Double
   background : @color.Color?
-} derive(Eq, @debug.Debug)
+}
 pub fn SvgExporter::new(Double, Double, background? : @color.Color) -> Self
 pub fn SvgExporter::render_to_string(Self, DrawList) -> String
 
+#derive(Default, Eq, @debug.Debug)
 pub struct Vertex {
   x : Double
   y : Double
@@ -84,7 +89,7 @@ pub struct Vertex {
   g : Double
   b : Double
   a : Double
-} derive(Default, Eq, @debug.Debug)
+}
 pub fn Vertex::new(Double, Double, u? : Double, v? : Double, color? : @color.Color) -> Self
 
 // Type aliases
