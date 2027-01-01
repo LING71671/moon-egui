@@ -17,7 +17,7 @@ test "virtual_list: 10000 items renders only visible window" {
   let ctx = @core.UIContext::new()
   ctx.begin_frame(@core.RawInput::from_mouse(@math.Vec2::zero(), false))
 
-  let rendered_items : Array[Int] = []
+  let rendered_items : Array[Int32] = []
   let resp = virtual_list(ctx, "massive_list", 10000, 300.0, item_height=30.0, fn(
     idx,
     _rect,
@@ -43,7 +43,7 @@ test "virtual_list: scrolling advances visible slice" {
   ctx.set_scroll_offset(list_id, 3000.0)
 
   ctx.begin_frame(@core.RawInput::from_mouse(@math.Vec2::zero(), false))
-  let rendered_items : Array[Int] = []
+  let rendered_items : Array[Int32] = []
   let resp = virtual_list(
     ctx,
     "scrolling_list",
@@ -65,7 +65,7 @@ test "virtual_list: empty list handling" {
   let ctx = @core.UIContext::new()
   ctx.begin_frame(@core.RawInput::from_mouse(@math.Vec2::zero(), false))
 
-  let rendered_items : Array[Int] = []
+  let rendered_items : Array[Int32] = []
   let resp = virtual_list(ctx, "empty_list", 0, 300.0, item_height=30.0, fn(
     idx,
     _rect,

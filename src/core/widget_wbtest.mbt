@@ -13,10 +13,11 @@
 // limitations under the License.
 
 ///|
+#derive(Eq, Debug)
 struct CustomBox {
   id_salt : String
   size : @math.Vec2
-} derive(Eq, Debug)
+}
 
 ///|
 impl Widget for CustomBox with fn ui(self, ctx : UIContext) -> Response {

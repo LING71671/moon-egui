@@ -111,8 +111,8 @@ test "table: keyboard arrows move the highlight and Enter activates the row" {
   let render = fn() {
     table(ctx, "kb_table", size, cols, 6, fn(
       _ui : @core.UIContext,
-      _r : Int,
-      _c : Int,
+      _r : Int32,
+      _c : Int32,
       _rect : @math.Rect,
     ) {
 
