@@ -14,7 +14,7 @@
 
 ///|
 pub struct GalleryState {
-  mut button_clicks : Int
+  mut button_clicks : Int32
   mut checkbox_gpu : Bool
   mut checkbox_grid : Bool
   mut checkbox_dark_contrast : Bool
@@ -23,7 +23,7 @@ pub struct GalleryState {
   mut toggle_autosave : Bool
   mut toggle_retina : Bool
   mut toggle_haptics : Bool
-  mut radio_quality : Int
+  mut radio_quality : Int32
   mut slider_zoom : Double
   mut slider_opacity : Double
   mut drag_x : Double
@@ -32,8 +32,8 @@ pub struct GalleryState {
   mut stepper_count : Double
   mut stepper_gain : Double
   mut rating_val : Double
-  mut steps_current : Int
-  mut pagination_page : Int
+  mut steps_current : Int32
+  mut pagination_page : Int32
   mut knob_cutoff : Double
   mut knob_res : Double
   mut knob_pan : Double
@@ -42,20 +42,20 @@ pub struct GalleryState {
   mut fader_gain : Double
   mut fader_l : Double
   mut fader_r : Double
-  mut combo_format : Int
-  mut combo_color : Int
-  mut color_idx : Int
+  mut combo_format : Int32
+  mut combo_color : Int32
+  mut color_idx : Int32
   mut progress_val : Double
   mut tree_selected : String?
   mut tree_expanded : Array[String]
-  mut tab_selected : Int
+  mut tab_selected : Int32
   mut text_name : String
   mut text_email : String
   mut code_buffer : String
   toasts : Array[@widgets.Toast]
   mut cmd_open : Bool
   mut cmd_query : String
-  mut cmd_idx : Int
+  mut cmd_idx : Int32
   mut ctx_menu_open : Bool
   mut ctx_menu_pos : @math.Vec2
   mut status_text : String
@@ -64,10 +64,10 @@ pub struct GalleryState {
   mut table_sort_col : String
   mut table_sort_dir : @composite.TableSortDirection
   table_columns : Array[@composite.TableColumn]
-  mut table_selected_row : Int
+  mut table_selected_row : Int32
   mut dialog_open : Bool
   mut dialog_last_result : String
-  mut segmented_sel : Int
+  mut segmented_sel : Int32
   mut tag1_open : Bool
   mut tag2_open : Bool
   mut tag3_open : Bool
@@ -248,12 +248,13 @@ pub fn get_gallery_cursor() -> String {
 fn draw_component_preview(
   ui : @core.UIContext,
   comp_id : String,
-  cur_w : Double,
-  cur_h : Double,
+  card : @math.Rect,
 ) -> Unit {
+  let cur_w = card.w
+  let cur_h = card.h
   match comp_id {
     // Basic Input (gallery_basic_stages.mbt & gallery_editor_stages.mbt)
-    "button" => draw_button_showcase(ui)
+    "button" => draw_button_showcase(ui, card.max().y)
     "text_edit" => draw_text_edit_showcase(ui)
     "code_editor" => draw_code_editor_showcase(ui)
 
@@ -309,7 +310,7 @@ fn draw_component_preview(
         @color.Color::accent_primary(),
       )
       ui.spacer(10.0)
-      draw_button_showcase(ui)
+      draw_button_showcase(ui, card.max().y)
     }
   }
 }
@@ -328,8 +329,8 @@ pub fn gallery_step(
   text_input : String,
   keys_pressed : Array[String],
   keys_released : Array[String],
-  mod_flags : Int,
-  mouse_secondary_down? : Bool = false,
+  mod_flags : Int32,
+  mouse_secondary_down~ : Bool = false,
 ) -> @draw.DrawList {
   let cur_w = if vp_w > 100.0 { vp_w } else { 800.0 }
   let cur_h = if vp_h > 100.0 { vp_h } else { 500.0 }
@@ -382,11 +383,15 @@ pub fn gallery_step(
   painter.add_rect_stroke(card_rect, @color.Color::border_default(), 1.0, 8.0)
 
   // Layout Cursor within Porcelain Card
-  gallery_ctx.set_cursor(@math.Vec2::new(pad_x + 20.0, pad_y + 18.0))
-  gallery_ctx.set_available_width(card_w - 40.0)
+  let style = gallery_ctx.style
+  let content = card_rect.shrink(
+    (style.spacing_lg + style.spacing_xs) * style.scale,
+  )
+  gallery_ctx.set_cursor(@math.Vec2::new(content.x, content.y))
+  gallery_ctx.set_available_width(content.w)
 
   // 5. Component Showcase Dispatcher for ALL components
-  draw_component_preview(gallery_ctx, comp_id, card_w, card_h)
+  draw_component_preview(gallery_ctx, comp_id, card_rect)
 
   // 6. End Frame & Output DrawList
   gallery_ctx.end_frame()

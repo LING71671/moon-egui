@@ -17,38 +17,67 @@
 // ----------------------------------------------------------------------
 
 ///|
-fn draw_button_showcase(ui : @core.UIContext) -> Unit {
-  let _ = ui.label_colored(
-    "即时模式按钮与微下沉行程 (Button Suite)",
-    @color.Color::accent_primary(),
-  )
-  ui.spacer(10.0)
+fn draw_button_showcase(ui : @core.UIContext, bottom : Double) -> Unit {
+  let style = ui.style
+  let title = "即时模式按钮与微下沉行程 (Button Suite)"
+  let primary = "主要按钮 (Primary)"
+  let normal = "次级按钮 (Normal)"
+  let font = style.font_normal * style.scale
+  let padding = (style.spacing_sm + style.radius_md) * style.scale
+  let pair_width = ui.measure_text(primary, font).x +
+    ui.measure_text(normal, font).x +
+    padding * 4.0 +
+    ui.item_spacing().x
+  let compact = ui.available_width() < pair_width
+  let row_height = (style.control_h_md + style.item_spacing.y) * style.scale
+  // Reserve two rows of controls before allocating the heading and summary.
+  let detail_height = (style.control_h_sm + style.spacing_lg) * style.scale
+  let show_details = bottom - ui.cursor().y >=
+    (row_height + detail_height) * 2.0
+  if show_details {
+    let _ = ui.label_colored(
+      if compact {
+        "按钮 (Buttons)"
+      } else {
+        title
+      },
+      @color.Color::accent_primary(),
+    )
+    ui.spacer(style.spacing_sm * style.scale)
+  }
 
-  ui.horizontal(fn(row) {
-    if @widgets.button_primary(row, "主要按钮 (Primary)").clicked {
+  ui.horizontal_wrapped(fn(row) {
+    if @widgets.button_primary(
+        row,
+        if compact {
+          "主要按钮"
+        } else {
+          primary
+        },
+      ).clicked {
       gallery_state.button_clicks = gallery_state.button_clicks + 1
       gallery_state.status_text = "Primary Button clicked: " +
         gallery_state.button_clicks.to_string()
     }
-    row.spacer(10.0)
-    if @widgets.button(row, "次级按钮 (Normal)").clicked {
+    if @widgets.button(row, if compact { "次级按钮" } else { normal }).clicked {
       gallery_state.button_clicks = gallery_state.button_clicks + 1
       gallery_state.status_text = "Normal Button clicked: " +
         gallery_state.button_clicks.to_string()
     }
-    row.spacer(10.0)
     if @widgets.button_with_shortcut(row, "保存工程", "⌘S").clicked {
       gallery_state.button_clicks = gallery_state.button_clicks + 1
       gallery_state.status_text = "Shortcut Button (⌘S) clicked!"
     }
   })
 
-  ui.spacer(16.0)
-  ui.separator()
-  ui.spacer(8.0)
-  let _ = ui.label(
-    "累计点击次数: " + gallery_state.button_clicks.to_string(),
-  )
+  if show_details {
+    ui.separator()
+  }
+  if ui.cursor().y + style.control_h_sm * style.scale <= bottom {
+    let _ = ui.label(
+      "累计点击次数: " + gallery_state.button_clicks.to_string(),
+    )
+  }
 }
 
 ///|
@@ -531,7 +560,7 @@ fn draw_badge_showcase(ui : @core.UIContext) -> Unit {
     row.spacer(8.0)
     let _ = @widgets.badge(
       row,
-      "v0.6.0",
+      "v0.6.1",
       kind=@widgets.BadgeKind::info(),
       dot=true,
       pill=true,
