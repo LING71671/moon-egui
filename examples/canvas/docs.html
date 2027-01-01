@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/docs.css?v=0.6.0">
-  <link rel="stylesheet" href="css/lang.css?v=0.6.0">
-  <script src="js/i18n.js?v=0.6.0"></script>
+  <link rel="stylesheet" href="css/docs.css?v=0.6.1">
+  <link rel="stylesheet" href="css/lang.css?v=0.6.1">
+  <script src="js/i18n.js?v=0.6.1"></script>
 </head>
 <body data-i18n-title="docs.pageTitle">
 
@@ -24,7 +24,7 @@
         <a href="index.html" class="brand-link">
           <img src="assets/logo.png" alt="moon-egui logo" class="brand-logo" />
           <span>moon-egui</span>
-          <span class="brand-tag">v0.6.0</span>
+          <span class="brand-tag">v0.6.1</span>
         </a>
       </div>
       <ul class="nav-menu">
@@ -175,10 +175,10 @@
       </div>
 
       <header class="page-header">
-        <span class="page-badge">MOON-EGUI API REFERENCE · v0.6.0</span>
+        <span class="page-badge">MOON-EGUI API REFERENCE · v0.6.1</span>
         <h1 class="page-title" data-i18n="docs.mainTitle">Moon-EGUI 开发者指南与 API 手册</h1>
         <p class="page-desc" data-i18n="docs.mainDesc">
-          MoonBit 原生即时模式 GUI 引擎完全开发手册。包含 42 个核心交互控件、流式排版布局、几何模型与宿主桥接协议规范。
+          MoonBit 即时模式 GUI 开发手册，涵盖 42 个展厅示例、布局、几何图元与宿主接口。
         </p>
       </header>
 
@@ -199,26 +199,25 @@
                 <span>Copy</span>
               </button>
             </div>
-            <pre><code>moon add LING71671/moon-egui</code></pre>
+            <pre><code>moon add LING71671/moon-egui@0.6.1</code></pre>
           </div>
 
           <p>在你的模块 <code>moon.pkg</code> 中声明对 <code>moon-egui</code> 子包的导入：</p>
 
           <div class="code-wrapper">
             <div class="code-header">
-              <span class="code-lang-tag">JSON · moon.pkg</span>
+              <span class="code-lang-tag">MoonBit · moon.pkg</span>
               <button class="code-copy-btn">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                 <span>Copy</span>
               </button>
             </div>
-            <pre><code>{
-  <span class="syn-kw">"import"</span>: [
-    <span class="syn-str">"LING71671/moon-egui/src/core"</span>,
-    <span class="syn-str">"LING71671/moon-egui/src/draw"</span>,
-    <span class="syn-str">"LING71671/moon-egui/src/math"</span>,
-    <span class="syn-str">"LING71671/moon-egui/src/color"</span>
-  ]
+            <pre><code><span class="syn-kw">import</span> {
+  <span class="syn-str">"LING71671/moon-egui/src/core"</span>,
+  <span class="syn-str">"LING71671/moon-egui/src/widgets"</span>,
+  <span class="syn-str">"LING71671/moon-egui/src/draw"</span>,
+  <span class="syn-str">"LING71671/moon-egui/src/math"</span>,
+  <span class="syn-str">"LING71671/moon-egui/src/color"</span>,
 }</code></pre>
           </div>
 
@@ -786,8 +785,8 @@ ctx.set_style(style.scaled(<span class="syn-num">1.25</span>))</code></pre>
 
   </div>
 
-  <script src="canvas.js?v=0.6.0"></script>
-  <script src="js/docs_sandbox.js?v=0.6.0"></script>
-  <script src="js/docs.js?v=0.6.0"></script>
+  <script src="canvas.js?v=0.6.1"></script>
+  <script src="js/docs_sandbox.js?v=0.6.1"></script>
+  <script src="js/docs.js?v=0.6.1"></script>
 </body>
 </html>
