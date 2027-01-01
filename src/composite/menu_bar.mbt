@@ -246,8 +246,8 @@ pub fn menu(
 pub fn menu_item(
   ctx : UIContext,
   label : String,
-  shortcut? : String = "",
-  disabled? : Bool = false,
+  shortcut~ : String = "",
+  disabled~ : Bool = false,
 ) -> Response {
   let scale = ctx.style.scale
   let item_h = 24.0 * scale

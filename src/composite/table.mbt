@@ -14,11 +14,12 @@
 
 ///|
 /// Component style descriptor for data table controls.
+#derive(Eq, Debug)
 pub struct TableStyle {
   header_h : Double
   row_h : Double
   radius : Double
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn TableStyle::default() -> TableStyle {
@@ -27,21 +28,23 @@ pub fn TableStyle::default() -> TableStyle {
 
 ///|
 /// Sort direction indicator for table columns.
+#derive(Eq, Debug)
 pub(all) enum TableSortDirection {
   Ascending
   Descending
   NoSort
-} derive(Eq, Debug)
+}
 
 ///|
 /// Column definition for data table.
+#derive(Eq, Debug)
 pub struct TableColumn {
   id : String
   title : String
   mut width : Double
   min_width : Double
   sortable : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Creates a new table column descriptor.
@@ -49,21 +52,22 @@ pub fn TableColumn::new(
   id : String,
   title : String,
   width : Double,
-  min_width? : Double = 50.0,
-  sortable? : Bool = true,
+  min_width~ : Double = 50.0,
+  sortable~ : Bool = true,
 ) -> TableColumn {
   { id, title, width, min_width, sortable, }
 }
 
 ///|
 /// Interactive feedback response from table widget.
+#derive(Eq, Debug)
 pub struct TableResponse {
   sort_changed : Bool
   sort_column : String
   sort_direction : TableSortDirection
-  hovered_row : Int?
-  clicked_row : Int?
-} derive(Eq, Debug)
+  hovered_row : Int32?
+  clicked_row : Int32?
+}
 
 ///|
 /// Standalone virtualized data table widget supporting fluent configuration.
@@ -71,11 +75,11 @@ pub struct Table {
   id_salt : String
   size : @math.Vec2
   columns : Array[TableColumn]
-  row_count : Int
-  render_cell : (UIContext, Int, Int, @math.Rect) -> Unit
+  row_count : Int32
+  render_cell : (UIContext, Int32, Int32, @math.Rect) -> Unit
   row_height : Double
   header_height : Double
-  selected_row : Int
+  selected_row : Int32
   sort_column : String
   sort_direction : TableSortDirection
 }
@@ -86,8 +90,8 @@ pub fn Table::new(
   id_salt : String,
   size : @math.Vec2,
   columns : Array[TableColumn],
-  row_count : Int,
-  render_cell : (UIContext, Int, Int, @math.Rect) -> Unit,
+  row_count : Int32,
+  render_cell : (UIContext, Int32, Int32, @math.Rect) -> Unit,
 ) -> Table {
   {
     id_salt,
@@ -117,7 +121,7 @@ pub fn Table::header_height(self : Table, header_height : Double) -> Table {
 
 ///|
 /// Set index of currently selected row.
-pub fn Table::selected_row(self : Table, selected_row : Int) -> Table {
+pub fn Table::selected_row(self : Table, selected_row : Int32) -> Table {
   { ..self, selected_row, }
 }
 
@@ -162,13 +166,13 @@ pub fn table(
   id_salt : String,
   size : @math.Vec2,
   columns : Array[TableColumn],
-  row_count : Int,
-  render_cell : (UIContext, Int, Int, @math.Rect) -> Unit,
-  row_height? : Double = 0.0,
-  header_height? : Double = 0.0,
-  selected_row? : Int = -1,
-  sort_column? : String = "",
-  sort_direction? : TableSortDirection = NoSort,
+  row_count : Int32,
+  render_cell : (UIContext, Int32, Int32, @math.Rect) -> Unit,
+  row_height~ : Double = 0.0,
+  header_height~ : Double = 0.0,
+  selected_row~ : Int32 = -1,
+  sort_column~ : String = "",
+  sort_direction~ : TableSortDirection = NoSort,
 ) -> TableResponse {
   let scale = ctx.style.scale
   let t_style = TableStyle::default()
@@ -450,8 +454,8 @@ pub fn table(
   ctx.set_scroll_offset(body_container_id, scroll_y)
   ctx.set_scroll_content_height(body_container_id, total_content_h)
 
-  let mut hovered_row : Int? = None
-  let mut clicked_row : Int? = None
+  let mut hovered_row : Int32? = None
+  let mut clicked_row : Int32? = None
 
   // Keyboard row navigation while the table holds focus: arrows move the
   // highlighted row (kept inside the visible window), Enter activates it.

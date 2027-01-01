@@ -15,6 +15,7 @@
 ///|
 
 ///|
+#derive(Eq, Debug)
 pub struct ContextMenuItem {
   id : String
   label : String
@@ -22,15 +23,15 @@ pub struct ContextMenuItem {
   disabled : Bool
   is_separator : Bool
   children : Array[ContextMenuItem]
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn ContextMenuItem::new(
   id : String,
   label : String,
-  shortcut? : String = "",
-  disabled? : Bool = false,
-  children? : Array[ContextMenuItem] = [],
+  shortcut~ : String = "",
+  disabled~ : Bool = false,
+  children~ : Array[ContextMenuItem] = [],
 ) -> ContextMenuItem {
   { id, label, shortcut, disabled, is_separator: false, children, }
 }
@@ -40,7 +41,7 @@ pub fn ContextMenuItem::submenu(
   id : String,
   label : String,
   children : Array[ContextMenuItem],
-  disabled? : Bool = false,
+  disabled~ : Bool = false,
 ) -> ContextMenuItem {
   { id, label, shortcut: "", disabled, is_separator: false, children, }
 }
@@ -58,12 +59,13 @@ pub fn ContextMenuItem::separator() -> ContextMenuItem {
 }
 
 ///|
+#derive(Eq, Debug)
 pub struct ContextMenuResponse {
   open : Bool
   selected_id : String?
   pos : @math.Vec2
   size : @math.Vec2
-} derive(Eq, Debug)
+}
 
 ///|
 /// Helper to compute collision-aware context menu placement with automatic
@@ -133,7 +135,7 @@ pub fn context_menu_items(
   open : Bool,
   pos : @math.Vec2,
   items : Array[ContextMenuItem],
-  menu_width? : Double = 180.0,
+  menu_width~ : Double = 180.0,
   viewport_size? : @math.Vec2,
 ) -> ContextMenuResponse {
   let _ = id_salt
@@ -275,7 +277,7 @@ pub fn context_menu_items(
   // rows (persisted in scoped memory), Enter activates a row or opens a
   // submenu. The keyboard selection highlights like hover in the render pass.
   let menu_kb_id = ctx.id_stack.derive_id("ctx_menu_kb::" + id_salt)
-  let actionable : Array[Int] = []
+  let actionable : Array[Int32] = []
   for i, it in items {
     if !it.is_separator && !it.disabled {
       actionable.push(i)
@@ -602,7 +604,7 @@ pub fn context_menu(
   open : Bool,
   pos : @math.Vec2,
   content : (UIContext) -> Unit,
-  menu_width? : Double = 180.0,
+  menu_width~ : Double = 180.0,
   viewport_size? : @math.Vec2,
 ) -> ContextMenuResponse {
   let menu_id = ctx.id_stack.derive_id("context_menu::" + id_salt)

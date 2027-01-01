@@ -14,6 +14,7 @@
 
 ///|
 /// Component style metrics descriptor for NodeEditor topology graphs.
+#derive(Eq, Debug)
 pub struct NodeEditorStyle {
   node_min_w : Double
   node_header_h : Double
@@ -22,7 +23,7 @@ pub struct NodeEditorStyle {
   card_radius : Double
   wire_width : Double
   grid_size : Double
-} derive(Eq, Debug)
+}
 
 ///|
 /// Default style configuration adhering to Studio Light design tokens.
@@ -40,19 +41,21 @@ pub fn NodeEditorStyle::default() -> NodeEditorStyle {
 
 ///|
 /// Directional polarity of a node connector port.
+#derive(Eq, Debug)
 pub enum NodePortKind {
   Input
   Output
-} derive(Eq, Debug)
+}
 
 ///|
 /// Terminal connection port on a node card.
+#derive(Eq, Debug)
 pub struct NodePort {
   id : String
   name : String
   kind : NodePortKind
   color : @color.Color?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Construct an input port.
@@ -76,6 +79,7 @@ pub fn NodePort::output(
 
 ///|
 /// Node card item placed within the infinite or bounded canvas.
+#derive(Eq, Debug)
 pub struct NodeItem {
   id : String
   title : String
@@ -84,7 +88,7 @@ pub struct NodeItem {
   inputs : Array[NodePort]
   outputs : Array[NodePort]
   accent_color : @color.Color?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Update position of a node item.
@@ -98,8 +102,8 @@ pub fn NodeItem::new(
   id : String,
   title : String,
   pos : @math.Vec2,
-  inputs? : Array[NodePort] = [],
-  outputs? : Array[NodePort] = [],
+  inputs~ : Array[NodePort] = [],
+  outputs~ : Array[NodePort] = [],
   accent_color? : @color.Color,
   size? : @math.Vec2,
 ) -> NodeItem {
@@ -108,12 +112,13 @@ pub fn NodeItem::new(
 
 ///|
 /// Directed connection wire between two ports on different nodes.
+#derive(Eq, Debug)
 pub struct NodeConnection {
   from_node : String
   from_port : String
   to_node : String
   to_port : String
-} derive(Eq, Debug)
+}
 
 ///|
 /// Construct a connection descriptor.
@@ -128,6 +133,7 @@ pub fn NodeConnection::new(
 
 ///|
 /// Interaction and state feedback from the NodeEditor component.
+#derive(Eq, Debug)
 pub struct NodeEditorResponse {
   rect : @math.Rect
   nodes : Array[NodeItem]
@@ -136,10 +142,11 @@ pub struct NodeEditorResponse {
   dragged_node : String?
   new_connection : NodeConnection?
   changed : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Standalone NodeEditor builder supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct NodeEditor {
   id_salt : String
   size : @math.Vec2
@@ -147,7 +154,7 @@ pub struct NodeEditor {
   connections : Array[NodeConnection]
   custom_style : NodeEditorStyle?
   selected_node : String?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new NodeEditor builder.
@@ -193,7 +200,7 @@ fn draw_cubic_bezier_wire(
   p3 : @math.Vec2,
   color : @color.Color,
   width : Double,
-  steps? : Int = 16,
+  steps~ : Int32 = 16,
 ) -> Unit {
   let dx = (p3.x - p0.x).abs() * 0.5
   let curvature = if dx < 32.0 { 32.0 } else { dx }
@@ -274,8 +281,8 @@ pub fn node_editor(
   size : @math.Vec2,
   nodes : Array[NodeItem],
   connections : Array[NodeConnection],
-  custom_style? : NodeEditorStyle? = None,
-  selected_node? : String? = None,
+  custom_style~ : NodeEditorStyle? = None,
+  selected_node~ : String? = None,
 ) -> NodeEditorResponse {
   let scale = ctx.style.scale
   let style = match custom_style {

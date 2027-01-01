@@ -14,19 +14,21 @@
 
 ///|
 /// Semantic styling role of an inline text span.
+#derive(Eq, Debug)
 pub(all) enum TextSpanKind {
   Normal
   Bold
   Code
   Link(String)
-} derive(Eq, Debug)
+}
 
 ///|
 /// Segment of rich inline text.
+#derive(Eq, Debug)
 pub struct TextSpan {
   text : String
   kind : TextSpanKind
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn TextSpan::normal(text : String) -> TextSpan {
@@ -50,10 +52,11 @@ pub fn TextSpan::link(text : String, url : String) -> TextSpan {
 
 ///|
 /// Response from interactive rich text layout containing clicked URL.
+#derive(Eq, Debug)
 pub struct RichTextResponse {
   clicked_url : String?
   resp : Response
-} derive(Eq, Debug)
+}
 
 ///|
 priv struct RichToken {
@@ -124,7 +127,7 @@ pub fn rich_text(
   ctx : UIContext,
   id_salt : String,
   spans : Array[TextSpan],
-  wrap_width? : Double = 0.0,
+  wrap_width~ : Double = 0.0,
 ) -> RichTextResponse {
   let font_sz = ctx.style.font_normal * ctx.style.scale
   let line_h = (ctx.style.control_h_sm - ctx.style.radius_xs) * ctx.style.scale
@@ -180,7 +183,7 @@ pub fn rich_text(
   ctx.pop_id()
 
   // Collect all link item indices in layout_items
-  let link_indices : Array[Int] = []
+  let link_indices : Array[Int32] = []
   for i = 0; i < layout_items.length(); i = i + 1 {
     let (_, kind, _) = layout_items[i]
     match kind {
@@ -196,7 +199,7 @@ pub fn rich_text(
   let is_focused = resp.has_focus() || ctx.has_focus(id)
 
   let mut clicked_url : String? = None
-  let mut kb_link_idx : Int? = None
+  let mut kb_link_idx : Int32? = None
 
   if is_focused && link_indices.length() > 0 {
     let mut cur = ctx.memory().get_int_or_default(id, 0, tag="rich_text_kb")

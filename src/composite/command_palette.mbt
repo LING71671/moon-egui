@@ -13,33 +13,35 @@
 // limitations under the License.
 
 ///|
+#derive(Eq, Debug)
 pub struct CommandItem {
   id : String
   title : String
   category : String
   shortcut : String
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn CommandItem::new(
   id : String,
   title : String,
-  category? : String = "",
-  shortcut? : String = "",
+  category~ : String = "",
+  shortcut~ : String = "",
 ) -> CommandItem {
   { id, title, category, shortcut, }
 }
 
 ///|
+#derive(Eq, Debug)
 pub struct CommandPaletteResponse {
   open : Bool
   selected_id : String?
   query : String
-  selected_index : Int
-} derive(Eq, Debug)
+  selected_index : Int32
+}
 
 ///|
-fn char_code_to_lower(code : Int) -> Int {
+fn char_code_to_lower(code : Int32) -> Int32 {
   if code >= 65 && code <= 90 {
     code + 32
   } else {
@@ -83,8 +85,8 @@ pub fn command_palette(
   open : Bool,
   query : String,
   commands : Array[CommandItem],
-  selected_index? : Int = 0,
-  viewport_size? : @math.Vec2 = @math.Vec2::zero(),
+  selected_index~ : Int32 = 0,
+  viewport_size~ : @math.Vec2 = @math.Vec2::zero(),
 ) -> CommandPaletteResponse {
   if !open {
     return { open: false, selected_id: None, query, selected_index, }

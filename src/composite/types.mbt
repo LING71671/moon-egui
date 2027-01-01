@@ -52,36 +52,36 @@ pub type Event = @core.Event
 pub type Memory = @core.Memory
 
 ///|
-pub fn string_slice(s : String, start : Int, end : Int) -> String {
+pub fn string_slice(s : String, start : Int32, end : Int32) -> String {
   @core.string_slice(s, start, end)
 }
 
 ///|
-pub fn prev_char_boundary(text : String, pos : Int) -> Int {
+pub fn prev_char_boundary(text : String, pos : Int32) -> Int32 {
   @core.prev_char_boundary(text, pos)
 }
 
 ///|
-pub fn next_char_boundary(text : String, pos : Int) -> Int {
+pub fn next_char_boundary(text : String, pos : Int32) -> Int32 {
   @core.next_char_boundary(text, pos)
 }
 
 ///|
-pub fn delete_prev_char(text : String, pos : Int) -> (String, Int) {
+pub fn delete_prev_char(text : String, pos : Int32) -> (String, Int32) {
   @core.delete_prev_char(text, pos)
 }
 
 ///|
-pub fn delete_next_char(text : String, pos : Int) -> String {
+pub fn delete_next_char(text : String, pos : Int32) -> String {
   @core.delete_next_char(text, pos)
 }
 
 ///|
-pub fn is_cjk_char(code : Int) -> Bool {
+pub fn is_cjk_char(code : Int32) -> Bool {
   @core.is_cjk_char(code)
 }
 
 ///|
-pub fn is_cjk_closing_punct(code : Int) -> Bool {
+pub fn is_cjk_closing_punct(code : Int32) -> Bool {
   @core.is_cjk_closing_punct(code)
 }

@@ -17,6 +17,7 @@
 /// flat-data divide-by-zero protection, gradient area fill, and interactive hover point snapping.
 
 ///|
+#derive(Eq, Debug)
 pub struct Sparkline {
   id_salt : String
   values : Array[Double]
@@ -24,7 +25,7 @@ pub struct Sparkline {
   color : @color.Color
   fill : Bool
   show_hover : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn Sparkline::new(id_salt : String, values : Array[Double]) -> Sparkline {
@@ -59,7 +60,7 @@ pub fn Sparkline::show_hover(self : Sparkline, show_hover : Bool) -> Sparkline {
 }
 
 ///|
-pub fn Sparkline::show(self : Sparkline, ctx : UIContext) -> (Int?, Response) {
+pub fn Sparkline::show(self : Sparkline, ctx : UIContext) -> (Int32?, Response) {
   sparkline(
     ctx,
     self.id_salt,
@@ -76,11 +77,11 @@ pub fn sparkline(
   ctx : UIContext,
   id_salt : String,
   values : Array[Double],
-  size? : @math.Vec2 = @math.Vec2::new(120.0, 36.0),
-  color? : @color.Color = @color.Color::accent_primary(),
-  fill? : Bool = true,
-  show_hover? : Bool = true,
-) -> (Int?, Response) {
+  size~ : @math.Vec2 = @math.Vec2::new(120.0, 36.0),
+  color~ : @color.Color = @color.Color::accent_primary(),
+  fill~ : Bool = true,
+  show_hover~ : Bool = true,
+) -> (Int32?, Response) {
   ctx.push_id(id_salt)
   let (_id, rect, resp) = ctx.allocate_space(size)
   ctx.pop_id()
@@ -170,7 +171,7 @@ pub fn sparkline(
   }
 
   // 6. Interactive Hover Guideline & Data Dot Snapping
-  let mut hovered_idx : Int? = None
+  let mut hovered_idx : Int32? = None
 
   if show_hover && ctx.is_hovered(rect) {
     // The chart answers the pointer with a snapped readout, so say so.

@@ -14,6 +14,7 @@
 
 ///|
 /// Component style descriptor for scientific plotting and charts.
+#derive(Eq, Debug)
 pub struct PlotStyle {
   default_w : Double
   default_h : Double
@@ -24,7 +25,7 @@ pub struct PlotStyle {
   bar_chart_default_w : Double
   bar_chart_default_h : Double
   bar_chart_gap : Double
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn PlotStyle::default() -> PlotStyle {
@@ -43,10 +44,11 @@ pub fn PlotStyle::default() -> PlotStyle {
 
 ///|
 /// Single 2D data coordinate point for immediate-mode plotting.
+#derive(Eq, Debug)
 pub struct PlotPoint {
   x : Double
   y : Double
-} derive(Eq, Debug)
+}
 
 ///|
 /// Construct a 2D data point.
@@ -56,27 +58,29 @@ pub fn PlotPoint::new(x : Double, y : Double) -> PlotPoint {
 
 ///|
 /// Representation style for a plotted data series.
+#derive(Eq, Debug)
 pub enum PlotSeriesKind {
   Line
   Scatter
   Area
-} derive(Eq, Debug)
+}
 
 ///|
 /// Named series of data points rendered on a coordinate canvas.
+#derive(Eq, Debug)
 pub struct PlotSeries {
   name : String
   points : Array[PlotPoint]
   color : @color.Color
   kind : PlotSeriesKind
-} derive(Eq, Debug)
+}
 
 ///|
 /// Construct a connected line series.
 pub fn PlotSeries::line(
   name : String,
   points : Array[PlotPoint],
-  color? : @color.Color = @color.Color::accent_primary(),
+  color~ : @color.Color = @color.Color::accent_primary(),
 ) -> PlotSeries {
   { name, points, color, kind: Line, }
 }
@@ -86,7 +90,7 @@ pub fn PlotSeries::line(
 pub fn PlotSeries::scatter(
   name : String,
   points : Array[PlotPoint],
-  color? : @color.Color = @color.Color::accent_hover(),
+  color~ : @color.Color = @color.Color::accent_hover(),
 ) -> PlotSeries {
   { name, points, color, kind: Scatter, }
 }
@@ -96,7 +100,7 @@ pub fn PlotSeries::scatter(
 pub fn PlotSeries::area(
   name : String,
   points : Array[PlotPoint],
-  color? : @color.Color = @color.Color::accent_primary(),
+  color~ : @color.Color = @color.Color::accent_primary(),
 ) -> PlotSeries {
   { name, points, color, kind: Area, }
 }
@@ -195,9 +199,9 @@ pub fn plot(
   id_salt : String,
   series : Array[PlotSeries],
   size? : @math.Vec2,
-  show_grid? : Bool = true,
-  show_crosshair? : Bool = true,
-  show_legend? : Bool = true,
+  show_grid~ : Bool = true,
+  show_crosshair~ : Bool = true,
+  show_legend~ : Bool = true,
 ) -> (@math.Vec2?, Response) {
   let scale = ctx.style.scale
   let p_style = PlotStyle::default()
@@ -548,7 +552,7 @@ pub fn BarChart::bar_color(
 
 ///|
 /// Render the bar chart into the provided UIContext.
-pub fn BarChart::show(self : BarChart, ctx : UIContext) -> (Int?, Response) {
+pub fn BarChart::show(self : BarChart, ctx : UIContext) -> (Int32?, Response) {
   match self.size {
     Some(s) =>
       bar_chart(
@@ -579,8 +583,8 @@ pub fn bar_chart(
   labels : Array[String],
   values : Array[Double],
   size? : @math.Vec2,
-  bar_color? : @color.Color = @color.Color::accent_primary(),
-) -> (Int?, Response) {
+  bar_color~ : @color.Color = @color.Color::accent_primary(),
+) -> (Int32?, Response) {
   let scale = ctx.style.scale
   let p_style = PlotStyle::default()
   let default_w = p_style.bar_chart_default_w * scale
@@ -670,7 +674,7 @@ pub fn bar_chart(
     4.0 * scale
   }
 
-  let mut hovered_idx : Int? = None
+  let mut hovered_idx : Int32? = None
 
   for i = 0; i < count; i = i + 1 {
     let val = values[i]

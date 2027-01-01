@@ -14,7 +14,7 @@
 
 ///|
 /// Convert HSV color components (h in [0, 360], s in [0, 1], v in [0, 1]) to standard RGB.
-pub fn hsv_to_rgb(h : Double, s : Double, v : Double) -> (Int, Int, Int) {
+pub fn hsv_to_rgb(h : Double, s : Double, v : Double) -> (Int32, Int32, Int32) {
   let h_clamped = (h % 360.0 + 360.0) % 360.0
   let s_clamped = if s < 0.0 { 0.0 } else if s > 1.0 { 1.0 } else { s }
   let v_clamped = if v < 0.0 { 0.0 } else if v > 1.0 { 1.0 } else { v }
@@ -46,7 +46,7 @@ pub fn hsv_to_rgb(h : Double, s : Double, v : Double) -> (Int, Int, Int) {
 
 ///|
 /// Convert RGB integer components (0..255) to HSV color representation.
-pub fn rgb_to_hsv(r : Int, g : Int, b : Int) -> (Double, Double, Double) {
+pub fn rgb_to_hsv(r : Int32, g : Int32, b : Int32) -> (Double, Double, Double) {
   let rf = r.to_double() / 255.0
   let gf = g.to_double() / 255.0
   let bf = b.to_double() / 255.0
@@ -97,7 +97,7 @@ pub fn rgb_to_hsv(r : Int, g : Int, b : Int) -> (Double, Double, Double) {
 }
 
 ///|
-fn hex_byte(val : Int) -> String {
+fn hex_byte(val : Int32) -> String {
   let hex_digits = "0123456789ABCDEF"
   let hi = (val >> 4) & 0xF
   let lo = val & 0xF
@@ -113,7 +113,7 @@ pub fn color_picker(
   ctx : UIContext,
   id_salt : String,
   color : @color.Color,
-  show_alpha? : Bool = true,
+  show_alpha~ : Bool = true,
 ) -> (@color.Color, Response) {
   let scale = ctx.style.scale
   let width = 180.0 * scale
@@ -425,7 +425,7 @@ pub fn color_picker_button(
   ctx : UIContext,
   id_salt : String,
   color : @color.Color,
-  show_alpha? : Bool = true,
+  show_alpha~ : Bool = true,
 ) -> (@color.Color, Response) {
   let scale = ctx.style.scale
   let font_sz = ctx.style.font_small * scale

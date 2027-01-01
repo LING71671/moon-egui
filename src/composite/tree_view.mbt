@@ -13,19 +13,20 @@
 // limitations under the License.
 
 ///|
+#derive(Eq, Debug)
 pub struct TreeNode {
   id : String
   label : String
   icon : String
   children : Array[TreeNode]
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn TreeNode::new(
   id : String,
   label : String,
-  children? : Array[TreeNode] = [],
-  icon? : String = "",
+  children~ : Array[TreeNode] = [],
+  icon~ : String = "",
 ) -> TreeNode {
   { id, label, icon, children, }
 }
@@ -34,7 +35,7 @@ pub fn TreeNode::new(
 pub fn TreeNode::leaf(
   id : String,
   label : String,
-  icon? : String = "",
+  icon~ : String = "",
 ) -> TreeNode {
   { id, label, icon, children: [], }
 }
@@ -45,18 +46,19 @@ pub fn TreeNode::is_leaf(self : TreeNode) -> Bool {
 }
 
 ///|
+#derive(Eq, Debug)
 pub struct TreeViewResponse {
   selected_id : String?
   expanded_ids : Array[String]
   clicked_id : String?
   toggled_id : String?
   response : Response
-} derive(Eq, Debug)
+}
 
 ///|
 priv struct FlatTreeNode {
   node : TreeNode
-  depth : Int
+  depth : Int32
   is_expanded : Bool
   has_children : Bool
   parent_id : String?
@@ -66,7 +68,7 @@ priv struct FlatTreeNode {
 fn flatten_tree_nodes(
   nodes : Array[TreeNode],
   expanded_ids : Array[String],
-  depth : Int,
+  depth : Int32,
   parent_id : String?,
   out : Array[FlatTreeNode],
 ) -> Unit {
@@ -94,10 +96,10 @@ pub fn tree_view(
   ctx : UIContext,
   id_salt : String,
   nodes : Array[TreeNode],
-  selected_id? : String? = None,
-  expanded_ids? : Array[String] = [],
-  indent_step? : Double = 16.0,
-  item_height? : Double = 0.0,
+  selected_id~ : String? = None,
+  expanded_ids~ : Array[String] = [],
+  indent_step~ : Double = 16.0,
+  item_height~ : Double = 0.0,
   size? : @math.Vec2,
 ) -> TreeViewResponse {
   let scale = ctx.style.scale
