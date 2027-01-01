@@ -1,11 +1,12 @@
 ///|
+#derive(Eq, Debug)
 pub enum DrawCmd {
   Rect(@math.Rect, @color.Color, Double)
   RectStroke(@math.Rect, @color.Color, Double, Double)
   Circle(@math.Vec2, Double, @color.Color)
   CircleStroke(@math.Vec2, Double, @color.Color, Double)
   Line(@math.Vec2, @math.Vec2, @color.Color, Double)
-  Text(@math.Vec2, String, Double, @color.Color, String, Int)
+  Text(@math.Vec2, String, Double, @color.Color, String, Int32)
   Clip(@math.Rect)
   ResetClip
   LinearGradient(
@@ -14,7 +15,7 @@ pub enum DrawCmd {
     @math.Vec2,
     @color.Color,
     @color.Color,
-    Double
+    Double,
   )
   BezierCurve(
     @math.Vec2,
@@ -22,14 +23,15 @@ pub enum DrawCmd {
     @math.Vec2,
     @math.Vec2,
     @color.Color,
-    Double
+    Double,
   )
-} derive(Eq, Debug)
+}
 
 ///|
+#derive(Eq, Debug)
 pub struct DrawList {
   commands : Array[DrawCmd]
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn DrawList::new() -> DrawList {
@@ -42,7 +44,7 @@ pub fn DrawList::clear(self : DrawList) -> Unit {
 }
 
 ///|
-pub fn DrawList::len(self : DrawList) -> Int {
+pub fn DrawList::len(self : DrawList) -> Int32 {
   self.commands.length()
 }
 
@@ -123,8 +125,8 @@ pub fn DrawList::add_text(
   text : String,
   font_size : Double,
   color : @color.Color,
-  font_family? : String = "",
-  font_weight? : Int = 500,
+  font_family~ : String = "",
+  font_weight~ : Int32 = 500,
 ) -> Unit {
   self.commands.push(
     DrawCmd::Text(pos, text, font_size, color, font_family, font_weight),
@@ -182,7 +184,7 @@ pub fn DrawList::append(self : DrawList, other : DrawList) -> Unit {
 }
 
 ///|
-pub fn DrawList::get_command(self : DrawList, index : Int) -> DrawCmd? {
+pub fn DrawList::get_command(self : DrawList, index : Int32) -> DrawCmd? {
   if index >= 0 && index < self.commands.length() {
     Some(self.commands[index])
   } else {

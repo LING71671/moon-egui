@@ -15,6 +15,7 @@
 ///|
 /// A single 2D vertex holding spatial coordinates, UV texture coordinates,
 /// and normalized RGBA color channels for hardware-accelerated GPU rasterization.
+#derive(Eq, Debug, Default)
 pub struct Vertex {
   x : Double
   y : Double
@@ -24,15 +25,15 @@ pub struct Vertex {
   g : Double
   b : Double
   a : Double
-} derive(Eq, Debug, Default)
+}
 
 ///|
 pub fn Vertex::new(
   x : Double,
   y : Double,
-  u? : Double = 0.0,
-  v? : Double = 0.0,
-  color? : @color.Color = @color.Color::white(),
+  u~ : Double = 0.0,
+  v~ : Double = 0.0,
+  color~ : @color.Color = @color.Color::white(),
 ) -> Vertex {
   {
     x,
@@ -48,10 +49,11 @@ pub fn Vertex::new(
 
 ///|
 /// Contiguous 2D triangle mesh holding vertex and index buffers for batched WebGL/GPU rendering.
+#derive(Eq, Debug)
 pub struct Mesh {
   vertices : Array[Vertex]
-  indices : Array[Int]
-} derive(Eq, Debug)
+  indices : Array[Int32]
+}
 
 ///|
 pub fn Mesh::new() -> Mesh {
@@ -65,24 +67,29 @@ pub fn Mesh::clear(self : Mesh) -> Unit {
 }
 
 ///|
-pub fn Mesh::vertex_count(self : Mesh) -> Int {
+pub fn Mesh::vertex_count(self : Mesh) -> Int32 {
   self.vertices.length()
 }
 
 ///|
-pub fn Mesh::index_count(self : Mesh) -> Int {
+pub fn Mesh::index_count(self : Mesh) -> Int32 {
   self.indices.length()
 }
 
 ///|
-pub fn Mesh::add_vertex(self : Mesh, v : Vertex) -> Int {
+pub fn Mesh::add_vertex(self : Mesh, v : Vertex) -> Int32 {
   let idx = self.vertices.length()
   self.vertices.push(v)
   idx
 }
 
 ///|
-pub fn Mesh::add_triangle(self : Mesh, i0 : Int, i1 : Int, i2 : Int) -> Unit {
+pub fn Mesh::add_triangle(
+  self : Mesh,
+  i0 : Int32,
+  i1 : Int32,
+  i2 : Int32,
+) -> Unit {
   self.indices.push(i0)
   self.indices.push(i1)
   self.indices.push(i2)
@@ -92,10 +99,10 @@ pub fn Mesh::add_triangle(self : Mesh, i0 : Int, i1 : Int, i2 : Int) -> Unit {
 /// Appends a quad defined by 4 vertex indices (i0: top-left, i1: top-right, i2: bottom-right, i3: bottom-left).
 pub fn Mesh::add_quad(
   self : Mesh,
-  i0 : Int,
-  i1 : Int,
-  i2 : Int,
-  i3 : Int,
+  i0 : Int32,
+  i1 : Int32,
+  i2 : Int32,
+  i3 : Int32,
 ) -> Unit {
   self.add_triangle(i0, i1, i2)
   self.add_triangle(i0, i2, i3)
@@ -162,7 +169,7 @@ pub fn Mesh::tessellate_rect(
       (rect.x + r_clamped, rect.y + r_clamped, @math.pi * 1.5), // Top-Left (3pi/2 to 2pi)
     ]
 
-    let perimeter_indices : Array[Int] = []
+    let perimeter_indices : Array[Int32] = []
 
     for c in corner_centers {
       let (cx, cy, base_angle) = c
@@ -199,7 +206,7 @@ pub fn Mesh::tessellate_rect_stroke(
   rect : @math.Rect,
   color : @color.Color,
   stroke_width : Double,
-  corner_radius? : Double = 0.0,
+  corner_radius~ : Double = 0.0,
 ) -> Unit {
   let _ = corner_radius
   if stroke_width <= 0.0 || rect.w <= 0.0 || rect.h <= 0.0 {
@@ -245,7 +252,7 @@ pub fn Mesh::tessellate_circle(
   center : @math.Vec2,
   radius : Double,
   color : @color.Color,
-  segments? : Int = 32,
+  segments~ : Int32 = 32,
 ) -> Unit {
   if radius <= 0.0 || segments < 3 {
     return

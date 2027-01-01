@@ -58,11 +58,12 @@ fn escape_xml(s : String) -> String {
 
 ///|
 /// SvgExporter converts a DrawList into compliant standalone SVG XML markup.
+#derive(Eq, Debug)
 pub struct SvgExporter {
   width : Double
   height : Double
   background : @color.Color?
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn SvgExporter::new(
