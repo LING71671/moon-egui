@@ -16,9 +16,9 @@
 /// Frame payload for the standalone minesweeper page (`minesweeper.html`).
 pub struct MinesFrame {
   draw_list : @draw.DrawList
-  revealed : Int
-  flagged : Int
-  hits : Int
+  revealed : Int32
+  flagged : Int32
+  hits : Int32
   pending : Bool
   flag_mode : Bool
   /// Hand tool: the left button drags the camera instead of digging. Read back
@@ -26,8 +26,8 @@ pub struct MinesFrame {
   pan_mode : Bool
   cursor : String
   /// Tile under the pointer, so the host can print the cursor coordinate.
-  tile_x : Int
-  tile_y : Int
+  tile_x : Int32
+  tile_y : Int32
   /// Current tile size in pixels - drives the host's zoom readout.
   cell : Double
   /// The window of the domain currently on screen. The board is 655 million
@@ -35,11 +35,11 @@ pub struct MinesFrame {
   /// board stays readable at, so the overview map and the coverage figure are
   /// the only way a player can see how little of the field is in front of
   /// them - without them, "100 million" and "1 million" look identical.
-  domain_size : Int
-  view_x : Int
-  view_y : Int
-  view_cols : Int
-  view_rows : Int
+  domain_size : Int32
+  view_x : Int32
+  view_y : Int32
+  view_cols : Int32
+  view_rows : Int32
   navigate_url : String
 }
 
@@ -152,7 +152,7 @@ let mines_st : MinesState = {
 let mines_ctx : @core.UIContext = @core.UIContext::new()
 
 ///|
-fn mines_number_color(n : Int) -> @color.Color {
+fn mines_number_color(n : Int32) -> @color.Color {
   if n == 1 {
     @color.Color::accent_primary()
   } else if n == 2 {
@@ -233,7 +233,7 @@ pub fn mines_step(
   pan_dx : Double,
   pan_dy : Double,
   zoom_delta : Double,
-  action_switch : Int,
+  action_switch : Int32,
   vp_w : Double,
   vp_h : Double,
 ) -> MinesFrame {

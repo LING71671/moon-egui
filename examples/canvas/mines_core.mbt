@@ -48,7 +48,7 @@ fn mine_mix64(z64 : UInt64) -> UInt64 {
 }
 
 ///|
-fn mine_cell_hash(x : Int, y : Int, seed : UInt64) -> UInt64 {
+fn mine_cell_hash(x : Int32, y : Int32, seed : UInt64) -> UInt64 {
   let hx = x.to_uint64() * 0x9E3779B97F4A7C15UL
   let hy = y.to_uint64() * 0xC2B2AE3D27D4EB4FUL
   mine_mix64(mine_mix64(hx ^ seed) + hy)
@@ -72,14 +72,14 @@ struct MineChunk {
 struct MineWorld {
   seed : UInt64
   chunks : Map[UInt64, MineChunk]
-  mut queue : Array[(Int, Int)]
-  mut queue_head : Int
-  mut revealed_count : Int
-  mut flagged_count : Int
-  mut hits : Int
+  mut queue : Array[(Int32, Int32)]
+  mut queue_head : Int32
+  mut revealed_count : Int32
+  mut flagged_count : Int32
+  mut hits : Int32
   /// The first reveal of a session. The 5x5 area around it is mine-free, so
   /// nobody's very first dig can hit anything.
-  mut safe_origin : (Int, Int)?
+  mut safe_origin : (Int32, Int32)?
 }
 
 ///|
@@ -99,7 +99,7 @@ fn MineWorld::new(seed : UInt64) -> MineWorld {
 }
 
 ///|
-fn MineWorld::chunk(self : MineWorld, x : Int, y : Int) -> MineChunk {
+fn MineWorld::chunk(self : MineWorld, x : Int32, y : Int32) -> MineChunk {
   // The key must carry the FULL x and enough y: the previous formulation
   // (x's high half | y's low half) dropped x's low 32 bits entirely, so
   // every positive x shared one key per y and revealed/flagged state
@@ -120,7 +120,7 @@ fn MineWorld::chunk(self : MineWorld, x : Int, y : Int) -> MineChunk {
 /// Is the tile at world coordinates (x, y) a mine? Pure with respect to the
 /// world state (seed + first-reveal safe zone). Mines only exist inside the
 /// domain, and never within the 5x5 area around the session's first reveal.
-fn MineWorld::is_mine(self : MineWorld, x : Int, y : Int) -> Bool {
+fn MineWorld::is_mine(self : MineWorld, x : Int32, y : Int32) -> Bool {
   if x < 0 || y < 0 || x >= DOMAIN_SIZE || y >= DOMAIN_SIZE {
     return false
   }
@@ -137,7 +137,7 @@ fn MineWorld::is_mine(self : MineWorld, x : Int, y : Int) -> Bool {
 
 ///|
 /// Number of mines in the 3x3 neighborhood of (x, y).
-fn MineWorld::adjacent(self : MineWorld, x : Int, y : Int) -> Int {
+fn MineWorld::adjacent(self : MineWorld, x : Int32, y : Int32) -> Int32 {
   let mut n = 0
   for dy = -1; dy <= 1; dy = dy + 1 {
     for dx = -1; dx <= 1; dx = dx + 1 {
@@ -150,7 +150,7 @@ fn MineWorld::adjacent(self : MineWorld, x : Int, y : Int) -> Int {
 }
 
 ///|
-fn MineWorld::is_revealed(self : MineWorld, x : Int, y : Int) -> Bool {
+fn MineWorld::is_revealed(self : MineWorld, x : Int32, y : Int32) -> Bool {
   let c = self.chunk(x, y)
   let word = y & 63
   let bit = x & 63
@@ -158,7 +158,7 @@ fn MineWorld::is_revealed(self : MineWorld, x : Int, y : Int) -> Bool {
 }
 
 ///|
-fn MineWorld::set_revealed(self : MineWorld, x : Int, y : Int) -> Unit {
+fn MineWorld::set_revealed(self : MineWorld, x : Int32, y : Int32) -> Unit {
   let c = self.chunk(x, y)
   let word = y & 63
   let bit = x & 63
@@ -166,7 +166,7 @@ fn MineWorld::set_revealed(self : MineWorld, x : Int, y : Int) -> Unit {
 }
 
 ///|
-fn MineWorld::is_flagged(self : MineWorld, x : Int, y : Int) -> Bool {
+fn MineWorld::is_flagged(self : MineWorld, x : Int32, y : Int32) -> Bool {
   let c = self.chunk(x, y)
   let word = y & 63
   let bit = x & 63
@@ -176,8 +176,8 @@ fn MineWorld::is_flagged(self : MineWorld, x : Int, y : Int) -> Bool {
 ///|
 fn MineWorld::set_flagged(
   self : MineWorld,
-  x : Int,
-  y : Int,
+  x : Int32,
+  y : Int32,
   value : Bool,
 ) -> Unit {
   let c = self.chunk(x, y)
@@ -195,7 +195,7 @@ fn MineWorld::set_flagged(
 /// reveal that `pump` then drains frame by frame.
 /// Revealing a mine marks the tile and counts a hit - the world never ends.
 /// This is a shared digging field, not a lose state.
-fn MineWorld::reveal(self : MineWorld, x : Int, y : Int) -> Unit {
+fn MineWorld::reveal(self : MineWorld, x : Int32, y : Int32) -> Unit {
   if self.is_flagged(x, y) || self.is_revealed(x, y) {
     return
   }
@@ -226,7 +226,7 @@ fn MineWorld::reveal(self : MineWorld, x : Int, y : Int) -> Unit {
 /// pour into the infinite mine-free void and never terminate. Tiles outside
 /// the domain can still be revealed individually, just never through a
 /// cascade.
-fn MineWorld::enqueue(self : MineWorld, x : Int, y : Int) -> Unit {
+fn MineWorld::enqueue(self : MineWorld, x : Int32, y : Int32) -> Unit {
   if x >= 0 &&
     y >= 0 &&
     x < DOMAIN_SIZE &&
@@ -241,13 +241,13 @@ fn MineWorld::enqueue(self : MineWorld, x : Int, y : Int) -> Unit {
 /// Drain up to `budget` tiles from the cascade queue. Returns the number of
 /// tiles revealed in this call - the caller pumps once per frame, which turns
 /// a million-tile flood into an animated ripple instead of a freeze.
-fn MineWorld::pump(self : MineWorld, budget : Int) -> Int {
+fn MineWorld::pump(self : MineWorld, budget : Int32) -> Int32 {
   let mut processed = 0
   while processed < budget && self.queue_head < self.queue.length() {
     let (x, y) = self.queue[self.queue_head]
     self.queue_head = self.queue_head + 1
     if self.queue_head > 8192 && self.queue_head * 2 > self.queue.length() {
-      let rest : Array[(Int, Int)] = []
+      let rest : Array[(Int32, Int32)] = []
       for i = self.queue_head; i < self.queue.length(); i = i + 1 {
         rest.push(self.queue[i])
       }
@@ -276,7 +276,7 @@ fn MineWorld::pump(self : MineWorld, budget : Int) -> Int {
 
 ///|
 /// Right-click a tile: toggles the flag. Revealed tiles never take flags.
-fn MineWorld::toggle_flag(self : MineWorld, x : Int, y : Int) -> Unit {
+fn MineWorld::toggle_flag(self : MineWorld, x : Int32, y : Int32) -> Unit {
   if self.is_revealed(x, y) {
     return
   }
@@ -290,17 +290,17 @@ fn MineWorld::toggle_flag(self : MineWorld, x : Int, y : Int) -> Unit {
 }
 
 ///|
-fn MineWorld::hits(self : MineWorld) -> Int {
+fn MineWorld::hits(self : MineWorld) -> Int32 {
   self.hits
 }
 
 ///|
-fn MineWorld::revealed_count(self : MineWorld) -> Int {
+fn MineWorld::revealed_count(self : MineWorld) -> Int32 {
   self.revealed_count
 }
 
 ///|
-fn MineWorld::flagged_count(self : MineWorld) -> Int {
+fn MineWorld::flagged_count(self : MineWorld) -> Int32 {
   self.flagged_count
 }
 
@@ -312,7 +312,7 @@ fn MineWorld::flagged_count(self : MineWorld) -> Int {
 /// zoom the board stays legible at, so "100 million mines" and "1 million
 /// mines" render identically. Anything that makes the scale visible - the
 /// overview map and the coverage figure - reads from here.
-pub fn mines_domain_tiles() -> Int {
+pub fn mines_domain_tiles() -> Int32 {
   DOMAIN_SIZE * DOMAIN_SIZE
 }
 
@@ -336,7 +336,7 @@ fn MineWorld::is_cascade_pending(self : MineWorld) -> Bool {
 ///|
 /// Raw hash classification without world state - the calibration tool and
 /// the sampling test both count through this.
-pub fn mines_is_mine_raw(x : Int, y : Int) -> Bool {
+pub fn mines_is_mine_raw(x : Int32, y : Int32) -> Bool {
   x >= 0 &&
   y >= 0 &&
   x < DOMAIN_SIZE &&
@@ -346,7 +346,7 @@ pub fn mines_is_mine_raw(x : Int, y : Int) -> Bool {
 
 ///|
 /// Count mines over the whole domain for a given threshold (calibration).
-pub fn mines_count_for_threshold(threshold : UInt64) -> Int {
+pub fn mines_count_for_threshold(threshold : UInt64) -> Int32 {
   let mut n = 0
   for y = 0; y < DOMAIN_SIZE; y = y + 1 {
     for x = 0; x < DOMAIN_SIZE; x = x + 1 {
@@ -361,7 +361,7 @@ pub fn mines_count_for_threshold(threshold : UInt64) -> Int {
 ///|
 /// Binary-search the smallest threshold whose domain holds at least
 /// `target` mines. Runs once at development time (cmd/mines_calibrate).
-pub fn mines_calibrate_threshold(target : Int) -> UInt64 {
+pub fn mines_calibrate_threshold(target : Int32) -> UInt64 {
   let mut lo = 1UL
   let mut hi = 0xFFFFFFFFUL
   // invariant: count(hi) >= target, count(lo) < target

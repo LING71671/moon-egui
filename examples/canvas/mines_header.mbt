@@ -204,8 +204,8 @@ fn render_mines_footer_bar(
   mouse_x : Double,
   mouse_y : Double,
   mouse_down : Bool,
-  view_cols : Int,
-  view_rows : Int,
+  view_cols : Int32,
+  view_rows : Int32,
 ) -> Unit {
   let scale = ctx.style.scale
   let painter = ctx.painter()
