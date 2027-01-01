@@ -715,6 +715,9 @@
     }
 
     @media (max-width: 840px) {
+      .gallery-hero-inner { flex-direction: column; align-items: stretch; }
+      .segmented-control { max-width: 100%; }
+      .seg-btn { flex: 1; justify-content: center; padding-inline: 0.5em; }
       .gallery-grid { grid-template-columns: 1fr; }
       .sidebar-card { position: static; max-height: 420px; }
       .workbench-window { position: static; }

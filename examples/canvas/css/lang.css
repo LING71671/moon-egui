@@ -103,9 +103,24 @@ html.i18n-swapping [data-i18n-html] {
 }
 
 @media (max-width: 880px) {
-  .nav-menu { gap: 14px; }
+  .nav-inner { flex-wrap: wrap; height: auto; }
+  .nav-menu {
+    order: 1;
+    flex-basis: 100%;
+    min-width: 0;
+    gap: 14px;
+    padding-block: 0.25em;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .nav-menu .nav-link.active::after { bottom: 0; }
   .nav-actions { gap: 8px; }
   .lang-switch button { min-width: 40px; }
+}
+
+@media (max-width: 32rem) {
+  /* The menu already includes the same link to the canvas. */
+  .nav-actions .nav-cta, .nav-inner .brand-tag { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
