@@ -28,10 +28,19 @@ jobs:
         run: |
           moon fmt --check
 
-      - name: Run Test Suite
+      - name: Check, build and test supported targets
         run: |
-          moon test
+          for target in wasm wasm-gc js; do
+            moon check --target "$target"
+            moon build --target "$target"
+            moon test --target "$target"
+          done
 
-      - name: Build All Packages
-        run: |
-          moon build --target wasm
+      - name: Run headless example
+        run: moon run cmd/main
+
+      - name: Build canvas examples
+        run: sh scripts/build_demo.sh
+
+      - name: Verify canvas output and keyboard input
+        run: node scripts/test_demo.mjs
