@@ -18,9 +18,9 @@ pub struct FrameOutput {
   cam_x : Double
   cam_y : Double
   zoom : Double
-  grid_dim : Int
-  visible_cells : Int
-  selected_id : Int
+  grid_dim : Int32
+  visible_cells : Int32
+  selected_id : Int32
   show_studio : Bool
   is_vector : Bool
   /// Cursor icon the engine wants while the pointer sits where it does, so the
@@ -42,13 +42,13 @@ pub fn step(
   pan_dx : Double,
   pan_dy : Double,
   zoom_delta : Double,
-  switch_mode : Int,
+  switch_mode : Int32,
   vp_w : Double,
   vp_h : Double,
   text_input : String,
   keys_pressed : Array[String],
   keys_released : Array[String],
-  mod_flags : Int,
+  mod_flags : Int32,
 ) -> FrameOutput {
   state.frame_tick = state.frame_tick + 1.0
 
@@ -165,6 +165,7 @@ pub fn step(
 }
 
 ///|
+#cfg(not(target="js"))
 fn main {
   let frame = step(
     580.0,
@@ -181,25 +182,6 @@ fn main {
     [],
     0,
   )
-  // keep mines_step reachable so the JS build emits it for minesweeper.html
-  let _ = mines_step(0.0, 0.0, false, false, 0.0, 0.0, 0.0, -1, 920.0, 540.0)
-  let _ = gallery_step(
-    "knob",
-    0.0,
-    0.0,
-    false,
-    0.0,
-    800.0,
-    600.0,
-    "",
-    [],
-    [],
-    0,
-  )
-  let _ = get_gallery_status()
-  let _ = get_gallery_cursor()
-  let _ = studio_step(1200.0, 800.0, 0.0, 0.0, false, 0.0, "", [], [], 0)
-  let _ = get_studio_cursor()
   println(
     "Benchmark initialized, total commands: \{frame.draw_list.len()}, zoom: \{frame.zoom}",
   )

@@ -49,14 +49,14 @@ fn host_raw_input(
   text_input : String,
   keys_pressed : Array[String],
   keys_released : Array[String],
-  mod_flags : Int,
-  scroll_dy? : Double = 0.0,
-  mouse_secondary_down? : Bool = false,
+  mod_flags : Int32,
+  scroll_dy~ : Double = 0.0,
+  mouse_secondary_down~ : Bool = false,
 ) -> @core.RawInput {
-  // mod_flags: bit 0 shift, bit 1 ctrl, bit 2 alt, bit 3 meta
+  // All canvas hosts send Ctrl, Shift, Alt, Meta in bits 0 through 3.
   let mods = @core.Modifiers::new(
-    (mod_flags & 2) != 0,
     (mod_flags & 1) != 0,
+    (mod_flags & 2) != 0,
     (mod_flags & 4) != 0,
     (mod_flags & 8) != 0,
   )
@@ -95,7 +95,7 @@ fn host_raw_input(
 ///|
 /// Parse a non-negative decimal index. Returns None for anything else, so a
 /// half-typed field never jumps somewhere surprising.
-fn parse_index(text : String) -> Int? {
+fn parse_index(text : String) -> Int32? {
   if text.is_empty() {
     return None
   }
