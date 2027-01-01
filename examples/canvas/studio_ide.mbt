@@ -117,7 +117,7 @@ let code_context_sample : String =
 let code_mod_sample : String =
   #|module "LING71671/moon-egui"
   #|
-  #|version = "0.6.0"
+  #|version = "0.6.1"
   #|
   #|license = "Apache-2.0"
   #|readme = "README.md"
@@ -137,21 +137,21 @@ let code_readme_sample : String =
   #|- 391 automated unit and headless integration tests (100% passing)
   #|
   #|```bash
-  #|moon add LING71671/moon-egui@0.6.0
+  #|moon add LING71671/moon-egui@0.6.1
   #|```
 
 ///|
 pub struct StudioState {
   files : Array[StudioFile]
-  open_tabs : Array[Int]
-  mut active_tab : Int
+  open_tabs : Array[Int32]
+  mut active_tab : Int32
   mut split_h_ratio : Double
   mut split_v_ratio : Double
   terminal_lines : Array[TerminalLine]
-  term_tab : Int
+  term_tab : Int32
   mut cmd_palette_open : Bool
   mut cmd_query : String
-  mut cmd_index : Int
+  mut cmd_index : Int32
   mut tree_expanded : Array[String]
   mut initialized : Bool
 }
@@ -196,20 +196,20 @@ let studio_state : StudioState = {
   split_v_ratio: 0.72,
   terminal_lines: [
     {
-      text: "=== Moon-EGUI Studio (100% Pure Canvas 2D / Wasm-GC) ===",
+      text: "Moon-EGUI Studio · Canvas 2D",
       color: @color.Color::accent_primary(),
     },
     {
-      text: "Zero HTML DOM elements. Full immediate-mode pipeline active.",
+      text: "Sample console output. Commands do not run on your machine.",
       color: @color.Color::text_secondary(),
     },
     {
-      text: "Click files on left to switch, edit code in center, run commands below.",
+      text: "Select a file to edit its in-memory copy.",
       color: @color.Color::text_muted(),
     },
     { text: "$ moon test", color: @color.Color::accent_hover(), },
     {
-      text: "Total tests: 335, passed: 335, failed: 0 (100% passing).",
+      text: "Example output · 391 tests passed on MoonBit 1.0 RC3.",
       color: @color.Color::success(),
     },
   ],
@@ -282,37 +282,17 @@ fn execute_studio_command(state : StudioState, cmd : String) -> Unit {
   })
   if cmd == "moon test" {
     state.terminal_lines.push({
-      text: "Running moon check ...",
-      color: @color.Color::text_muted(),
-    })
-    state.terminal_lines.push({
-      text: "Finished. moon: ran 4 tasks, now up to date",
-      color: @color.Color::text_secondary(),
-    })
-    state.terminal_lines.push({
-      text: "Total tests: 335, passed: 335, failed: 0.",
-      color: @color.Color::success(),
-    })
-    state.terminal_lines.push({
-      text: "✓ All whitebox & integration test suites passed cleanly.",
+      text: "Example output · 391 tests passed on MoonBit 1.0 RC3.",
       color: @color.Color::success(),
     })
   } else if cmd == "moon fmt" {
     state.terminal_lines.push({
-      text: "Running moon fmt ...",
-      color: @color.Color::text_muted(),
-    })
-    state.terminal_lines.push({
-      text: "Finished. Formatted all MoonBit source blocks cleanly.",
+      text: "Example output · Finished. moon: no work to do",
       color: @color.Color::success(),
     })
   } else if cmd == "moon check" {
     state.terminal_lines.push({
-      text: "Running moon check --target wasm-gc ...",
-      color: @color.Color::text_muted(),
-    })
-    state.terminal_lines.push({
-      text: "Finished. 11 tasks checked, 0 type errors, 0 warnings.",
+      text: "Example output · No warnings or errors.",
       color: @color.Color::success(),
     })
   } else if cmd == "clear" {
@@ -368,8 +348,8 @@ pub fn studio_step(
   text_input : String,
   keys_pressed : Array[String],
   keys_released : Array[String],
-  mod_flags : Int,
-  mouse_secondary_down? : Bool = false,
+  mod_flags : Int32,
+  mouse_secondary_down~ : Bool = false,
 ) -> @draw.DrawList {
   // 1. Initialize dark studio theme on first run
   if !studio_state.initialized {
@@ -408,7 +388,7 @@ pub fn studio_step(
   )
 
   let top_bar_h = 36.0 * scale
-  let status_bar_h = 24.0 * scale
+  let status_bar_h = studio_ctx.style.control_h_sm * scale
   let main_h = cur_h - top_bar_h - status_bar_h
 
   // --------------------------------------------------------------------------
@@ -797,31 +777,29 @@ pub fn studio_step(
   let status_y = cur_h - status_bar_h
   painter.add_rect(
     @math.Rect::new(0.0, status_y, cur_w, status_bar_h),
-    @color.Color::hex(0x007ACC),
+    @color.Color::accent_primary(),
     0.0,
   )
 
-  studio_ctx.set_cursor(@math.Vec2::new(12.0 * scale, status_y + 4.0 * scale))
-  studio_ctx.set_available_width(cur_w - 24.0 * scale)
+  let inset = studio_ctx.style.spacing_md * scale
+  studio_ctx.set_cursor(
+    @math.Vec2::new(inset, status_y + studio_ctx.style.spacing_xs * scale),
+  )
+  studio_ctx.set_available_width(cur_w - inset * 2.0)
   studio_ctx.horizontal(fn(stat_row) {
-    let _ = stat_row.label_colored("⎇ main*", @color.Color::white())
-    stat_row.spacer(14.0 * scale)
-    let _ = stat_row.label_colored(
-      "✓ 391 / 391 Tests Passed",
-      @color.Color::white(),
-    )
-    stat_row.spacer(14.0 * scale)
-    let _ = stat_row.label_colored("MoonBit v0.6.0", @color.Color::white())
-    stat_row.spacer(14.0 * scale)
-    let _ = stat_row.label_colored(
-      "WebAssembly (wasm-gc)",
-      @color.Color::white(),
-    )
-    stat_row.spacer(14.0 * scale)
-    let _ = stat_row.label_colored(
-      "60 FPS Immediate Mode Canvas",
-      @color.Color::white(),
-    )
+    let fg = @color.Color::text_inverse()
+    let _ = stat_row.label_colored("moon-egui v0.6.1", fg)
+    stat_row.spacer(inset)
+    let _ = stat_row.label_colored("MoonBit 1.0 RC3", fg)
+    let backend = "JavaScript · Canvas 2D"
+    let backend_width = stat_row.measure_text(
+        backend,
+        stat_row.style.font_normal * scale,
+      ).x
+    if stat_row.cursor().x + inset + backend_width <= cur_w - inset {
+      stat_row.spacer(inset)
+      let _ = stat_row.label_colored(backend, fg)
+    }
   })
 
   // --------------------------------------------------------------------------
