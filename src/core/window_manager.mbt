@@ -14,15 +14,16 @@
 
 ///|
 /// Subsystem managing floating window stacking, dragging, draw batches, and z-ordering.
+#derive(Eq, Debug)
 pub struct WindowManager {
   positions : @hashmap.HashMap[Id, @math.Vec2]
   batches : Array[(Id, @draw.DrawList)]
   drawn : Array[Id]
   focus : Array[Id]
-  mut active_z : Int
-  rects : Array[(@math.Rect, Int)]
-  prev_rects : Array[(@math.Rect, Int)]
-} derive(Eq, Debug)
+  mut active_z : Int32
+  rects : Array[(@math.Rect, Int32)]
+  prev_rects : Array[(@math.Rect, Int32)]
+}
 
 ///|
 pub fn WindowManager::new() -> WindowManager {
@@ -86,7 +87,7 @@ pub fn WindowManager::set_pos(
 }
 
 ///|
-pub fn WindowManager::window_z(self : WindowManager, id : Id) -> Int {
+pub fn WindowManager::window_z(self : WindowManager, id : Id) -> Int32 {
   let mut rank = -1
   for i = 0; i < self.focus.length(); i = i + 1 {
     if self.focus[i] == id {
@@ -145,7 +146,7 @@ pub fn WindowManager::is_occluded(
 pub fn WindowManager::record_rect(
   self : WindowManager,
   rect : @math.Rect,
-  z : Int,
+  z : Int32,
 ) -> Unit {
   self.rects.push((rect, z))
 }
@@ -191,11 +192,11 @@ pub fn WindowManager::prune_stale(self : WindowManager) -> Unit {
 }
 
 ///|
-pub fn WindowManager::active_z(self : WindowManager) -> Int {
+pub fn WindowManager::active_z(self : WindowManager) -> Int32 {
   self.active_z
 }
 
 ///|
-pub fn WindowManager::set_active_z(self : WindowManager, z : Int) -> Unit {
+pub fn WindowManager::set_active_z(self : WindowManager, z : Int32) -> Unit {
   self.active_z = z
 }

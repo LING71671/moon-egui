@@ -14,16 +14,17 @@
 
 ///|
 /// Subsystem managing scissor clipping, foreground overlays, and blocking hit-test rects.
+#derive(Eq, Debug)
 pub struct LayerManager {
   mut draw_list : @draw.DrawList
   fg_draw_list : @draw.DrawList
   mut fg_saved_draw_list : @draw.DrawList
   clip_stack : Array[@math.Rect]
   fg_saved_clip_stack : Array[@math.Rect]
-  mut foreground_depth : Int
+  mut foreground_depth : Int32
   blocking_rects : Array[@math.Rect]
   prev_blocking_rects : Array[@math.Rect]
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn LayerManager::new() -> LayerManager {

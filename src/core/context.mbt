@@ -1,11 +1,13 @@
 ///|
+#derive(Eq, Debug)
 pub enum LayoutDirection {
   TopDown
   LeftToRight
   LeftToRightWrapped
-} derive(Eq, Debug)
+}
 
 ///|
+#derive(Eq, Debug)
 pub struct LayoutScope {
   dir : LayoutDirection
   start_x : Double
@@ -13,11 +15,12 @@ pub struct LayoutScope {
   mut max_cross_size : Double
   mut current_row_h : Double
   wrap_width : Double
-} derive(Eq, Debug)
+}
 
 ///|
 
 ///|
+#derive(Eq, Debug)
 pub struct UIContext {
   input : InputState
   id_stack : IdStack
@@ -30,10 +33,10 @@ pub struct UIContext {
   mut theme : Theme
   mut cursor_icon : String
   mut time : Double
-  mut frame_counter : Int
+  mut frame_counter : Int32
   mut last_caret_activity : Double
-  text_measure_cache : @hashmap.HashMap[(String, Int), Double]
-} derive(Eq, Debug)
+  text_measure_cache : @hashmap.HashMap[(String, Int32), Double]
+}
 
 ///|
 pub fn UIContext::new() -> UIContext {
@@ -505,7 +508,7 @@ pub fn UIContext::is_hovered(self : UIContext, rect : @math.Rect) -> Bool {
 }
 
 ///|
-pub fn UIContext::window_z(self : UIContext, id : Id) -> Int {
+pub fn UIContext::window_z(self : UIContext, id : Id) -> Int32 {
   self.windows.window_z(id)
 }
 
@@ -535,7 +538,7 @@ pub fn UIContext::end_foreground(self : UIContext) -> Unit {
 }
 
 ///|
-fn ascii_char_ratio(code : Int) -> Double {
+fn ascii_char_ratio(code : Int32) -> Double {
   match code {
     32 => 0.26 // space
     33 | 39 | 44 | 46 | 58 | 59 | 105 | 108 | 124 => 0.28 // ! ' , . : ; i l |
@@ -561,7 +564,7 @@ fn ascii_char_ratio(code : Int) -> Double {
 }
 
 ///|
-fn char_width_ratio(code : Int) -> Double {
+fn char_width_ratio(code : Int32) -> Double {
   if code <= 127 {
     ascii_char_ratio(code)
   } else if code <= 0x024F {
@@ -737,8 +740,8 @@ pub fn UIContext::set_scroll_content_height(
 pub fn UIContext::get_text_cursor_pos(
   self : UIContext,
   id : Id,
-  max_len : Int,
-) -> Int {
+  max_len : Int32,
+) -> Int32 {
   self.memory.touch(id, self.frame_counter)
   match self.memory.get_int(id, tag="cursor_pos") {
     Some(p) => if p > max_len { max_len } else if p < 0 { 0 } else { p }
@@ -750,7 +753,7 @@ pub fn UIContext::get_text_cursor_pos(
 pub fn UIContext::set_text_cursor_pos(
   self : UIContext,
   id : Id,
-  pos : Int,
+  pos : Int32,
 ) -> Unit {
   self.memory.set_int(id, pos, tag="cursor_pos", frame=self.frame_counter)
 }
@@ -776,7 +779,10 @@ pub fn UIContext::set_collapsing_open(
 
 ///|
 /// Prune persistent widget states that have not been active for more than `ttl_frames` frames.
-pub fn UIContext::prune_stale_state(self : UIContext, ttl_frames : Int) -> Unit {
+pub fn UIContext::prune_stale_state(
+  self : UIContext,
+  ttl_frames : Int32,
+) -> Unit {
   self.memory.prune_stale(self.frame_counter, ttl_frames)
   self.windows.prune_stale()
 }
@@ -796,7 +802,10 @@ pub fn UIContext::set_active_submenu_id(self : UIContext, id : String) -> Unit {
 }
 
 ///|
-pub fn UIContext::get_text_selection_anchor(self : UIContext, id : Id) -> Int? {
+pub fn UIContext::get_text_selection_anchor(
+  self : UIContext,
+  id : Id,
+) -> Int32? {
   self.memory.touch(id, self.frame_counter)
   self.memory.get_int(id, tag="sel_anchor")
 }
@@ -805,7 +814,7 @@ pub fn UIContext::get_text_selection_anchor(self : UIContext, id : Id) -> Int? {
 pub fn UIContext::set_text_selection_anchor(
   self : UIContext,
   id : Id,
-  anchor : Int?,
+  anchor : Int32?,
 ) -> Unit {
   match anchor {
     Some(a) =>
@@ -856,7 +865,7 @@ pub fn UIContext::set_time(self : UIContext, t : Double) -> Unit {
 }
 
 ///|
-pub fn UIContext::frame_counter(self : UIContext) -> Int {
+pub fn UIContext::frame_counter(self : UIContext) -> Int32 {
   self.frame_counter
 }
 

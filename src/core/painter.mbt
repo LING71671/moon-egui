@@ -15,17 +15,18 @@
 ///|
 /// Scoped drawing abstraction that isolates UI widgets from raw global DrawList command queues
 /// and enforces local coordinate translation and active scissor clip boundaries.
+#derive(Eq, Debug)
 pub struct Painter {
   draw_list : @draw.DrawList
   clip_rect : @math.Rect?
   offset : @math.Vec2
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn Painter::new(
   draw_list : @draw.DrawList,
-  clip_rect? : @math.Rect? = None,
-  offset? : @math.Vec2 = @math.Vec2::zero(),
+  clip_rect~ : @math.Rect? = None,
+  offset~ : @math.Vec2 = @math.Vec2::zero(),
 ) -> Painter {
   { draw_list, clip_rect, offset, }
 }
@@ -47,7 +48,7 @@ pub fn Painter::clip_rect(self : Painter) -> @math.Rect? {
 pub fn Painter::sub_painter(
   self : Painter,
   local_offset : @math.Vec2,
-  sub_clip? : @math.Rect? = None,
+  sub_clip~ : @math.Rect? = None,
 ) -> Painter {
   let combined_offset = self.offset.add(local_offset)
   let effective_clip = match (self.clip_rect, sub_clip) {
@@ -155,8 +156,8 @@ pub fn Painter::add_text(
   text : String,
   font_size : Double,
   color : @color.Color,
-  font_family? : String = "",
-  font_weight? : Int = 500,
+  font_family~ : String = "",
+  font_weight~ : Int32 = 500,
 ) -> Unit {
   let shifted_pos = @math.Vec2::new(
     pos.x + self.offset.x,

@@ -20,15 +20,16 @@
 /// concrete widgets from the central `UIContext` struct.
 /// Supports tagged sub-keys for multiple properties per widget ID and generational
 /// frame-counter pruning to prevent memory leaks in long-running dynamic interfaces.
+#derive(Eq, Debug)
 pub struct Memory {
-  integers : @hashmap.HashMap[Id, Int]
+  integers : @hashmap.HashMap[Id, Int32]
   doubles : @hashmap.HashMap[Id, Double]
   booleans : @hashmap.HashMap[Id, Bool]
   strings : @hashmap.HashMap[Id, String]
   ids : @hashmap.HashMap[Id, Id]
-  last_accessed : @hashmap.HashMap[Id, Int]
+  last_accessed : @hashmap.HashMap[Id, Int32]
   sub_keys : @hashmap.HashMap[Id, Array[Id]]
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn Memory::new() -> Memory {
@@ -58,7 +59,7 @@ fn Memory::track_access(
   id : Id,
   effective_key : Id,
   tag : String,
-  frame : Int,
+  frame : Int32,
 ) -> Unit {
   if frame > 0 {
     self.last_accessed.set(id, frame)
@@ -72,7 +73,7 @@ fn Memory::track_access(
 }
 
 ///|
-pub fn Memory::get_int(self : Memory, id : Id, tag? : String = "") -> Int? {
+pub fn Memory::get_int(self : Memory, id : Id, tag~ : String = "") -> Int32? {
   self.integers.get(Memory::resolve_key(id, tag))
 }
 
@@ -80,9 +81,9 @@ pub fn Memory::get_int(self : Memory, id : Id, tag? : String = "") -> Int? {
 pub fn Memory::get_int_or_default(
   self : Memory,
   id : Id,
-  default : Int,
-  tag? : String = "",
-) -> Int {
+  default : Int32,
+  tag~ : String = "",
+) -> Int32 {
   match self.integers.get(Memory::resolve_key(id, tag)) {
     Some(v) => v
     None => default
@@ -93,9 +94,9 @@ pub fn Memory::get_int_or_default(
 pub fn Memory::set_int(
   self : Memory,
   id : Id,
-  value : Int,
-  tag? : String = "",
-  frame? : Int = 0,
+  value : Int32,
+  tag~ : String = "",
+  frame~ : Int32 = 0,
 ) -> Unit {
   let key = Memory::resolve_key(id, tag)
   self.integers.set(key, value)
@@ -106,7 +107,7 @@ pub fn Memory::set_int(
 pub fn Memory::get_double(
   self : Memory,
   id : Id,
-  tag? : String = "",
+  tag~ : String = "",
 ) -> Double? {
   self.doubles.get(Memory::resolve_key(id, tag))
 }
@@ -116,7 +117,7 @@ pub fn Memory::get_double_or_default(
   self : Memory,
   id : Id,
   default : Double,
-  tag? : String = "",
+  tag~ : String = "",
 ) -> Double {
   match self.doubles.get(Memory::resolve_key(id, tag)) {
     Some(v) => v
@@ -129,8 +130,8 @@ pub fn Memory::set_double(
   self : Memory,
   id : Id,
   value : Double,
-  tag? : String = "",
-  frame? : Int = 0,
+  tag~ : String = "",
+  frame~ : Int32 = 0,
 ) -> Unit {
   let key = Memory::resolve_key(id, tag)
   self.doubles.set(key, value)
@@ -138,7 +139,7 @@ pub fn Memory::set_double(
 }
 
 ///|
-pub fn Memory::get_bool(self : Memory, id : Id, tag? : String = "") -> Bool? {
+pub fn Memory::get_bool(self : Memory, id : Id, tag~ : String = "") -> Bool? {
   self.booleans.get(Memory::resolve_key(id, tag))
 }
 
@@ -147,7 +148,7 @@ pub fn Memory::get_bool_or_default(
   self : Memory,
   id : Id,
   default : Bool,
-  tag? : String = "",
+  tag~ : String = "",
 ) -> Bool {
   match self.booleans.get(Memory::resolve_key(id, tag)) {
     Some(v) => v
@@ -160,8 +161,8 @@ pub fn Memory::set_bool(
   self : Memory,
   id : Id,
   value : Bool,
-  tag? : String = "",
-  frame? : Int = 0,
+  tag~ : String = "",
+  frame~ : Int32 = 0,
 ) -> Unit {
   let key = Memory::resolve_key(id, tag)
   self.booleans.set(key, value)
@@ -172,7 +173,7 @@ pub fn Memory::set_bool(
 pub fn Memory::get_string(
   self : Memory,
   id : Id,
-  tag? : String = "",
+  tag~ : String = "",
 ) -> String? {
   self.strings.get(Memory::resolve_key(id, tag))
 }
@@ -182,7 +183,7 @@ pub fn Memory::get_string_or_default(
   self : Memory,
   id : Id,
   default : String,
-  tag? : String = "",
+  tag~ : String = "",
 ) -> String {
   match self.strings.get(Memory::resolve_key(id, tag)) {
     Some(v) => v
@@ -195,8 +196,8 @@ pub fn Memory::set_string(
   self : Memory,
   id : Id,
   value : String,
-  tag? : String = "",
-  frame? : Int = 0,
+  tag~ : String = "",
+  frame~ : Int32 = 0,
 ) -> Unit {
   let key = Memory::resolve_key(id, tag)
   self.strings.set(key, value)
@@ -204,7 +205,7 @@ pub fn Memory::set_string(
 }
 
 ///|
-pub fn Memory::get_id(self : Memory, id : Id, tag? : String = "") -> Id? {
+pub fn Memory::get_id(self : Memory, id : Id, tag~ : String = "") -> Id? {
   self.ids.get(Memory::resolve_key(id, tag))
 }
 
@@ -213,8 +214,8 @@ pub fn Memory::set_id(
   self : Memory,
   id : Id,
   target : Id,
-  tag? : String = "",
-  frame? : Int = 0,
+  tag~ : String = "",
+  frame~ : Int32 = 0,
 ) -> Unit {
   let key = Memory::resolve_key(id, tag)
   self.ids.set(key, target)
@@ -222,7 +223,7 @@ pub fn Memory::set_id(
 }
 
 ///|
-pub fn Memory::touch(self : Memory, id : Id, frame : Int) -> Unit {
+pub fn Memory::touch(self : Memory, id : Id, frame : Int32) -> Unit {
   self.last_accessed.set(id, frame)
 }
 
@@ -262,8 +263,8 @@ pub fn Memory::remove(self : Memory, id : Id) -> Unit {
 ///|
 pub fn Memory::prune_stale(
   self : Memory,
-  current_frame : Int,
-  ttl_frames : Int,
+  current_frame : Int32,
+  ttl_frames : Int32,
 ) -> Unit {
   if ttl_frames <= 0 {
     return

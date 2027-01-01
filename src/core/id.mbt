@@ -1,7 +1,8 @@
 ///|
+#derive(Eq, Debug, Default, Hash)
 pub struct Id {
   val : UInt64
-} derive(Eq, Debug, Default, Hash)
+}
 
 ///|
 pub fn Id::new(val : UInt64) -> Id {
@@ -41,9 +42,10 @@ pub fn Id::combine(self : Id, other : Id) -> Id {
 }
 
 ///|
+#derive(Eq, Debug)
 pub struct IdStack {
   stack : Array[UInt64]
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn IdStack::new() -> IdStack {
@@ -79,17 +81,17 @@ pub fn IdStack::derive_id(self : IdStack, str : String) -> Id {
 }
 
 ///|
-pub fn IdStack::derive_int(self : IdStack, index : Int) -> Id {
+pub fn IdStack::derive_int(self : IdStack, index : Int32) -> Id {
   Id::with_int(self.current_seed(), index)
 }
 
 ///|
-pub fn Id::from_int(val : Int) -> Id {
+pub fn Id::from_int(val : Int32) -> Id {
   Id::with_int(14695981039346656037UL, val)
 }
 
 ///|
-pub fn Id::with_int(seed : UInt64, index : Int) -> Id {
+pub fn Id::with_int(seed : UInt64, index : Int32) -> Id {
   let prime = 1099511628211UL
   let mut hash = seed
   let mut u = index.to_uint64()

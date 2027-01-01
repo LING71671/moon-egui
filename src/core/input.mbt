@@ -1,4 +1,5 @@
 ///|
+#derive(Eq, Debug, Hash)
 pub(all) enum Key {
   Backspace
   Delete
@@ -50,15 +51,16 @@ pub(all) enum Key {
   Num7
   Num8
   Num9
-} derive(Eq, Debug, Hash)
+}
 
 ///|
+#derive(Eq, Debug, Default)
 pub struct Modifiers {
   ctrl : Bool
   shift : Bool
   alt : Bool
   meta : Bool
-} derive(Eq, Debug, Default)
+}
 
 ///|
 pub fn Modifiers::none() -> Modifiers {
@@ -86,13 +88,15 @@ pub fn Modifiers::new(
 }
 
 ///|
+#derive(Eq, Debug)
 pub(all) enum Event {
   Key(Key, Bool, Modifiers)
   TextInput(String)
   PointerWheel(@math.Vec2)
-} derive(Eq, Debug)
+}
 
 ///|
+#derive(Eq, Debug)
 pub struct RawInput {
   mouse_pos : @math.Vec2
   mouse_down : Bool
@@ -102,7 +106,7 @@ pub struct RawInput {
   text_input : String
   modifiers : Modifiers
   mouse_secondary_down : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn RawInput::new() -> RawInput {
@@ -122,8 +126,8 @@ pub fn RawInput::new() -> RawInput {
 pub fn RawInput::from_mouse(
   mouse_pos : @math.Vec2,
   mouse_down : Bool,
-  mouse_secondary_down? : Bool = false,
-  dt? : Double = 0.0166,
+  mouse_secondary_down~ : Bool = false,
+  dt~ : Double = 0.0166,
 ) -> RawInput {
   {
     mouse_pos,
@@ -149,8 +153,8 @@ pub fn RawInput::with_events(
   events : Array[Event],
   text_input : String,
   modifiers : Modifiers,
-  mouse_secondary_down? : Bool = false,
-  dt? : Double = 0.0166,
+  mouse_secondary_down~ : Bool = false,
+  dt~ : Double = 0.0166,
 ) -> RawInput {
   {
     mouse_pos,
@@ -165,6 +169,7 @@ pub fn RawInput::with_events(
 }
 
 ///|
+#derive(Eq, Debug, Default)
 pub struct InputState {
   mut mouse_pos : @math.Vec2
   mut mouse_prev_pos : @math.Vec2
@@ -185,7 +190,7 @@ pub struct InputState {
   mut text_input : String
   mut modifiers : Modifiers
   events : Array[Event]
-} derive(Eq, Debug, Default)
+}
 
 ///|
 pub fn InputState::new() -> InputState {

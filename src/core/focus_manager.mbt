@@ -14,6 +14,7 @@
 
 ///|
 /// Subsystem managing keyboard focus ring, active pointer ownership, and mouse capture.
+#derive(Eq, Debug)
 pub struct FocusManager {
   mut hot_id : Id
   mut active_id : Id
@@ -24,7 +25,7 @@ pub struct FocusManager {
   focusable_ids : Array[Id]
   mut wants_capture_mouse : Bool
   mut prev_wants_capture_mouse : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn FocusManager::new() -> FocusManager {

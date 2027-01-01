@@ -16,6 +16,7 @@
 
 ///|
 /// Systemic design tokens holding foundational scales, typography, and elevation metrics.
+#derive(Eq, Debug)
 pub struct WidgetStyle {
   // Scaling & Elevation
   scale : Double
@@ -51,7 +52,7 @@ pub struct WidgetStyle {
 
   // Caret & Cursor Interaction
   caret_blink_interval : Double // 0.53
-} derive(Eq, Debug)
+}
 
 ///|
 /// Returns the standard Studio Light porcelain widget style.
@@ -93,6 +94,7 @@ pub fn WidgetStyle::scaled(self : WidgetStyle, factor : Double) -> WidgetStyle {
 
 ///|
 /// Runtime semantic theme profile holding color slots for all UI elements.
+#derive(Eq, Debug)
 pub struct Theme {
   name : String
   bg_app : @color.Color
@@ -123,7 +125,7 @@ pub struct Theme {
   warning : @color.Color
   success : @color.Color
   shadow : @color.Color
-} derive(Eq, Debug)
+}
 
 ///|
 /// Returns the standard Studio Light porcelain theme.

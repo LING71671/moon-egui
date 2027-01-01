@@ -1,4 +1,5 @@
 ///|
+#derive(Eq, Debug, Default)
 pub struct Response {
   id : Id
   rect : @math.Rect
@@ -10,7 +11,7 @@ pub struct Response {
   gained_focus : Bool
   lost_focus : Bool
   secondary_clicked : Bool
-} derive(Eq, Debug, Default)
+}
 
 ///|
 pub fn Response::new(
@@ -20,7 +21,7 @@ pub fn Response::new(
   clicked : Bool,
   pressed : Bool,
   dragged : Bool,
-  secondary_clicked? : Bool = false,
+  secondary_clicked~ : Bool = false,
 ) -> Response {
   {
     id,
@@ -47,7 +48,7 @@ pub fn Response::with_focus(
   has_focus : Bool,
   gained_focus : Bool,
   lost_focus : Bool,
-  secondary_clicked? : Bool = false,
+  secondary_clicked~ : Bool = false,
 ) -> Response {
   {
     id,

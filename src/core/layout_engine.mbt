@@ -15,13 +15,14 @@
 ///|
 /// Subsystem managing cursor positioning, layout scopes (TopDown, LeftToRight, Wrapped),
 /// available width, and automatic ID sequencing.
+#derive(Eq, Debug)
 pub struct LayoutEngine {
   layout_stack : Array[LayoutScope]
   mut cursor : @math.Vec2
   mut available_width : Double
   mut item_spacing : @math.Vec2
-  mut auto_id_counter : Int
-} derive(Eq, Debug)
+  mut auto_id_counter : Int32
+}
 
 ///|
 pub fn LayoutEngine::new() -> LayoutEngine {
@@ -206,7 +207,7 @@ pub fn LayoutEngine::set_item_spacing(
 }
 
 ///|
-pub fn LayoutEngine::next_auto_id_counter(self : LayoutEngine) -> Int {
+pub fn LayoutEngine::next_auto_id_counter(self : LayoutEngine) -> Int32 {
   self.auto_id_counter = self.auto_id_counter + 1
   self.auto_id_counter
 }

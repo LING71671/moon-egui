@@ -14,7 +14,7 @@
 
 ///|
 /// Safe substring slice clamping start and end within valid string bounds.
-pub fn string_slice(s : String, start : Int, end : Int) -> String {
+pub fn string_slice(s : String, start : Int32, end : Int32) -> String {
   let len = s.length()
   let safe_start = if start < 0 { 0 } else if start > len { len } else { start }
   let safe_end = if end < safe_start {
@@ -29,20 +29,20 @@ pub fn string_slice(s : String, start : Int, end : Int) -> String {
 
 ///|
 /// Returns true if the UTF-16 code point is a leading surrogate (high surrogate).
-pub fn is_leading_surrogate(code : Int) -> Bool {
+pub fn is_leading_surrogate(code : Int32) -> Bool {
   code >= 0xD800 && code <= 0xDBFF
 }
 
 ///|
 /// Returns true if the UTF-16 code point is a trailing surrogate (low surrogate).
-pub fn is_trailing_surrogate(code : Int) -> Bool {
+pub fn is_trailing_surrogate(code : Int32) -> Bool {
   code >= 0xDC00 && code <= 0xDFFF
 }
 
 ///|
 /// Returns the safe cursor index stepping backwards by 1 Unicode scalar.
 /// If preceded by a UTF-16 surrogate pair, steps back by 2 code units.
-pub fn prev_char_boundary(text : String, pos : Int) -> Int {
+pub fn prev_char_boundary(text : String, pos : Int32) -> Int32 {
   if pos <= 0 {
     0
   } else if pos >= 2 &&
@@ -57,7 +57,7 @@ pub fn prev_char_boundary(text : String, pos : Int) -> Int {
 ///|
 /// Returns the safe cursor index stepping forwards by 1 Unicode scalar.
 /// If at the start of a UTF-16 surrogate pair, steps forwards by 2 code units.
-pub fn next_char_boundary(text : String, pos : Int) -> Int {
+pub fn next_char_boundary(text : String, pos : Int32) -> Int32 {
   let len = text.length()
   if pos >= len {
     len
@@ -72,7 +72,7 @@ pub fn next_char_boundary(text : String, pos : Int) -> Int {
 
 ///|
 /// Deletes 1 Unicode scalar before cursor_pos and returns (new_text, new_cursor_pos).
-pub fn delete_prev_char(text : String, pos : Int) -> (String, Int) {
+pub fn delete_prev_char(text : String, pos : Int32) -> (String, Int32) {
   if pos <= 0 || text.length() == 0 {
     (text, 0)
   } else {
@@ -85,7 +85,7 @@ pub fn delete_prev_char(text : String, pos : Int) -> (String, Int) {
 
 ///|
 /// Deletes 1 Unicode scalar at cursor_pos and returns new_text.
-pub fn delete_next_char(text : String, pos : Int) -> String {
+pub fn delete_next_char(text : String, pos : Int32) -> String {
   let len = text.length()
   if pos >= len || len == 0 {
     text
@@ -99,7 +99,7 @@ pub fn delete_next_char(text : String, pos : Int) -> String {
 
 ///|
 /// Returns true if the character code is in common East Asian / CJK script ranges.
-pub fn is_cjk_char(code : Int) -> Bool {
+pub fn is_cjk_char(code : Int32) -> Bool {
   (code >= 0x4E00 && code <= 0x9FFF) || // CJK Unified Ideographs
   (code >= 0x3400 && code <= 0x4DBF) || // CJK Extension A
   (code >= 0xF900 && code <= 0xFAFF) || // CJK Compatibility
@@ -113,7 +113,7 @@ pub fn is_cjk_char(code : Int) -> Bool {
 ///|
 /// Returns true if the character code is a closing quotation or punctuation mark
 /// that should not start a new line under standard CJK typesetting rules.
-pub fn is_cjk_closing_punct(code : Int) -> Bool {
+pub fn is_cjk_closing_punct(code : Int32) -> Bool {
   match code {
     0x3001 | 0x3002 | 0xFF0C | 0xFF0E | 0xFF01 | 0xFF1F | 0xFF1B | 0xFF1A =>
       true
