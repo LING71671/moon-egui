@@ -244,7 +244,7 @@ renderDrawList(ctx, drawList);
           details = `(${cmd._0.x.toFixed(0)},${cmd._0.y.toFixed(0)}) -> (${cmd._1.x.toFixed(0)},${cmd._1.y.toFixed(0)})`;
           break;
         case 5: // Text
-          details = `"${cmd._1}" @ (${cmd._0.x.toFixed(0)},${cmd._0.y.toFixed(0)}) ${cmd._3}px`;
+          details = `"${cmd._1}" @ (${cmd._0.x.toFixed(0)},${cmd._0.y.toFixed(0)}) ${cmd._2}px`;
           break;
         default:
           details = 'metadata...';
@@ -287,9 +287,9 @@ renderDrawList(ctx, drawList);
             ctx.lineWidth = cmd._2 || 1;
             ctx.strokeRect(cmd._0.x, cmd._0.y, cmd._0.w, cmd._0.h);
           } else if (cmd.$tag === 5) { // Text
-            ctx.fillStyle = `rgb(${cmd._2.r},${cmd._2.g},${cmd._2.b})`;
-            ctx.font = `${cmd._5 || 500} ${cmd._3 || 13}px sans-serif`;
-            ctx.textBaseline = 'middle';
+            ctx.fillStyle = `rgb(${cmd._3.r},${cmd._3.g},${cmd._3.b})`;
+            ctx.font = `${cmd._5} ${cmd._2}px ${cmd._4 || 'sans-serif'}`;
+            ctx.textBaseline = 'top';
             ctx.fillText(cmd._1, cmd._0.x, cmd._0.y);
           }
         }

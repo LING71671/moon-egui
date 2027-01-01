@@ -248,7 +248,7 @@
             <span class="doc-sandbox-badge">@widgets.${this.compId}</span>
           </div>
           <div class="doc-sandbox-ctrls">
-            <span class="doc-sandbox-tag">Wasm-GC 原生内核</span>
+            <span class="doc-sandbox-tag">MoonBit · Canvas 2D</span>
           </div>
         </div>
         <div class="doc-sandbox-body" style="height: ${this.height}px;">
@@ -336,6 +336,7 @@
         if (e.altKey) this.modFlags |= 4;
         if (e.metaKey) this.modFlags |= 8;
 
+        if (e.key === ' ' && !e.isComposing) this.keysPressed.push(e.key);
         if (e.key.length > 1) {
           this.keysPressed.push(e.key);
           if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Tab', 'Enter', 'Escape'].includes(e.key)) {
@@ -348,7 +349,7 @@
       }, { passive: false });
 
       c.addEventListener('keyup', (e) => {
-        if (e.key.length > 1) {
+        if (e.key.length > 1 || e.key === ' ') {
           this.keysReleased.push(e.key);
         }
       });

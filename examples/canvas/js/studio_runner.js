@@ -168,6 +168,7 @@
         return;
       }
 
+      if (e.key === ' ' && !isComposing) keysPressed.push(e.key);
       if (e.key.length > 1) {
         keysPressed.push(e.key);
         if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Tab', 'Enter', 'Backspace', 'Delete', 'Escape', 'Home', 'End', 'F5'].includes(e.key)) {

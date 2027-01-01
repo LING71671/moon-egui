@@ -89,7 +89,7 @@
   let pendingText = '';
   let keysPressed = [];
   let keysReleased = [];
-  let modFlags = 0; // bit0 shift, bit1 ctrl, bit2 alt, bit3 meta
+  let modFlags = 0; // bit0 ctrl, bit1 shift, bit2 alt, bit3 meta
 
   window.addEventListener('keydown', (e) => {
     if (e.metaKey) modFlags |= 8;
@@ -97,6 +97,8 @@
     if (e.altKey) modFlags |= 4;
     if (e.shiftKey) modFlags |= 2;
 
+    // Space is both a widget activation key and printable text.
+    if (e.key === ' ' && !e.isComposing) keysPressed.push(e.key);
     if (e.key.length > 1) {
       keysPressed.push(e.key);
       // Keys the UI consumes: keep them from scrolling the page or re-triggering
@@ -112,7 +114,7 @@
   }, { passive: false });
 
   window.addEventListener('keyup', (e) => {
-    if (e.key.length > 1) {
+    if (e.key.length > 1 || e.key === ' ') {
       keysReleased.push(e.key);
     }
   });

@@ -186,6 +186,7 @@
       if (e.altKey) modFlags |= 4;
       if (e.metaKey) modFlags |= 8;
 
+      if (e.key === ' ' && !isComposing) keysPressed.push(e.key);
       if (e.key.length > 1) {
         keysPressed.push(e.key);
         if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Tab', 'Enter', 'Backspace', 'Delete', 'Escape', 'Home', 'End'].includes(e.key)) {
@@ -198,7 +199,7 @@
     }
 
     function handleKeyUp(e) {
-      if (e.key.length > 1) {
+      if (e.key.length > 1 || e.key === ' ') {
         keysReleased.push(e.key);
       }
     }
