@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "LING71671/moon-egui/examples/canvas"
 
 import {
@@ -10,13 +10,13 @@ import {
 }
 
 // Values
-pub const DOMAIN_SIZE : Int = 25600
+pub const DOMAIN_SIZE : Int32 = 25600
 
 pub const MINES_THRESHOLD : UInt64 = 655384180
 
-pub const TARGET_MINES : Int = 100_000_000
+pub const TARGET_MINES : Int32 = 100_000_000
 
-pub fn gallery_step(String, Double, Double, Bool, Double, Double, Double, String, Array[String], Array[String], Int, mouse_secondary_down? : Bool) -> @draw.DrawList
+pub fn gallery_step(String, Double, Double, Bool, Double, Double, Double, String, Array[String], Array[String], Int32, mouse_secondary_down? : Bool) -> @draw.DrawList
 
 pub fn get_cam_x() -> Double
 
@@ -26,17 +26,17 @@ pub fn get_gallery_cursor() -> String
 
 pub fn get_gallery_status() -> String
 
-pub fn get_grid_dim() -> Int
+pub fn get_grid_dim() -> Int32
 
-pub fn get_logo_color(Int, Int, Int) -> @color.Color?
+pub fn get_logo_color(Int32, Int32, Int32) -> @color.Color?
 
-pub fn get_selected_id() -> Int
+pub fn get_selected_id() -> Int32
 
 pub fn get_state() -> BenchmarkState
 
 pub fn get_studio_cursor() -> String
 
-pub fn get_visible_cells() -> Int
+pub fn get_visible_cells() -> Int32
 
 pub fn get_zoom() -> Double
 
@@ -46,27 +46,27 @@ pub fn is_show_studio() -> Bool
 
 pub fn is_wave_pulse() -> Bool
 
-pub fn mines_calibrate_threshold(Int) -> UInt64
+pub fn mines_calibrate_threshold(Int32) -> UInt64
 
-pub fn mines_count_for_threshold(UInt64) -> Int
+pub fn mines_count_for_threshold(UInt64) -> Int32
 
 pub fn mines_density_percent() -> Double
 
-pub fn mines_domain_tiles() -> Int
+pub fn mines_domain_tiles() -> Int32
 
-pub fn mines_is_mine_raw(Int, Int) -> Bool
+pub fn mines_is_mine_raw(Int32, Int32) -> Bool
 
-pub fn mines_step(Double, Double, Bool, Bool, Double, Double, Double, Int, Double, Double) -> MinesFrame
+pub fn mines_step(Double, Double, Bool, Bool, Double, Double, Double, Int32, Double, Double) -> MinesFrame
 
-pub fn step(Double, Double, Bool, Double, Double, Double, Int, Double, Double, String, Array[String], Array[String], Int) -> FrameOutput
+pub fn step(Double, Double, Bool, Double, Double, Double, Int32, Double, Double, String, Array[String], Array[String], Int32) -> FrameOutput
 
-pub fn studio_step(Double, Double, Double, Double, Bool, Double, String, Array[String], Array[String], Int, mouse_secondary_down? : Bool) -> @draw.DrawList
+pub fn studio_step(Double, Double, Double, Double, Bool, Double, String, Array[String], Array[String], Int32, mouse_secondary_down? : Bool) -> @draw.DrawList
 
 // Errors
 
 // Types and methods
 pub struct BenchmarkState {
-  mut grid_dim : Int
+  mut grid_dim : Int32
   mut wave_pulse : Bool
   mut magnetic_repel : Bool
   mut ripple_active : Bool
@@ -74,22 +74,22 @@ pub struct BenchmarkState {
   mut ripple_cy : Double
   mut ripple_progress : Double
   mut frame_tick : Double
-  mut click_count : Int
+  mut click_count : Int32
   mut cam_x : Double
   mut cam_y : Double
   mut zoom : Double
-  mut selected_id : Int
-  mut selected_col : Int
-  mut selected_row : Int
-  mut drag_mode : Int
+  mut selected_id : Int32
+  mut selected_col : Int32
+  mut selected_row : Int32
+  mut drag_mode : Int32
   mut item_drag_dx : Double
   mut item_drag_dy : Double
   mut is_dragging_item : Bool
-  mut visible_cells : Int
+  mut visible_cells : Int32
   mut show_studio : Bool
-  mut panel_tab : Int
+  mut panel_tab : Int32
   mut jump_text : String
-  mut jump_after : Int
+  mut jump_after : Int32
   mut show_grid : Bool
 }
 
@@ -98,9 +98,9 @@ pub struct FrameOutput {
   cam_x : Double
   cam_y : Double
   zoom : Double
-  grid_dim : Int
-  visible_cells : Int
-  selected_id : Int
+  grid_dim : Int32
+  visible_cells : Int32
+  selected_id : Int32
   show_studio : Bool
   is_vector : Bool
   cursor : String
@@ -108,7 +108,7 @@ pub struct FrameOutput {
 }
 
 pub struct GalleryState {
-  mut button_clicks : Int
+  mut button_clicks : Int32
   mut checkbox_gpu : Bool
   mut checkbox_grid : Bool
   mut checkbox_dark_contrast : Bool
@@ -117,7 +117,7 @@ pub struct GalleryState {
   mut toggle_autosave : Bool
   mut toggle_retina : Bool
   mut toggle_haptics : Bool
-  mut radio_quality : Int
+  mut radio_quality : Int32
   mut slider_zoom : Double
   mut slider_opacity : Double
   mut drag_x : Double
@@ -126,8 +126,8 @@ pub struct GalleryState {
   mut stepper_count : Double
   mut stepper_gain : Double
   mut rating_val : Double
-  mut steps_current : Int
-  mut pagination_page : Int
+  mut steps_current : Int32
+  mut pagination_page : Int32
   mut knob_cutoff : Double
   mut knob_res : Double
   mut knob_pan : Double
@@ -136,20 +136,20 @@ pub struct GalleryState {
   mut fader_gain : Double
   mut fader_l : Double
   mut fader_r : Double
-  mut combo_format : Int
-  mut combo_color : Int
-  mut color_idx : Int
+  mut combo_format : Int32
+  mut combo_color : Int32
+  mut color_idx : Int32
   mut progress_val : Double
   mut tree_selected : String?
   mut tree_expanded : Array[String]
-  mut tab_selected : Int
+  mut tab_selected : Int32
   mut text_name : String
   mut text_email : String
   mut code_buffer : String
   toasts : Array[@widgets.Toast]
   mut cmd_open : Bool
   mut cmd_query : String
-  mut cmd_idx : Int
+  mut cmd_idx : Int32
   mut ctx_menu_open : Bool
   mut ctx_menu_pos : @math.Vec2
   mut status_text : String
@@ -158,10 +158,10 @@ pub struct GalleryState {
   mut table_sort_col : String
   mut table_sort_dir : @composite.TableSortDirection
   table_columns : Array[@composite.TableColumn]
-  mut table_selected_row : Int
+  mut table_selected_row : Int32
   mut dialog_open : Bool
   mut dialog_last_result : String
-  mut segmented_sel : Int
+  mut segmented_sel : Int32
   mut tag1_open : Bool
   mut tag2_open : Bool
   mut tag3_open : Bool
@@ -187,21 +187,21 @@ type MineWorld
 
 pub struct MinesFrame {
   draw_list : @draw.DrawList
-  revealed : Int
-  flagged : Int
-  hits : Int
+  revealed : Int32
+  flagged : Int32
+  hits : Int32
   pending : Bool
   flag_mode : Bool
   pan_mode : Bool
   cursor : String
-  tile_x : Int
-  tile_y : Int
+  tile_x : Int32
+  tile_y : Int32
   cell : Double
-  domain_size : Int
-  view_x : Int
-  view_y : Int
-  view_cols : Int
-  view_rows : Int
+  domain_size : Int32
+  view_x : Int32
+  view_y : Int32
+  view_cols : Int32
+  view_rows : Int32
   navigate_url : String
 }
 
@@ -211,15 +211,15 @@ type StudioFile
 
 pub struct StudioState {
   files : Array[StudioFile]
-  open_tabs : Array[Int]
-  mut active_tab : Int
+  open_tabs : Array[Int32]
+  mut active_tab : Int32
   mut split_h_ratio : Double
   mut split_v_ratio : Double
   terminal_lines : Array[TerminalLine]
-  term_tab : Int
+  term_tab : Int32
   mut cmd_palette_open : Bool
   mut cmd_query : String
-  mut cmd_index : Int
+  mut cmd_index : Int32
   mut tree_expanded : Array[String]
   mut initialized : Bool
 }
