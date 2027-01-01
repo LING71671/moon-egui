@@ -14,12 +14,13 @@
 
 ///|
 /// Standalone button widget struct supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Button {
   text : String
   shortcut : String
   primary : Bool
   size : @math.Vec2
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new button widget with default styling.
@@ -211,9 +212,9 @@ pub impl @core.Widget for Button with fn ui(self, ctx : UIContext) -> Response {
 pub fn button(
   ctx : UIContext,
   text : String,
-  shortcut? : String = "",
-  primary? : Bool = false,
-  size? : @math.Vec2 = @math.Vec2::zero(),
+  shortcut~ : String = "",
+  primary~ : Bool = false,
+  size~ : @math.Vec2 = @math.Vec2::zero(),
 ) -> Response {
   ctx.add(Button::new(text).shortcut(shortcut).primary(primary).size(size))
 }
@@ -312,3 +313,6 @@ pub fn color_button(
 
   (clicked, resp)
 }
+
+///|
+pub extend Button with @core.Widget::{ui}

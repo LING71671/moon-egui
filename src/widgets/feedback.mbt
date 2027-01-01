@@ -14,10 +14,11 @@
 
 ///|
 /// Standalone progress bar widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct ProgressBar {
   fraction : Double
   text : String
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new progress bar widget with a normalized 0.0-1.0 fraction.
@@ -42,7 +43,7 @@ pub impl @core.Widget for ProgressBar with fn ui(self, ctx : UIContext) -> Respo
 pub fn progress_bar(
   ctx : UIContext,
   fraction : Double,
-  text? : String = "",
+  text~ : String = "",
 ) -> Response {
   let scale = ctx.style.scale
   let w = ctx.available_width()
@@ -88,3 +89,6 @@ pub fn progress_bar(
 
   resp
 }
+
+///|
+pub extend ProgressBar with @core.Widget::{ui}

@@ -15,15 +15,16 @@
 ///|
 /// Standalone Star Rating widget supporting fractional ratings, live hover preview,
 /// and keyboard navigation.
+#derive(Eq, Debug)
 pub struct Rating {
   id_salt : String
   value : Double
-  max_stars : Int
+  max_stars : Int32
   allow_half : Bool
   read_only : Bool
   star_size : Double?
   spacing : Double?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Creates a new Rating widget with the given identifier and initial score.
@@ -41,7 +42,7 @@ pub fn Rating::new(id_salt : String, value : Double) -> Rating {
 
 ///|
 /// Sets maximum number of stars (e.g. 5 or 10).
-pub fn Rating::max_stars(self : Rating, max_stars : Int) -> Rating {
+pub fn Rating::max_stars(self : Rating, max_stars : Int32) -> Rating {
   { ..self, max_stars: if max_stars > 0 { max_stars } else { 5 }, }
 }
 
@@ -83,7 +84,7 @@ pub fn Rating::from_ref(id_salt : String, target : Ref[Double]) -> RatingRef {
 }
 
 ///|
-pub fn RatingRef::max_stars(self : RatingRef, max_stars : Int) -> RatingRef {
+pub fn RatingRef::max_stars(self : RatingRef, max_stars : Int32) -> RatingRef {
   { ..self, rating: self.rating.max_stars(max_stars), }
 }
 
@@ -284,9 +285,9 @@ pub fn rating(
   ctx : UIContext,
   id_salt : String,
   value : Double,
-  max_stars? : Int = 5,
-  allow_half? : Bool = true,
-  read_only? : Bool = false,
+  max_stars~ : Int32 = 5,
+  allow_half~ : Bool = true,
+  read_only~ : Bool = false,
   star_size? : Double,
   spacing? : Double,
 ) -> (Double, Response) {
@@ -302,3 +303,6 @@ pub fn rating(
   }
   r.show(ctx)
 }
+
+///|
+pub extend RatingRef with @core.Widget::{ui}

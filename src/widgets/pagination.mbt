@@ -14,16 +14,17 @@
 
 ///|
 /// Representation of an item within a collapsed pagination bar.
+#derive(Eq, Debug)
 pub(all) enum PaginationItem {
-  Page(Int)
+  Page(Int32)
   Ellipsis
-} derive(Eq, Debug)
+}
 
 ///|
 /// Generates list of displayed page numbers with intelligent ellipsis folding.
 fn generate_pagination_items(
-  current : Int,
-  total : Int,
+  current : Int32,
+  total : Int32,
 ) -> Array[PaginationItem] {
   if total <= 7 {
     let res = []
@@ -66,21 +67,22 @@ fn generate_pagination_items(
 
 ///|
 /// Standalone data pagination bar widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Pagination {
   id_salt : String
-  current_page : Int
-  total_pages : Int
+  current_page : Int32
+  total_pages : Int32
   item_size : Double?
   spacing : Double?
   show_prev_next : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Creates a new Pagination widget with initial page (1-indexed) and total pages count.
 pub fn Pagination::new(
   id_salt : String,
-  current_page : Int,
-  total_pages : Int,
+  current_page : Int32,
+  total_pages : Int32,
 ) -> Pagination {
   let total = if total_pages > 0 { total_pages } else { 1 }
   let current = if current_page < 1 {
@@ -128,15 +130,15 @@ pub fn Pagination::show_prev_next(
 /// Reference-bound Pagination widget for uniform `ui.add(...)` dispatch.
 pub struct PaginationRef {
   pagination : Pagination
-  target : Ref[Int]
+  target : Ref[Int32]
 }
 
 ///|
 /// Creates a Pagination widget bound directly to a `Ref[Int]`.
 pub fn Pagination::from_ref(
   id_salt : String,
-  target : Ref[Int],
-  total_pages : Int,
+  target : Ref[Int32],
+  total_pages : Int32,
 ) -> PaginationRef {
   { pagination: Pagination::new(id_salt, target.val, total_pages), target, }
 }
@@ -177,7 +179,10 @@ pub impl @core.Widget for PaginationRef with fn ui(self, ctx : UIContext) -> Res
 ///|
 /// Renders the pagination bar, handles clicks, keyboard navigation,
 /// and returns the updated current page and interaction response.
-pub fn Pagination::show(self : Pagination, ctx : UIContext) -> (Int, Response) {
+pub fn Pagination::show(
+  self : Pagination,
+  ctx : UIContext,
+) -> (Int32, Response) {
   let scale = ctx.style.scale
   let btn_sz = match self.item_size {
     Some(sz) => sz * scale
@@ -407,12 +412,12 @@ pub fn Pagination::show(self : Pagination, ctx : UIContext) -> (Int, Response) {
 pub fn pagination(
   ctx : UIContext,
   id_salt : String,
-  current_page : Int,
-  total_pages : Int,
+  current_page : Int32,
+  total_pages : Int32,
   item_size? : Double,
   spacing? : Double,
-  show_prev_next? : Bool = true,
-) -> (Int, Response) {
+  show_prev_next~ : Bool = true,
+) -> (Int32, Response) {
   let mut p = Pagination::new(id_salt, current_page, total_pages).show_prev_next(
     show_prev_next,
   )
@@ -424,3 +429,6 @@ pub fn pagination(
   }
   p.show(ctx)
 }
+
+///|
+pub extend PaginationRef with @core.Widget::{ui}

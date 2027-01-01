@@ -14,10 +14,11 @@
 
 ///|
 /// Standalone checkbox toggle widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Checkbox {
   text : String
   checked : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new checkbox widget.
@@ -145,10 +146,11 @@ pub fn checkbox(
 
 ///|
 /// Standalone radio button option widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Radio {
   label : String
   selected : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new radio button widget.
@@ -251,10 +253,11 @@ pub fn radio(
 
 ///|
 /// Standalone toggle switch pill widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Toggle {
   text : String
   checked : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new toggle switch pill widget.
@@ -383,3 +386,9 @@ pub fn toggle(
 ) -> (Bool, Response) {
   Toggle::new(text, checked).show(ctx)
 }
+
+///|
+pub extend CheckboxRef with @core.Widget::{ui}
+
+///|
+pub extend ToggleRef with @core.Widget::{ui}

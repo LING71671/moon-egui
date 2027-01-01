@@ -14,7 +14,7 @@
 
 ///|
 /// Formats a floating-point number into a string with specified decimal precision.
-fn format_stepper_value(val : Double, precision : Int) -> String {
+fn format_stepper_value(val : Double, precision : Int32) -> String {
   if precision <= 0 {
     let rounded = if val >= 0.0 {
       (val + 0.5).to_int()
@@ -57,17 +57,18 @@ fn format_stepper_value(val : Double, precision : Int) -> String {
 
 ///|
 /// Standalone numeric stepper widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Stepper {
   id_salt : String
   value : Double
   step : Double
   min : Double?
   max : Double?
-  precision : Int
+  precision : Int32
   prefix : String
   suffix : String
   width : Double?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Creates a new Stepper widget with the given identifier and initial value.
@@ -111,7 +112,7 @@ pub fn Stepper::range(self : Stepper, min : Double, max : Double) -> Stepper {
 
 ///|
 /// Sets decimal precision for number formatting.
-pub fn Stepper::precision(self : Stepper, precision : Int) -> Stepper {
+pub fn Stepper::precision(self : Stepper, precision : Int32) -> Stepper {
   { ..self, precision: if precision < 0 { 0 } else { precision }, }
 }
 
@@ -171,7 +172,10 @@ pub fn StepperRef::range(
 }
 
 ///|
-pub fn StepperRef::precision(self : StepperRef, precision : Int) -> StepperRef {
+pub fn StepperRef::precision(
+  self : StepperRef,
+  precision : Int32,
+) -> StepperRef {
   { ..self, stepper: self.stepper.precision(precision), }
 }
 
@@ -468,12 +472,12 @@ pub fn stepper(
   ctx : UIContext,
   id_salt : String,
   value : Double,
-  step? : Double = 1.0,
+  step~ : Double = 1.0,
   min? : Double,
   max? : Double,
-  precision? : Int = 0,
-  prefix? : String = "",
-  suffix? : String = "",
+  precision~ : Int32 = 0,
+  prefix~ : String = "",
+  suffix~ : String = "",
   width? : Double,
 ) -> (Double, Response) {
   let mut s = Stepper::new(id_salt, value)
@@ -492,3 +496,6 @@ pub fn stepper(
   }
   s.show(ctx)
 }
+
+///|
+pub extend StepperRef with @core.Widget::{ui}

@@ -14,13 +14,14 @@
 
 ///|
 /// Semantic palette category for badges and tags.
+#derive(Eq, Debug)
 pub(all) enum BadgeKind {
   Default
   Success
   Warning
   Danger
   Info
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn BadgeKind::default() -> BadgeKind {
@@ -79,12 +80,13 @@ fn badge_colors(
 
 ///|
 /// Standalone semantic badge widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Badge {
   text : String
   kind : BadgeKind
   dot : Bool
   pill : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new badge widget with default category.
@@ -122,9 +124,9 @@ pub impl @core.Widget for Badge with fn ui(self, ctx : UIContext) -> Response {
 pub fn badge(
   ctx : UIContext,
   text : String,
-  kind? : BadgeKind = Default,
-  dot? : Bool = false,
-  pill? : Bool = false,
+  kind~ : BadgeKind = Default,
+  dot~ : Bool = false,
+  pill~ : Bool = false,
 ) -> Response {
   let scale = ctx.style.scale
   let font_sz = ctx.style.font_small * scale
@@ -167,8 +169,8 @@ pub fn tag(
   ctx : UIContext,
   id_salt : String,
   text : String,
-  kind? : BadgeKind = Default,
-  closable? : Bool = false,
+  kind~ : BadgeKind = Default,
+  closable~ : Bool = false,
 ) -> (Bool, Response) {
   let scale = ctx.style.scale
   let font_sz = ctx.style.font_small * scale
@@ -254,3 +256,6 @@ pub fn tag(
 
   (closed, resp)
 }
+
+///|
+pub extend Badge with @core.Widget::{ui}

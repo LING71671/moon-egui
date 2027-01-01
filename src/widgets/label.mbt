@@ -14,10 +14,11 @@
 
 ///|
 /// Standalone read-only text label widget supporting custom colors and fluent configuration.
+#derive(Eq, Debug)
 pub struct Label {
   text : String
   color : @color.Color?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new text label widget.
@@ -42,7 +43,8 @@ pub impl @core.Widget for Label with fn ui(self, ctx : UIContext) -> Response {
 
 ///|
 /// Standalone horizontal divider line widget implementing the Widget trait.
-pub struct Separator {} derive(Eq, Debug)
+#derive(Eq, Debug)
+pub struct Separator {}
 
 ///|
 /// Create a new horizontal separator widget.
@@ -68,3 +70,9 @@ pub impl @core.Widget for Separator with fn ui(_self, ctx : UIContext) -> Respon
   )
   resp
 }
+
+///|
+pub extend Label with @core.Widget::{ui}
+
+///|
+pub extend Separator with @core.Widget::{ui}

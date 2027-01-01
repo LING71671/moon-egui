@@ -14,24 +14,26 @@
 
 ///|
 /// Semantic execution status for individual workflow steps.
+#derive(Eq, Debug)
 pub(all) enum StepStatus {
   Wait
   Process
   Finish
   Error
-} derive(Eq, Debug)
+}
 
 ///|
 /// Descriptor for an individual step item in a Steps navigation bar.
+#derive(Eq, Debug)
 pub struct StepItem {
   title : String
   description : String
   status : StepStatus?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Creates a new step descriptor with title and optional description.
-pub fn StepItem::new(title : String, description? : String = "") -> StepItem {
+pub fn StepItem::new(title : String, description~ : String = "") -> StepItem {
   { title, description, status: None, }
 }
 
@@ -40,26 +42,27 @@ pub fn StepItem::new(title : String, description? : String = "") -> StepItem {
 pub fn StepItem::with_status(
   title : String,
   status : StepStatus,
-  description? : String = "",
+  description~ : String = "",
 ) -> StepItem {
   { title, description, status: Some(status), }
 }
 
 ///|
 /// Standalone workflow steps navigation bar widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Steps {
   id_salt : String
-  current : Int
+  current : Int32
   items : Array[StepItem]
   clickable : Bool
   width : Double?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Creates a new Steps widget with current index and item list.
 pub fn Steps::new(
   id_salt : String,
-  current : Int,
+  current : Int32,
   items : Array[StepItem],
 ) -> Steps {
   { id_salt, current, items, clickable: true, width: None, }
@@ -81,14 +84,14 @@ pub fn Steps::width(self : Steps, width : Double) -> Steps {
 /// Reference-bound Steps widget for uniform `ui.add(...)` dispatch.
 pub struct StepsRef {
   steps : Steps
-  target : Ref[Int]
+  target : Ref[Int32]
 }
 
 ///|
 /// Creates a Steps widget bound directly to a `Ref[Int]`.
 pub fn Steps::from_ref(
   id_salt : String,
-  target : Ref[Int],
+  target : Ref[Int32],
   items : Array[StepItem],
 ) -> StepsRef {
   { steps: Steps::new(id_salt, target.val, items), target, }
@@ -114,7 +117,7 @@ pub impl @core.Widget for StepsRef with fn ui(self, ctx : UIContext) -> Response
 ///|
 /// Renders the Steps navigation bar, draws connector rails, step nodes, titles,
 /// and returns the selected step index and interaction response.
-pub fn Steps::show(self : Steps, ctx : UIContext) -> (Int, Response) {
+pub fn Steps::show(self : Steps, ctx : UIContext) -> (Int32, Response) {
   let scale = ctx.style.scale
   let circle_r = 13.0 * scale
   let font_title = ctx.style.font_normal * scale
@@ -381,14 +384,17 @@ pub fn Steps::show(self : Steps, ctx : UIContext) -> (Int, Response) {
 pub fn steps(
   ctx : UIContext,
   id_salt : String,
-  current : Int,
+  current : Int32,
   items : Array[StepItem],
-  clickable? : Bool = true,
+  clickable~ : Bool = true,
   width? : Double,
-) -> (Int, Response) {
+) -> (Int32, Response) {
   let mut s = Steps::new(id_salt, current, items).clickable(clickable)
   if width is Some(w) {
     s = s.width(w)
   }
   s.show(ctx)
 }
+
+///|
+pub extend StepsRef with @core.Widget::{ui}

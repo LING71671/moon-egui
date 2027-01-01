@@ -14,12 +14,13 @@
 
 ///|
 /// Standalone single-line text input widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct TextEdit {
   id_salt : String
   text : String
   placeholder : String
   size : @math.Vec2
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new text edit widget with initial text.
@@ -315,7 +316,7 @@ pub fn text_edit_val(
   ctx : UIContext,
   id_salt : String,
   text : String,
-  placeholder? : String = "",
+  placeholder~ : String = "",
 ) -> (String, Response) {
   let default_w = 200.0 * ctx.style.scale
   let w = if ctx.available_width() > default_w {
@@ -333,7 +334,10 @@ pub fn text_edit(
   ctx : UIContext,
   id_salt : String,
   text : Ref[String],
-  placeholder? : String = "",
+  placeholder~ : String = "",
 ) -> Response {
   ctx.add(TextEdit::from_ref(id_salt, text).placeholder(placeholder))
 }
+
+///|
+pub extend TextEditRef with @core.Widget::{ui}

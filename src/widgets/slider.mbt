@@ -14,13 +14,14 @@
 
 ///|
 /// Standalone continuous floating-point slider widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Slider {
   label : String
   value : Double
   min : Double
   max : Double
   step : Double?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new slider widget.
@@ -383,11 +384,11 @@ pub fn slider(
 pub fn slider_int(
   ctx : UIContext,
   label : String,
-  value : Int,
-  min : Int,
-  max : Int,
-  step? : Int,
-) -> (Int, Response) {
+  value : Int32,
+  min : Int32,
+  max : Int32,
+  step? : Int32,
+) -> (Int32, Response) {
   let st = match step {
     Some(s) => Some(s.to_double())
     None => None
@@ -414,9 +415,9 @@ pub fn drag_value(
   ctx : UIContext,
   label : String,
   value : Double,
-  speed? : Double = 0.1,
-  min? : Double = 0.0,
-  max? : Double = 0.0,
+  speed~ : Double = 0.1,
+  min~ : Double = 0.0,
+  max~ : Double = 0.0,
 ) -> (Double, Response) {
   let scale = ctx.style.scale
   let font_nm = ctx.style.font_normal * scale
@@ -583,3 +584,6 @@ pub fn drag_value(
 
   (new_val, resp)
 }
+
+///|
+pub extend SliderRef with @core.Widget::{ui}
