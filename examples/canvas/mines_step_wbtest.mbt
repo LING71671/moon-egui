@@ -13,7 +13,7 @@
 // limitations under the License.
 
 ///|
-fn mines_drain(frames : Int) -> Int {
+fn mines_drain(frames : Int32) -> Int32 {
   let mut last = -1
   let mut ticks = 0
   while ticks < frames {
@@ -89,7 +89,7 @@ test "mines_step: mines only count hits - the world cannot end" {
 }
 
 ///|
-fn mines_text_count(frame : MinesFrame) -> Int {
+fn mines_text_count(frame : MinesFrame) -> Int32 {
   let mut n = 0
   for i = 0; i < frame.draw_list.len(); i = i + 1 {
     match frame.draw_list.get_command(i) {
@@ -101,7 +101,7 @@ fn mines_text_count(frame : MinesFrame) -> Int {
 }
 
 ///|
-fn mines_color_count(frame : MinesFrame, want : @color.Color) -> Int {
+fn mines_color_count(frame : MinesFrame, want : @color.Color) -> Int32 {
   let mut n = 0
   for i = 0; i < frame.draw_list.len(); i = i + 1 {
     match frame.draw_list.get_command(i) {

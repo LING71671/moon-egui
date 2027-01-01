@@ -53,13 +53,17 @@ test "mines: sampled strip density tracks the calibrated threshold" {
 ///|
 /// Reference flood reveal computed straight from `is_mine` - independent of
 /// the queue machinery under test.
-fn reference_flood(w : MineWorld, sx : Int, sy : Int) -> Set[(Int, Int)] {
-  let visited : Set[(Int, Int)] = Set([], capacity=64)
+fn reference_flood(
+  w : MineWorld,
+  sx : Int32,
+  sy : Int32,
+) -> Set[(Int32, Int32)] {
+  let visited : Set[(Int32, Int32)] = Set([], capacity=64)
   if w.is_mine(sx, sy) {
     return visited
   }
-  visited.add((sx, sy))
-  let queue : Array[(Int, Int)] = [(sx, sy)]
+  visited.insert((sx, sy))
+  let queue : Array[(Int32, Int32)] = [(sx, sy)]
   let mut head = 0
   while head < queue.length() {
     let (x, y) = queue[head]
@@ -81,7 +85,7 @@ fn reference_flood(w : MineWorld, sx : Int, sy : Int) -> Set[(Int, Int)] {
           nx < DOMAIN_SIZE &&
           ny < DOMAIN_SIZE
         if in_domain && !w.is_mine(nx, ny) && !visited.contains((nx, ny)) {
-          visited.add((nx, ny))
+          visited.insert((nx, ny))
           queue.push((nx, ny))
         }
       }
@@ -93,7 +97,7 @@ fn reference_flood(w : MineWorld, sx : Int, sy : Int) -> Set[(Int, Int)] {
 ///|
 test "mines: flood reveal matches the reference traversal" {
   let w = MineWorld::new(20260913UL)
-  let mut start : (Int, Int)? = None
+  let mut start : (Int32, Int32)? = None
   for y in 0..<60 {
     for x in 0..<60 {
       if !w.is_mine(x, y) && w.adjacent(x, y) == 0 {
@@ -124,7 +128,7 @@ test "mines: flood reveal matches the reference traversal" {
 ///|
 test "mines: pump budget spreads the cascade across frames" {
   let full = MineWorld::new(777UL)
-  let mut start : (Int, Int)? = None
+  let mut start : (Int32, Int32)? = None
   for y in 0..<60 {
     for x in 0..<60 {
       if !full.is_mine(x, y) && full.adjacent(x, y) == 0 {
@@ -158,7 +162,7 @@ test "mines: pump budget spreads the cascade across frames" {
 ///|
 test "mines: flags block the cascade and survive re-planting" {
   let w = MineWorld::new(55UL)
-  let mut safe : (Int, Int)? = None
+  let mut safe : (Int32, Int32)? = None
   for y in 0..<60 {
     for x in 0..<60 {
       if !w.is_mine(x, y) && w.adjacent(x, y) == 0 {
@@ -194,8 +198,8 @@ test "mines: flags block the cascade and survive re-planting" {
 ///|
 test "mines: revealing a mine marks it, counts a hit and the world goes on" {
   let w = MineWorld::new(2024UL)
-  let mut mine : (Int, Int)? = None
-  let mut safe : (Int, Int)? = None
+  let mut mine : (Int32, Int32)? = None
+  let mut safe : (Int32, Int32)? = None
   for y = 0; y < 40; y = y + 1 {
     for x = 0; x < 40; x = x + 1 {
       if w.is_mine(x, y) {
@@ -252,7 +256,7 @@ test "mines: the first reveal of a session can never hit a mine" {
   // find a tile that is a raw mine and dig it FIRST - the 5x5 safe zone
   // carved by the first reveal must extinguish it
   let w = MineWorld::new(777UL)
-  let mut raw_mine : (Int, Int)? = None
+  let mut raw_mine : (Int32, Int32)? = None
   for y = 0; y < 64 && raw_mine is None; y = y + 1 {
     for x = 0; x < 64; x = x + 1 {
       if mines_is_mine_raw(x, y) {
@@ -321,7 +325,7 @@ test "mines: revealed state does not collide across a 64-tile period" {
 /// implementation of the same hash (scratch/probe_window_big.py). They pin
 /// the hash AND the threshold - drop the x*GOLD step, for instance, and both
 /// numbers move - which is what makes them a guard rather than a mirror.
-fn mines_window_count(x0 : Int, y0 : Int, size : Int) -> Int {
+fn mines_window_count(x0 : Int32, y0 : Int32, size : Int32) -> Int32 {
   let mut n = 0
   for y = y0; y < y0 + size; y = y + 1 {
     for x = x0; x < x0 + size; x = x + 1 {
