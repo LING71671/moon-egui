@@ -13,14 +13,16 @@
 // limitations under the License.
 
 ///|
+#derive(Eq, Debug)
 pub(all) enum ToastKind {
   Info
   Success
   Warning
   Danger
-} derive(Eq, Debug)
+}
 
 ///|
+#derive(Eq, Debug)
 pub struct Toast {
   id : String
   title : String
@@ -28,15 +30,15 @@ pub struct Toast {
   kind : ToastKind
   mut elapsed : Double
   duration : Double
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn Toast::new(
   id : String,
   title : String,
-  message? : String = "",
-  kind? : ToastKind = Info,
-  duration? : Double = 3.0,
+  message~ : String = "",
+  kind~ : ToastKind = Info,
+  duration~ : Double = 3.0,
 ) -> Toast {
   { id, title, message, kind, elapsed: 0.0, duration, }
 }
@@ -44,8 +46,8 @@ pub fn Toast::new(
 ///|
 pub fn Toast::info(
   title : String,
-  message? : String = "",
-  duration? : Double = 3.0,
+  message~ : String = "",
+  duration~ : Double = 3.0,
 ) -> Toast {
   Toast::new(title, title, message~, kind=Info, duration~)
 }
@@ -53,8 +55,8 @@ pub fn Toast::info(
 ///|
 pub fn Toast::success(
   title : String,
-  message? : String = "",
-  duration? : Double = 3.0,
+  message~ : String = "",
+  duration~ : Double = 3.0,
 ) -> Toast {
   Toast::new(title, title, message~, kind=Success, duration~)
 }
@@ -62,8 +64,8 @@ pub fn Toast::success(
 ///|
 pub fn Toast::warning(
   title : String,
-  message? : String = "",
-  duration? : Double = 3.0,
+  message~ : String = "",
+  duration~ : Double = 3.0,
 ) -> Toast {
   Toast::new(title, title, message~, kind=Warning, duration~)
 }
@@ -71,24 +73,26 @@ pub fn Toast::warning(
 ///|
 pub fn Toast::danger(
   title : String,
-  message? : String = "",
-  duration? : Double = 3.0,
+  message~ : String = "",
+  duration~ : Double = 3.0,
 ) -> Toast {
   Toast::new(title, title, message~, kind=Danger, duration~)
 }
 
 ///|
+#derive(Eq, Debug)
 pub(all) enum ToastAnchor {
   TopRight
   BottomRight
   BottomCenter
-} derive(Eq, Debug)
+}
 
 ///|
+#derive(Eq, Debug)
 pub struct ToastResponse {
   active_toasts : Array[Toast]
   dismissed_id : String?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Render a floating toast stack in Studio Light porcelain style.
@@ -97,7 +101,7 @@ pub struct ToastResponse {
 pub fn toast_stack(
   ctx : UIContext,
   toasts : Array[Toast],
-  anchor? : ToastAnchor = BottomRight,
+  anchor~ : ToastAnchor = BottomRight,
   viewport_size? : @math.Vec2,
 ) -> ToastResponse {
   let dt = ctx.input.dt()

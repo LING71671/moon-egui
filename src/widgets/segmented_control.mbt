@@ -14,20 +14,21 @@
 
 ///|
 /// Standalone segmented control widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct SegmentedControl {
   id_salt : String
   options : Array[String]
-  selected_index : Int
+  selected_index : Int32
   height : Double
   width : Double
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new segmented control widget.
 pub fn SegmentedControl::new(
   id_salt : String,
   options : Array[String],
-  selected_index : Int,
+  selected_index : Int32,
 ) -> SegmentedControl {
   { id_salt, options, selected_index, height: 0.0, width: 0.0, }
 }
@@ -55,7 +56,7 @@ pub fn SegmentedControl::width(
 pub fn SegmentedControl::show(
   self : SegmentedControl,
   ctx : UIContext,
-) -> (Int, Response) {
+) -> (Int32, Response) {
   segmented_control(
     ctx,
     self.id_salt,
@@ -73,10 +74,10 @@ pub fn segmented_control(
   ctx : UIContext,
   id_salt : String,
   options : Array[String],
-  selected_index : Int,
-  height? : Double = 0.0,
-  width? : Double = 0.0,
-) -> (Int, Response) {
+  selected_index : Int32,
+  height~ : Double = 0.0,
+  width~ : Double = 0.0,
+) -> (Int32, Response) {
   let count = options.length()
   if count == 0 {
     let (_id, _rect, resp) = ctx.allocate_space(@math.Vec2::zero())

@@ -17,9 +17,9 @@
 /// featuring an asymmetric breathing sweep arc with trailing opacity taper.
 pub fn spinner(
   ctx : UIContext,
-  size? : Double = 20.0,
+  size~ : Double = 20.0,
   color? : @color.Color,
-  stroke_width? : Double = 2.5,
+  stroke_width~ : Double = 2.5,
 ) -> Response {
   let theme = ctx.theme
   let eff_color = match color {
@@ -72,9 +72,9 @@ pub fn spinner(
 pub fn spinner_with_label(
   ctx : UIContext,
   label : String,
-  size? : Double = 18.0,
+  size~ : Double = 18.0,
   color? : @color.Color,
-  stroke_width? : Double = 2.0,
+  stroke_width~ : Double = 2.0,
 ) -> Response {
   let theme = ctx.theme
   let eff_color = match color {

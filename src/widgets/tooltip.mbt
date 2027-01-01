@@ -14,23 +14,25 @@
 
 ///|
 /// Cardinal placement direction for floating tooltips.
+#derive(Eq, Debug)
 pub(all) enum TooltipPlacement {
   Top
   Bottom
   Left
   Right
-} derive(Eq, Debug)
+}
 
 ///|
 /// Component-level style configuration for tooltips, derived from foundational design tokens.
+#derive(Eq, Debug)
 pub struct TooltipStyle {
   padding_x : Double
   padding_y : Double
   corner_radius : Double
   font_size : Double
   offset : Double
-  delay_frames : Int
-} derive(Eq, Debug)
+  delay_frames : Int32
+}
 
 ///|
 /// Derives the standard tooltip style from the active UIContext widget style tokens.
@@ -48,12 +50,13 @@ pub fn TooltipStyle::default_for(style : @core.WidgetStyle) -> TooltipStyle {
 
 ///|
 /// Tooltip widget providing floating contextual hints on hover with delayed revelation.
+#derive(Eq, Debug)
 pub struct Tooltip {
   text : String
   mut placement_val : TooltipPlacement
   mut custom_style : TooltipStyle?
-  mut delay_frames_val : Int
-} derive(Eq, Debug)
+  mut delay_frames_val : Int32
+}
 
 ///|
 pub fn Tooltip::new(text : String) -> Tooltip {
@@ -67,7 +70,7 @@ pub fn Tooltip::placement(self : Tooltip, p : TooltipPlacement) -> Tooltip {
 }
 
 ///|
-pub fn Tooltip::delay(self : Tooltip, frames : Int) -> Tooltip {
+pub fn Tooltip::delay(self : Tooltip, frames : Int32) -> Tooltip {
   self.delay_frames_val = frames
   self
 }
@@ -301,8 +304,8 @@ pub fn on_hover_text(
   resp : Response,
   ctx : UIContext,
   text : String,
-  placement? : TooltipPlacement = Top,
-  delay_frames? : Int = 6,
+  placement~ : TooltipPlacement = Top,
+  delay_frames~ : Int32 = 6,
 ) -> Response {
   let tip = Tooltip::new(text).placement(placement).delay(delay_frames)
   let _ = tip.show_for(ctx, resp.id, resp.rect, resp.hovered)
@@ -317,8 +320,8 @@ pub fn tooltip_for(
   target_rect : @math.Rect,
   is_hovered : Bool,
   text : String,
-  placement? : TooltipPlacement = Top,
-  delay_frames? : Int = 6,
+  placement~ : TooltipPlacement = Top,
+  delay_frames~ : Int32 = 6,
 ) -> Bool {
   let id = ctx.id_stack.derive_id(id_salt)
   let tip = Tooltip::new(text).placement(placement).delay(delay_frames)

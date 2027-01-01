@@ -14,12 +14,13 @@
 
 ///|
 /// Standalone breadcrumb navigation widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Breadcrumb {
   id_salt : String
   items : Array[String]
   separator : String
-  max_visible : Int
-} derive(Eq, Debug)
+  max_visible : Int32
+}
 
 ///|
 /// Create a new breadcrumb widget with item list.
@@ -40,14 +41,17 @@ pub fn Breadcrumb::separator(
 /// Configure maximum visible hierarchy items before middle folding with ellipsis.
 pub fn Breadcrumb::max_visible(
   self : Breadcrumb,
-  max_visible : Int,
+  max_visible : Int32,
 ) -> Breadcrumb {
   { ..self, max_visible, }
 }
 
 ///|
 /// Show the breadcrumb strip and return (clicked_index?, response).
-pub fn Breadcrumb::show(self : Breadcrumb, ctx : UIContext) -> (Int?, Response) {
+pub fn Breadcrumb::show(
+  self : Breadcrumb,
+  ctx : UIContext,
+) -> (Int32?, Response) {
   breadcrumb(
     ctx,
     self.id_salt,
@@ -64,9 +68,9 @@ pub fn breadcrumb(
   ctx : UIContext,
   id_salt : String,
   items : Array[String],
-  separator? : String = "/",
-  max_visible? : Int = 4,
-) -> (Int?, Response) {
+  separator~ : String = "/",
+  max_visible~ : Int32 = 4,
+) -> (Int32?, Response) {
   let count = items.length()
   if count == 0 {
     let (_id, _rect, resp) = ctx.allocate_space(@math.Vec2::zero())
@@ -79,7 +83,7 @@ pub fn breadcrumb(
   let sep_gap = 6.0 * scale
   let pad_x = ctx.style.spacing_sm * scale
 
-  let display_items : Array[(String, Int)] = []
+  let display_items : Array[(String, Int32)] = []
   let should_fold = max_visible > 2 && count > max_visible
 
   if should_fold {
@@ -115,15 +119,15 @@ pub fn breadcrumb(
   // highlighted position persists in the scoped memory store.
   ctx.register_focusable(id)
   let is_focused = resp.has_focus() || ctx.has_focus(id)
-  let mut clicked_idx : Int? = None
-  let selectable : Array[Int] = []
+  let mut clicked_idx : Int32? = None
+  let selectable : Array[Int32] = []
   for i = 0; i < num_display; i = i + 1 {
     let (_, orig_idx) = display_items[i]
     if i != num_display - 1 && orig_idx >= 0 {
       selectable.push(i)
     }
   }
-  let mut kb_pos : Int? = None
+  let mut kb_pos : Int32? = None
   if is_focused && selectable.length() > 0 {
     let mut cur = ctx.memory().get_int_or_default(id, 0, tag="kb")
     if cur >= selectable.length() {

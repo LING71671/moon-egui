@@ -14,13 +14,14 @@
 
 ///|
 /// Standalone floating window container widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Window {
   title : String
   pos : @math.Vec2
   size : @math.Vec2
   id_salt : String?
   constrain_to : @math.Rect?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new window container.

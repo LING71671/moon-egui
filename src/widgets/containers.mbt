@@ -14,11 +14,12 @@
 
 ///|
 /// Standalone collapsible header container supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct CollapsingHeader {
   id_salt : String
   title : String
   default_open : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new collapsing header container.
@@ -175,18 +176,19 @@ pub fn collapsing_header(
 
 ///|
 /// Standalone dropdown selection menu supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct ComboBox {
   id_salt : String
   label : String
-  selected_index : Int
+  selected_index : Int32
   options : Array[String]
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new combo box widget.
 pub fn ComboBox::new(
   id_salt : String,
-  selected_index : Int,
+  selected_index : Int32,
   options : Array[String],
 ) -> ComboBox {
   { id_salt, label: "", selected_index, options, }
@@ -200,7 +202,7 @@ pub fn ComboBox::label(self : ComboBox, label : String) -> ComboBox {
 
 ///|
 /// Show the combo box and return (new_selected_index, response).
-pub fn ComboBox::show(self : ComboBox, ctx : UIContext) -> (Int, Response) {
+pub fn ComboBox::show(self : ComboBox, ctx : UIContext) -> (Int32, Response) {
   combo_box(ctx, self.id_salt, self.label, self.selected_index, self.options)
 }
 
@@ -211,9 +213,9 @@ pub fn combo_box(
   ctx : UIContext,
   id_salt : String,
   label : String,
-  selected_index : Int,
+  selected_index : Int32,
   options : Array[String],
-) -> (Int, Response) {
+) -> (Int32, Response) {
   let combo_id = ctx.id_stack.derive_id(id_salt)
   let scale = ctx.style.scale
   let combo_font_sz = ctx.style.font_normal * scale
@@ -467,25 +469,26 @@ pub fn combo_box(
 
 ///|
 /// Standalone horizontal tab bar container supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct TabBar {
   id_str : String
   tabs : Array[String]
-  selected_idx : Int
-} derive(Eq, Debug)
+  selected_idx : Int32
+}
 
 ///|
 /// Create a new tab bar widget.
 pub fn TabBar::new(
   id_str : String,
   tabs : Array[String],
-  selected_idx : Int,
+  selected_idx : Int32,
 ) -> TabBar {
   { id_str, tabs, selected_idx, }
 }
 
 ///|
 /// Show the tab bar and return (new_selected_idx, response).
-pub fn TabBar::show(self : TabBar, ctx : UIContext) -> (Int, Response) {
+pub fn TabBar::show(self : TabBar, ctx : UIContext) -> (Int32, Response) {
   tab_bar(ctx, self.id_str, self.tabs, self.selected_idx)
 }
 
@@ -496,8 +499,8 @@ pub fn tab_bar(
   ctx : UIContext,
   _id_str : String,
   tabs : Array[String],
-  selected_idx : Int,
-) -> (Int, Response) {
+  selected_idx : Int32,
+) -> (Int32, Response) {
   let scale = ctx.style.scale
   let font_size = ctx.style.font_normal * scale
   let tab_pad = ctx.style.spacing_md * scale

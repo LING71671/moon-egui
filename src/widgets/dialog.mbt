@@ -14,12 +14,13 @@
 
 ///|
 /// Semantic intent category of dialog modal.
+#derive(Eq, Debug)
 pub(all) enum DialogKind {
   Info
   Warning
   Danger
   Confirm
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn DialogKind::info() -> DialogKind {
@@ -43,11 +44,12 @@ pub fn DialogKind::confirm() -> DialogKind {
 
 ///|
 /// Result returned from dialog interaction on the current frame.
+#derive(Eq, Debug)
 pub(all) enum DialogResult {
   Confirmed
   Cancelled
   Open
-} derive(Eq, Debug)
+}
 
 ///|
 fn wrap_dialog_message(
@@ -89,6 +91,7 @@ fn wrap_dialog_message(
 
 ///|
 /// Standalone modal dialog widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Dialog {
   id_salt : String
   title : String
@@ -97,7 +100,7 @@ pub struct Dialog {
   confirm_label : String
   cancel_label : String
   width : Double
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new dialog configuration.
@@ -163,11 +166,11 @@ pub fn dialog(
   id_salt : String,
   title : String,
   message : String,
-  kind? : DialogKind = Info,
-  confirm_label? : String = "Confirm",
-  cancel_label? : String = "Cancel",
-  width? : Double = 440.0,
-  viewport_size? : @math.Vec2 = @math.Vec2::zero(),
+  kind~ : DialogKind = Info,
+  confirm_label~ : String = "Confirm",
+  cancel_label~ : String = "Cancel",
+  width~ : Double = 440.0,
+  viewport_size~ : @math.Vec2 = @math.Vec2::zero(),
 ) -> DialogResult {
   let scale = ctx.style.scale
   let clip_opt = ctx.current_clip()

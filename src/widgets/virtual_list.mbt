@@ -14,30 +14,32 @@
 
 ///|
 /// Interactive response data returned from VirtualList execution.
+#derive(Eq, Debug)
 pub struct VirtualListResponse {
   rect : @math.Rect
   scroll_offset : Double
-  first_visible : Int
-  last_visible : Int
+  first_visible : Int32
+  last_visible : Int32
   hovered : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Standalone virtualized 1D list container rendering only items currently visible
 /// within the viewable scissor bounds.
+#derive(Eq, Debug)
 pub struct VirtualList {
   id_salt : String
-  total_items : Int
+  total_items : Int32
   height : Double
   mut width_val : Double?
   mut item_height_val : Double
-  mut overscan_val : Int
-} derive(Eq, Debug)
+  mut overscan_val : Int32
+}
 
 ///|
 pub fn VirtualList::new(
   id_salt : String,
-  total_items : Int,
+  total_items : Int32,
   height : Double,
 ) -> VirtualList {
   {
@@ -64,7 +66,7 @@ pub fn VirtualList::width(self : VirtualList, w : Double) -> VirtualList {
 }
 
 ///|
-pub fn VirtualList::overscan(self : VirtualList, count : Int) -> VirtualList {
+pub fn VirtualList::overscan(self : VirtualList, count : Int32) -> VirtualList {
   let valid_c = if count < 0 { 0 } else { count }
   self.overscan_val = valid_c
   self
@@ -76,7 +78,7 @@ pub fn VirtualList::overscan(self : VirtualList, count : Int) -> VirtualList {
 pub fn VirtualList::render(
   self : VirtualList,
   ctx : UIContext,
-  item_renderer : (Int, @math.Rect) -> Unit,
+  item_renderer : (Int32, @math.Rect) -> Unit,
 ) -> VirtualListResponse {
   let scale = ctx.style.scale
   let item_h = self.item_height_val * scale
@@ -345,10 +347,10 @@ pub fn VirtualList::render(
 pub fn virtual_list(
   ctx : UIContext,
   id_salt : String,
-  total_items : Int,
+  total_items : Int32,
   height : Double,
-  item_height? : Double = 28.0,
-  item_renderer : (Int, @math.Rect) -> Unit,
+  item_height~ : Double = 28.0,
+  item_renderer : (Int32, @math.Rect) -> Unit,
 ) -> VirtualListResponse {
   let list = VirtualList::new(id_salt, total_items, height).item_height(
     item_height,

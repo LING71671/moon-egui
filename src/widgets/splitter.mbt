@@ -14,6 +14,7 @@
 
 ///|
 /// Standalone resizable split container widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Splitter {
   id_salt : String
   split_ratio : Double
@@ -22,7 +23,7 @@ pub struct Splitter {
   max_ratio : Double
   min_px : Double
   vertical : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a horizontal splitter container.
@@ -124,9 +125,9 @@ pub fn split_horizontal(
   size : @math.Vec2,
   left : (UIContext, @math.Rect) -> Unit,
   right : (UIContext, @math.Rect) -> Unit,
-  min_ratio? : Double = 0.15,
-  max_ratio? : Double = 0.85,
-  min_px? : Double = 60.0,
+  min_ratio~ : Double = 0.15,
+  max_ratio~ : Double = 0.85,
+  min_px~ : Double = 60.0,
 ) -> Double {
   ctx.push_id(id_salt)
   let (_id, container_rect, _resp) = ctx.allocate_space(size)
@@ -337,9 +338,9 @@ pub fn split_vertical(
   size : @math.Vec2,
   top : (UIContext, @math.Rect) -> Unit,
   bottom : (UIContext, @math.Rect) -> Unit,
-  min_ratio? : Double = 0.15,
-  max_ratio? : Double = 0.85,
-  min_px? : Double = 60.0,
+  min_ratio~ : Double = 0.15,
+  max_ratio~ : Double = 0.85,
+  min_px~ : Double = 60.0,
 ) -> Double {
   ctx.push_id(id_salt)
   let (_id, container_rect, _resp) = ctx.allocate_space(size)

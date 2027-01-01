@@ -14,10 +14,11 @@
 
 ///|
 /// Standalone vertical scrolling container supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct ScrollArea {
   id_salt : String
   size : @math.Vec2
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new scroll area with an identifier and viewport dimension.
