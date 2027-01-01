@@ -14,9 +14,10 @@
 
 ///|
 /// Component style descriptor for rotary knob controls.
+#derive(Eq, Debug)
 pub struct KnobStyle {
   radius : Double
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn KnobStyle::default() -> KnobStyle {
@@ -32,7 +33,7 @@ fn draw_arc(
   end_angle : Double,
   color : @color.Color,
   width : Double,
-  segments : Int,
+  segments : Int32,
 ) -> Unit {
   let sweep = end_angle - start_angle
   if sweep.abs() < 0.001 || segments <= 0 {
@@ -50,6 +51,7 @@ fn draw_arc(
 
 ///|
 /// Standalone rotary knob controller widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Knob {
   id_salt : String
   label : String
@@ -61,7 +63,7 @@ pub struct Knob {
   unit : String
   radius : Double
   bipolar : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new rotary knob widget with standard defaults.
@@ -448,13 +450,13 @@ pub fn knob(
   id_salt : String,
   label : String,
   value : Double,
-  min_val? : Double = 0.0,
-  max_val? : Double = 1.0,
-  step? : Double = 0.01,
-  default_val? : Double = 0.0,
-  unit? : String = "",
-  radius? : Double = 22.0,
-  bipolar? : Bool = false,
+  min_val~ : Double = 0.0,
+  max_val~ : Double = 1.0,
+  step~ : Double = 0.01,
+  default_val~ : Double = 0.0,
+  unit~ : String = "",
+  radius~ : Double = 22.0,
+  bipolar~ : Bool = false,
 ) -> (Double, Response) {
   Knob::new(id_salt, label, value)
   .min(min_val)
@@ -472,15 +474,15 @@ pub fn knob_int(
   ctx : UIContext,
   id_salt : String,
   label : String,
-  value : Int,
-  min_val? : Int = 0,
-  max_val? : Int = 100,
-  step? : Int = 1,
-  default_val? : Int = 0,
-  unit? : String = "",
-  radius? : Double = 22.0,
-  bipolar? : Bool = false,
-) -> (Int, Response) {
+  value : Int32,
+  min_val~ : Int32 = 0,
+  max_val~ : Int32 = 100,
+  step~ : Int32 = 1,
+  default_val~ : Int32 = 0,
+  unit~ : String = "",
+  radius~ : Double = 22.0,
+  bipolar~ : Bool = false,
+) -> (Int32, Response) {
   let (v, resp) = knob(
     ctx,
     id_salt,
@@ -496,3 +498,6 @@ pub fn knob_int(
   )
   (v.round().to_int(), resp)
 }
+
+///|
+pub extend KnobRef with @core.Widget::{ui}

@@ -14,10 +14,11 @@
 
 ///|
 /// Split direction for a docking container node.
+#derive(Eq, Debug)
 pub(all) enum DockSplitDirection {
   Horizontal
   Vertical
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn DockSplitDirection::horizontal() -> DockSplitDirection {
@@ -31,35 +32,38 @@ pub fn DockSplitDirection::vertical() -> DockSplitDirection {
 
 ///|
 /// Single tab descriptor inside a dock leaf panel.
+#derive(Eq, Debug)
 pub struct DockTab {
   id : String
   title : String
   closable : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new dock tab.
 pub fn DockTab::new(
   id : String,
   title : String,
-  closable? : Bool = false,
+  closable~ : Bool = false,
 ) -> DockTab {
   { id, title, closable, }
 }
 
 ///|
 /// Recursive layout tree node for multi-window docking.
+#derive(Eq, Debug)
 pub(all) enum DockNode {
-  Leaf(Array[DockTab], Int) // tabs, active_tab_index
+  Leaf(Array[DockTab], Int32) // tabs, active_tab_index
   Split(DockSplitDirection, Double, DockNode, DockNode) // direction, ratio, first, second
   Empty
-} derive(Eq, Debug)
+}
 
 ///|
 /// Container managing a mutable docking layout tree.
+#derive(Eq, Debug)
 pub struct DockTree {
   mut root : DockNode
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new dock tree from a root node.
@@ -75,7 +79,10 @@ pub fn DockTree::empty() -> DockTree {
 
 ///|
 /// Create a leaf dock tree with tabs.
-pub fn DockTree::leaf(tabs : Array[DockTab], active_tab? : Int = 0) -> DockTree {
+pub fn DockTree::leaf(
+  tabs : Array[DockTab],
+  active_tab~ : Int32 = 0,
+) -> DockTree {
   { root: Leaf(tabs, active_tab), }
 }
 
@@ -98,7 +105,7 @@ pub fn DockTree::root(self : DockTree) -> DockNode {
 
 ///|
 /// Helper to find a tab and its leaf index recursively.
-fn find_tab_in_node(node : DockNode, tab_id : String) -> (DockTab, Int)? {
+fn find_tab_in_node(node : DockNode, tab_id : String) -> (DockTab, Int32)? {
   match node {
     Leaf(tabs, active_idx) => {
       for i = 0; i < tabs.length(); i = i + 1 {
@@ -119,7 +126,10 @@ fn find_tab_in_node(node : DockNode, tab_id : String) -> (DockTab, Int)? {
 
 ///|
 /// Find a tab by its ID across the entire dock tree.
-pub fn DockTree::find_tab(self : DockTree, tab_id : String) -> (DockTab, Int)? {
+pub fn DockTree::find_tab(
+  self : DockTree,
+  tab_id : String,
+) -> (DockTab, Int32)? {
   find_tab_in_node(self.root, tab_id)
 }
 
@@ -224,12 +234,13 @@ pub fn DockTree::close_tab(self : DockTree, tab_id : String) -> Bool {
 
 ///|
 /// Interaction response for a dock area layout frame.
+#derive(Eq, Debug)
 pub struct DockResponse {
   resp : Response
   active_tab_changed : (String, String)? // (old_id, new_id)
   tab_closed : String?
   ratio_changed : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 /// Standalone DockArea widget struct.
@@ -761,3 +772,6 @@ pub fn dock_area(
 
   { resp, active_tab_changed, tab_closed, ratio_changed, }
 }
+
+///|
+pub extend DockArea with @core.Widget::{ui}

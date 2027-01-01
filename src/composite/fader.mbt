@@ -14,6 +14,7 @@
 
 ///|
 /// Component style descriptor for vertical fader channel controls.
+#derive(Eq, Debug)
 pub struct FaderStyle {
   width : Double
   height : Double
@@ -21,7 +22,7 @@ pub struct FaderStyle {
   cap_w : Double
   cap_h : Double
   cap_radius : Double
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn FaderStyle::default() -> FaderStyle {
@@ -37,6 +38,7 @@ pub fn FaderStyle::default() -> FaderStyle {
 
 ///|
 /// Standalone vertical audio channel fader parameter controller supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct Fader {
   id_salt : String
   label : String
@@ -48,7 +50,7 @@ pub struct Fader {
   unit : String
   show_ticks : Bool
   size : @math.Vec2?
-} derive(Eq, Debug)
+}
 
 ///|
 /// Create a new vertical fader widget with standard defaults.
@@ -517,12 +519,12 @@ pub fn fader(
   id_salt : String,
   label : String,
   value : Double,
-  min_val? : Double = 0.0,
-  max_val? : Double = 1.0,
-  step? : Double = 0.01,
-  default_val? : Double = 0.0,
-  unit? : String = "",
-  show_ticks? : Bool = true,
+  min_val~ : Double = 0.0,
+  max_val~ : Double = 1.0,
+  step~ : Double = 0.01,
+  default_val~ : Double = 0.0,
+  unit~ : String = "",
+  show_ticks~ : Bool = true,
   size? : @math.Vec2,
 ) -> (Double, Response) {
   let mut f = Fader::new(id_salt, label, value)
@@ -544,15 +546,15 @@ pub fn fader_int(
   ctx : UIContext,
   id_salt : String,
   label : String,
-  value : Int,
-  min_val? : Int = 0,
-  max_val? : Int = 100,
-  step? : Int = 1,
-  default_val? : Int = 0,
-  unit? : String = "",
-  show_ticks? : Bool = true,
+  value : Int32,
+  min_val~ : Int32 = 0,
+  max_val~ : Int32 = 100,
+  step~ : Int32 = 1,
+  default_val~ : Int32 = 0,
+  unit~ : String = "",
+  show_ticks~ : Bool = true,
   size? : @math.Vec2,
-) -> (Int, Response) {
+) -> (Int32, Response) {
   let (new_val, resp) = match size {
     Some(s) =>
       fader(
@@ -589,3 +591,6 @@ pub fn fader_int(
   }
   (rounded, resp)
 }
+
+///|
+pub extend FaderRef with @core.Widget::{ui}

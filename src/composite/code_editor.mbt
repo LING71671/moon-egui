@@ -14,13 +14,14 @@
 
 ///|
 /// Standalone code editor widget supporting fluent configuration.
+#derive(Eq, Debug)
 pub struct CodeEditor {
   id_salt : String
   text : String
   size : @math.Vec2?
   show_line_numbers : Bool
   read_only : Bool
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn CodeEditor::new(id_salt : String, text : String) -> CodeEditor {
@@ -129,13 +130,14 @@ pub impl @core.Widget for CodeEditorRef with fn ui(self, ctx : UIContext) -> Res
 
 ///|
 /// Component style descriptor for CodeEditor.
+#derive(Eq, Debug)
 pub struct CodeEditorStyle {
   font_size : Double
   gutter_font_size : Double
   line_h : Double
   gutter_w : Double
   radius : Double
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn CodeEditorStyle::default() -> CodeEditorStyle {
@@ -164,7 +166,7 @@ fn split_lines(text : String) -> Array[String] {
 }
 
 ///|
-fn cursor_to_line_col(text : String, cursor_pos : Int) -> (Int, Int) {
+fn cursor_to_line_col(text : String, cursor_pos : Int32) -> (Int32, Int32) {
   let mut line = 0
   let mut col = 0
   let limit = if cursor_pos > text.length() {
@@ -186,7 +188,11 @@ fn cursor_to_line_col(text : String, cursor_pos : Int) -> (Int, Int) {
 }
 
 ///|
-fn line_col_to_cursor(lines : Array[String], line : Int, col : Int) -> Int {
+fn line_col_to_cursor(
+  lines : Array[String],
+  line : Int32,
+  col : Int32,
+) -> Int32 {
   let num_lines = lines.length()
   if num_lines == 0 {
     return 0
@@ -233,7 +239,7 @@ fn hit_test_char_pos(
   text : String,
   click_x : Double,
   font_size : Double,
-) -> Int {
+) -> Int32 {
   let len = text.length()
   if len == 0 || click_x <= 0.0 {
     return 0
@@ -242,7 +248,7 @@ fn hit_test_char_pos(
   if click_x >= total_w {
     return len
   }
-  let boundaries : Array[Int] = [0]
+  let boundaries : Array[Int32] = [0]
   let mut idx = 0
   while idx < len {
     idx = next_char_boundary(text, idx)
@@ -288,8 +294,8 @@ pub fn code_editor(
   id_salt : String,
   text : String,
   size? : @math.Vec2,
-  show_line_numbers? : Bool = true,
-  read_only? : Bool = false,
+  show_line_numbers~ : Bool = true,
+  read_only~ : Bool = false,
 ) -> (String, Response) {
   let default_w = if ctx.available_width() > 0.0 {
     ctx.available_width()
@@ -839,3 +845,6 @@ pub fn code_editor(
 
   (current_text, editor_resp)
 }
+
+///|
+pub extend CodeEditorRef with @core.Widget::{ui}
